@@ -1,0 +1,11 @@
+{
+  "take": [
+    { "from": "sigh", "drop": true },
+    { "from": "git", "occurrence": 1, "text": " git" },
+    { "from": "force", "occurrence": 1, "text": " --force," },
+    { "from": "june", "text": " Jun" },
+    { "from": "anna's", "text": " Ana's" },
+    { "from": "anna", "text": " Ana" },
+    { "from": "7e70522", "text": " 7e70522." }
+  ]
+}

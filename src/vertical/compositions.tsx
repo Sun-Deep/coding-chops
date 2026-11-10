@@ -1,3 +1,9 @@
+import {
+  ForcePushReel,
+  REEL_DURATION as FORCE_PUSH_DURATION,
+} from "./65-force-push/Reel";
+import { ForcePushCover } from "./65-force-push/Cover";
+import { ForcePushBilibiliCover } from "./65-force-push/BilibiliCover";
 import { Composition, Folder, Still } from "remotion";
 import { FPS } from "../shared/video/timing";
 import { HEIGHT, WIDTH } from "../shared/vertical/geometry";
@@ -182,6 +188,14 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR65-ForcePush"
+      component={ForcePushReel}
+      durationInFrames={FORCE_PUSH_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
     <Folder name="Reels">
       <Composition
         id="VR41-Coin-Puzzle"
@@ -951,6 +965,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR60-Bilibili-Cover"
         component={BirthdaysBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR65-Cover"
+        component={ForcePushCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR65-Bilibili-Cover"
+        component={ForcePushBilibiliCover}
         width={1920}
         height={1080}
       />

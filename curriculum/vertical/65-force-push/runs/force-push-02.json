@@ -1,0 +1,105 @@
+{
+  "run": "02",
+  "git": "git version 2.53.0",
+  "teamSize": 5,
+  "weekCommits": 47,
+  "mistake": {
+    "mainBefore": "7e70522",
+    "mainAfter": "6dfa5f9",
+    "plainPushAccepted": false,
+    "plainPushLines": [
+      " ! [rejected]        main -> main (fetch first)",
+      "error: failed to push some refs to '<tmp>/mistake/origin.git'"
+    ],
+    "forcePushLines": [
+      " + 7e70522...6dfa5f9 main -> main (forced update)"
+    ],
+    "weekCommitsOnMainBefore": 47,
+    "weekCommitsOnMainAfter": 0,
+    "serverStillHasOldCommit": true,
+    "pipHasOldCommit": false,
+    "pipWeekCommitsLocally": 0,
+    "pipPushBackAccepted": false,
+    "pipPushBackLines": [
+      "error: src refspec 7e70522 does not match any",
+      "error: failed to push some refs to '<tmp>/mistake/origin.git'"
+    ]
+  },
+  "teammatePull": {
+    "noConfig": {
+      "ok": false,
+      "lines": [
+        " + 7e70522...6dfa5f9 main       -> origin/main  (forced update)",
+        "fatal: Need to specify how to reconcile divergent branches."
+      ],
+      "weekCommitsOnHisMain": 47,
+      "oldCommitInHisReflog": true
+    },
+    "rebase": {
+      "ok": true,
+      "lines": [
+        " + 7e70522...6dfa5f9 main       -> origin/main  (forced update)",
+        "Successfully rebased and updated refs/heads/main."
+      ],
+      "weekCommitsOnHisMain": 0,
+      "oldCommitInHisReflog": true
+    },
+    "merge": {
+      "ok": true,
+      "lines": [
+        " + 7e70522...6dfa5f9 main       -> origin/main  (forced update)"
+      ],
+      "weekCommitsOnHisMain": 47,
+      "oldCommitInHisReflog": true
+    },
+    "ffOnly": {
+      "ok": false,
+      "lines": [
+        " + 7e70522...6dfa5f9 main       -> origin/main  (forced update)",
+        "fatal: Not possible to fast-forward, aborting."
+      ],
+      "weekCommitsOnHisMain": 47,
+      "oldCommitInHisReflog": true
+    }
+  },
+  "rescue": {
+    "baoHead": "7e70522",
+    "baoHeadMatchesPrintedOldHash": true,
+    "baoWeekCommitsLocally": 47,
+    "command": "git push --force origin 7e70522:main",
+    "lines": [
+      " + 6dfa5f9...7e70522 7e70522 -> main (forced update)"
+    ],
+    "weekCommitsOnMainAfter": 47,
+    "pipFixOnMainAfter": false,
+    "anaPullAfterRescueLines": [
+      "Already up to date."
+    ],
+    "anaWeekCommitsAfterRescue": 47,
+    "junPullAgainLines": [
+      " + 6dfa5f9...7e70522 main       -> origin/main  (forced update)",
+      "Successfully rebased and updated refs/heads/main."
+    ],
+    "junWeekCommitsAfterPullingAgain": 47
+  },
+  "lease": {
+    "accepted": false,
+    "lines": [
+      " ! [rejected]        main -> main (stale info)",
+      "error: failed to push some refs to '<tmp>/lease/origin.git'"
+    ],
+    "weekCommitsOnMainAfter": 47
+  },
+  "leaseAfterBackgroundFetch": {
+    "forceIfIncludesAccepted": false,
+    "forceIfIncludesLines": [
+      " ! [rejected]        main -> main (remote ref updated since checkout)",
+      "error: failed to push some refs to '<tmp>/autofetch/origin.git'"
+    ],
+    "leaseOnlyAccepted": true,
+    "leaseOnlyLines": [
+      " + 7e70522...6dfa5f9 main -> main (forced update)"
+    ],
+    "weekCommitsOnMainAfter": 0
+  }
+}

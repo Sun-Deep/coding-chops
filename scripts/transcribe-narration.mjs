@@ -1,3 +1,4 @@
+/* global console, process */
 // Turn locked narration into timestamped caption JSON.
 //
 // Usage: node scripts/transcribe-narration.mjs <episode-audio-dir> [--force] [--recorrect]
@@ -93,7 +94,9 @@ const applyCorrections = (name, captions) => {
     if (matches.length === 0) {
       // A rule whose `to` no longer bare-matches its `from` reads as missing
       // once it has been applied, which is the normal state, not a problem.
-      const bareTo = rule.to?.toLowerCase().replace(/[^a-z0-9']/g, "");
+      const bareTo = (rule.to ?? rule.text)
+        ?.toLowerCase()
+        .replace(/[^a-z0-9']/g, "");
       const done = bareTo && working.some((c) => bareOf(c) === bareTo);
       console.log(
         `  ${done ? "already applied" : "MISSING"} "${rule.from}" in ${name}`,
@@ -121,6 +124,31 @@ const applyCorrections = (name, captions) => {
       // the only fix; blanking its text would leave a gap in the line.
       working = working.filter((c) => c !== target);
       console.log(`  dropped "${rule.from}" in ${name}`);
+      continue;
+    }
+
+    // `merge: n` folds the next n tokens into this one, so a number whisper
+    // spelled out over several words ("999 thousand nine hundred and eighty")
+    // becomes one token that still ends when the voice does.
+    if (rule.merge) {
+      const at = working.indexOf(target);
+      const folded = working.slice(at + 1, at + 1 + rule.merge);
+      if (folded.length === rule.merge) {
+        target.endMs = folded[folded.length - 1].endMs;
+        working = working.filter((c) => !folded.includes(c));
+      }
+    }
+
+    // `text` replaces the whole token, punctuation included, for the cases a
+    // word swap cannot reach: a full stop whisper put in the middle of a
+    // sentence, or a merged number.
+    if (rule.text !== undefined) {
+      if (target.text === rule.text) {
+        console.log(`  already applied "${rule.from}" in ${name}`);
+        continue;
+      }
+      target.text = rule.text;
+      console.log(`  set "${rule.from}" to "${rule.text}" in ${name}`);
       continue;
     }
 

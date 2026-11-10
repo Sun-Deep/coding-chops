@@ -1,0 +1,100 @@
+[
+  {
+    "stem": 1,
+    "speaker": "pip",
+    "firstWord": "Bao,",
+    "startS": 0.0,
+    "endS": 5.67
+  },
+  {
+    "stem": 2,
+    "speaker": "bao",
+    "firstWord": "Okay,",
+    "startS": 5.75,
+    "endS": 8.64
+  },
+  {
+    "stem": 3,
+    "speaker": "pip",
+    "firstWord": "git",
+    "startS": 8.72,
+    "endS": 14.8
+  },
+  {
+    "stem": 4,
+    "speaker": "pip",
+    "firstWord": "It",
+    "startS": 14.88,
+    "endS": 18.72
+  },
+  {
+    "stem": 5,
+    "speaker": "bao",
+    "firstWord": "Because",
+    "startS": 18.8,
+    "endS": 23.28
+  },
+  {
+    "stem": 6,
+    "speaker": "pip",
+    "firstWord": "Then",
+    "startS": 23.36,
+    "endS": 25.36
+  },
+  {
+    "stem": 7,
+    "speaker": "bao",
+    "firstWord": "Don't,",
+    "startS": 25.44,
+    "endS": 31.04
+  },
+  {
+    "stem": 8,
+    "speaker": "pip",
+    "firstWord": "It's",
+    "startS": 31.12,
+    "endS": 36.4
+  },
+  {
+    "stem": 9,
+    "speaker": "bao",
+    "firstWord": "Tell",
+    "startS": 36.48,
+    "endS": 42.0
+  },
+  {
+    "stem": 10,
+    "speaker": "pip",
+    "firstWord": "7e70522.",
+    "startS": 42.08,
+    "endS": 45.52
+  },
+  {
+    "stem": 11,
+    "speaker": "bao",
+    "firstWord": "That's",
+    "startS": 45.6,
+    "endS": 50.5
+  },
+  {
+    "stem": 12,
+    "speaker": "bao",
+    "firstWord": "Next",
+    "startS": 50.58,
+    "endS": 55.52
+  },
+  {
+    "stem": 13,
+    "speaker": "pip",
+    "firstWord": "Why",
+    "startS": 55.6,
+    "endS": 58.32
+  },
+  {
+    "stem": 14,
+    "speaker": "bao",
+    "firstWord": "Heh,",
+    "startS": 58.4,
+    "endS": 60.56
+  }
+]

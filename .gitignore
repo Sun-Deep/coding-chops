@@ -72,3 +72,4 @@ public/vr65/
 
 # Python bytecode from the Blender scripts importing each other.
 __pycache__/
+public/vr70/

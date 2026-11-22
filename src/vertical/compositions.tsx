@@ -1,4 +1,10 @@
 import {
+  LeakedPasswordReel,
+  REEL_DURATION as LEAKED_PASSWORD_DURATION,
+} from "./70-leaked-password/Reel";
+import { LeakedPasswordCover } from "./70-leaked-password/Cover";
+import { LeakedPasswordBilibiliCover } from "./70-leaked-password/BilibiliCover";
+import {
   ForcePushReel,
   REEL_DURATION as FORCE_PUSH_DURATION,
 } from "./65-force-push/Reel";
@@ -188,6 +194,14 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR70-LeakedPassword"
+      component={LeakedPasswordReel}
+      durationInFrames={LEAKED_PASSWORD_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
     <Composition
       id="VR65-ForcePush"
       component={ForcePushReel}
@@ -632,6 +646,18 @@ export const VerticalCompositions: React.FC = () => (
     </Folder>
 
     <Folder name="Covers">
+      <Still
+        id="VR70-Cover"
+        component={LeakedPasswordCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR70-Bilibili-Cover"
+        component={LeakedPasswordBilibiliCover}
+        width={1920}
+        height={1080}
+      />
       <Still
         id="VR41-Cover"
         component={CoinPuzzleCover}

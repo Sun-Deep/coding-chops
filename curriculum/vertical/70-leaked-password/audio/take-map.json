@@ -1,0 +1,16 @@
+[
+  {"stem":1,"speaker":"tara","firstWord":"Ravi","startS":0,"endS":5.39,"text":"Ravi, I just pushed the database password to GitHub! I deleted it, so we're fine, right?"},
+  {"stem":2,"speaker":"ravi","firstWord":"No","startS":5.65,"endS":9.62,"text":"No, deleting it just made a new commit, and the old one still has it."},
+  {"stem":3,"speaker":"tara","firstWord":"Who's","startS":9.97,"endS":12.9,"text":"Who's going to dig through old commits for one line?"},
+  {"stem":4,"speaker":"ravi","firstWord":"Nobody","startS":13.16,"endS":16.38,"text":"Nobody has to dig, one command finds it in a second, look."},
+  {"stem":5,"speaker":"tara","firstWord":"Okay","startS":16.68,"endS":20.06,"text":"Okay, then I'll squash them and force push, so it's really gone."},
+  {"stem":6,"speaker":"ravi","firstWord":"It's","startS":20.3,"endS":24.26,"text":"It's off main, but Sam pulled this morning, so his laptop still has it."},
+  {"stem":7,"speaker":"tara","firstWord":"Wait","startS":24.59,"endS":28.57,"text":"Wait, so anyone who saw it can get into our database right now?"},
+  {"stem":8,"speaker":"ravi","firstWord":"Yeah","startS":28.8,"endS":35.77,"text":"Yeah, a Toyota key like that sat on GitHub for almost five years, with nearly three hundred thousand emails behind it."},
+  {"stem":9,"speaker":"tara","firstWord":"Oh","startS":36.15,"endS":38.53,"text":"Oh no, so what do I do?"},
+  {"stem":10,"speaker":"ravi","firstWord":"Change","startS":38.74,"endS":42.79,"text":"Change the password right now, then every copy out there is useless."},
+  {"stem":11,"speaker":"tara","firstWord":"Done","startS":43.1,"endS":46.28,"text":"Done, so how do I stop this from happening again?"},
+  {"stem":12,"speaker":"ravi","firstWord":"Put","startS":46.52,"endS":50.68,"text":"Put dot env in your gitignore, and git acts like the file isn't there."},
+  {"stem":13,"speaker":"tara","firstWord":"But","startS":51.02,"endS":54.4,"text":"But my app needs that file, is it still on my laptop?"},
+  {"stem":14,"speaker":"ravi","firstWord":"Yep","startS":54.63,"endS":58.08,"text":"Yep, it stays right there, it just never goes to GitHub again."}
+]

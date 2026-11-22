@@ -1,0 +1,141 @@
+{
+  "password": "kM4x9-RvT2-qp7L",
+  "newPassword": "Zq8nW-3hTy-c5Fd",
+  "conditions": {
+    "git": "2.53.0",
+    "os": "darwin arm64",
+    "date": "2026-11-20",
+    "remote": "a local bare repository standing in for GitHub"
+  },
+  "frame0": {
+    "statusBefore": [
+      "?? .env",
+      "?? login.js"
+    ],
+    "leakCommit": "f7862bf",
+    "firstPush": [
+      "5a9bb4b..f7862bf  main -> main"
+    ],
+    "removeCommit": "348a8f6",
+    "secondPush": [
+      "f7862bf..348a8f6  main -> main"
+    ],
+    "statusAfterRemove": [
+      "?? .env"
+    ],
+    "envOnDiskAfterRemove": true
+  },
+  "search": {
+    "command": "git log -p -SkM4x9-RvT2-qp7L -- .env",
+    "output": [
+      "348a8f6 remove password",
+      "",
+      "diff --git a/.env b/.env",
+      "deleted file mode 100644",
+      "index 9632ba5..0000000",
+      "--- a/.env",
+      "+++ /dev/null",
+      "@@ -1,3 +0,0 @@",
+      "-DB_HOST=db.internal",
+      "-DB_USER=app",
+      "-DB_PASSWORD=kM4x9-RvT2-qp7L",
+      "f7862bf add login",
+      "",
+      "diff --git a/.env b/.env",
+      "new file mode 100644",
+      "index 0000000..9632ba5",
+      "--- /dev/null",
+      "+++ b/.env",
+      "@@ -0,0 +1,3 @@",
+      "+DB_HOST=db.internal",
+      "+DB_USER=app",
+      "+DB_PASSWORD=kM4x9-RvT2-qp7L"
+    ],
+    "commits": [
+      "348a8f6 remove password",
+      "f7862bf add login"
+    ],
+    "showOld": [
+      "DB_HOST=db.internal",
+      "DB_USER=app",
+      "DB_PASSWORD=kM4x9-RvT2-qp7L"
+    ]
+  },
+  "squash": {
+    "commands": [
+      "git reset --soft HEAD~2",
+      "git commit -m \"add login\"",
+      "git push --force origin main"
+    ],
+    "squashCommit": "923df24",
+    "files": [
+      "login.js"
+    ],
+    "forcePush": [
+      "+ 348a8f6...923df24 main -> main (forced update)"
+    ],
+    "remoteMain": "923df24",
+    "passwordOnRemoteMain": false
+  },
+  "copies": {
+    "samHasOldCommit": true,
+    "samShows": [
+      "DB_HOST=db.internal",
+      "DB_USER=app",
+      "DB_PASSWORD=kM4x9-RvT2-qp7L"
+    ],
+    "remoteServesOldCommitByHash": true,
+    "remoteAfterGc": false,
+    "samAfterServerGc": true
+  },
+  "fix": {
+    "statusAfterIgnore": [
+      "?? .gitignore"
+    ],
+    "ignoreCommit": "fef278a",
+    "lastPush": [
+      "923df24..fef278a  main -> main"
+    ],
+    "statusClean": [
+      "On branch main",
+      "Your branch is up to date with 'origin/main'.",
+      "",
+      "nothing to commit, working tree clean"
+    ],
+    "envOnDisk": true,
+    "envAtEnd": [
+      "DB_HOST=db.internal",
+      "DB_USER=app",
+      "DB_PASSWORD=Zq8nW-3hTy-c5Fd"
+    ],
+    "lastCommitFiles": [
+      ".gitignore"
+    ],
+    "log": [
+      "fef278a Tara ignore .env",
+      "923df24 Tara add login",
+      "5a9bb4b Ravi read db config from env",
+      "f161513 Sam add app",
+      "3ad2096 Ravi start project"
+    ],
+    "oldPasswordStillInSamsCopy": true
+  },
+  "bigHistory": {
+    "commits": 10000,
+    "addedIn": 3000,
+    "removedIn": 3001,
+    "found": [
+      "change 3001",
+      "change 3000"
+    ],
+    "medianMs": 117.4,
+    "maxMs": 121.3,
+    "runs": [
+      116.9,
+      117.3,
+      117.4,
+      117.7,
+      121.3
+    ]
+  }
+}

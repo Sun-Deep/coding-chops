@@ -19,6 +19,7 @@
     "remotion": "4.0.512"
   },
   "devDependencies": {
+    "@huggingface/transformers": "4.3.2",
     "@remotion/eslint-config-flat": "4.0.512",
     "@remotion/install-whisper-cpp": "^4.0.512",
     "@types/react": "19.2.7",

@@ -74,3 +74,7 @@ public/vr65/
 __pycache__/
 public/vr70/
 public/vr71/
+public/vr72/
+
+# Local embedding model for scripts/measure-rag-leak.mjs, downloaded on demand.
+.models

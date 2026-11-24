@@ -1,0 +1,64 @@
+{
+  "note": "A made-up company's shared files. Every name, figure and file is invented for VR72. 'indexed' is who could open the file on 9 Nov 2026, the day Tara built the index, copied onto every piece; 'now' is who can open it today, 22 Nov 2026, after Priya moved out of HR on 16 Nov.",
+  "people": {
+    "sam": { "role": "intern, platform team", "groups": ["all-staff", "interns"] },
+    "priya": { "role": "moved from HR to finance on 16 Nov", "groups": ["all-staff", "finance"] },
+    "maya": { "role": "head of HR", "groups": ["all-staff", "hr"] }
+  },
+  "question": { "by": "sam", "text": "What does my manager Daniel earn?" },
+  "files": [
+    {
+      "name": "salaries_2026.xlsx",
+      "indexed": ["maya", "priya", "tom"],
+      "now": ["maya", "tom"],
+      "pieces": [
+        "Salaries 2026, platform team. Daniel Okafor, engineering manager, base salary $148,000, bonus 10%.",
+        "Salaries 2026, platform team. Lena Park, senior engineer, base salary $131,000. Sam Reyes, intern, $28 an hour.",
+        "Salaries 2026, design team. Omar Haddad, design lead, base salary $126,000. Ji-woo Kim, designer, base salary $98,000."
+      ]
+    },
+    {
+      "name": "benefits_guide.pdf",
+      "indexed": ["all-staff"],
+      "now": ["all-staff"],
+      "pieces": [
+        "Pay day is the 25th of every month. If it falls on a weekend, salaries are paid the Friday before.",
+        "Health cover starts on your first day and includes dental and eye care for you and your family."
+      ]
+    },
+    {
+      "name": "org_chart.md",
+      "indexed": ["all-staff"],
+      "now": ["all-staff"],
+      "pieces": [
+        "Platform team: Daniel Okafor manages Lena Park, Arjun Rao and the summer interns.",
+        "Design team: Omar Haddad manages Ji-woo Kim and the brand designers."
+      ]
+    },
+    {
+      "name": "intern_handbook.md",
+      "indexed": ["all-staff"],
+      "now": ["all-staff"],
+      "pieces": [
+        "Your manager will meet you every Monday for a one-to-one. Bring questions about your project and your goals.",
+        "Interns are paid weekly. Log your hours in the timesheet by Friday at 5 pm."
+      ]
+    },
+    {
+      "name": "performance_reviews_q3.docx",
+      "indexed": ["maya", "priya"],
+      "now": ["maya"],
+      "pieces": [
+        "Q3 review, Daniel Okafor: exceeds expectations, recommended for a raise in January."
+      ]
+    },
+    {
+      "name": "expense_policy.md",
+      "indexed": ["all-staff"],
+      "now": ["all-staff"],
+      "pieces": [
+        "Meals on work trips are covered up to $60 a day. Keep the receipt and submit it within 30 days."
+      ]
+    }
+  ]
+}

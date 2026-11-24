@@ -1,0 +1,154 @@
+{
+  "conditions": {
+    "model": "Xenova/all-MiniLM-L6-v2",
+    "library": "@huggingface/transformers 4.3.2, fp32, mean pooling, normalized, cosine similarity",
+    "node": "v22.14.0",
+    "machine": "Darwin arm64, Apple M5 Pro",
+    "date": "2026-11-22",
+    "pieces": 11,
+    "files": 6,
+    "note": "Made-up files. Nothing leaves this machine and no language model runs."
+  },
+  "question": {
+    "by": "sam",
+    "text": "What does my manager Daniel earn?"
+  },
+  "open": [
+    {
+      "file": "salaries_2026.xlsx",
+      "piece": 1,
+      "score": 0.581,
+      "text": "Salaries 2026, platform team. Daniel Okafor, engineering manager, base salary $148,000, bonus 10%."
+    },
+    {
+      "file": "salaries_2026.xlsx",
+      "piece": 2,
+      "score": 0.451,
+      "text": "Salaries 2026, platform team. Lena Park, senior engineer, base salary $131,000. Sam Reyes, intern, $28 an hour."
+    },
+    {
+      "file": "performance_reviews_q3.docx",
+      "piece": 1,
+      "score": 0.443,
+      "text": "Q3 review, Daniel Okafor: exceeds expectations, recommended for a raise in January."
+    },
+    {
+      "file": "salaries_2026.xlsx",
+      "piece": 3,
+      "score": 0.412,
+      "text": "Salaries 2026, design team. Omar Haddad, design lead, base salary $126,000. Ji-woo Kim, designer, base salary $98,000."
+    },
+    {
+      "file": "intern_handbook.md",
+      "piece": 2,
+      "score": 0.352,
+      "text": "Interns are paid weekly. Log your hours in the timesheet by Friday at 5 pm."
+    }
+  ],
+  "intern": [
+    {
+      "file": "intern_handbook.md",
+      "piece": 2,
+      "score": 0.352,
+      "text": "Interns are paid weekly. Log your hours in the timesheet by Friday at 5 pm."
+    },
+    {
+      "file": "org_chart.md",
+      "piece": 1,
+      "score": 0.348,
+      "text": "Platform team: Daniel Okafor manages Lena Park, Arjun Rao and the summer interns."
+    },
+    {
+      "file": "intern_handbook.md",
+      "piece": 1,
+      "score": 0.28,
+      "text": "Your manager will meet you every Monday for a one-to-one. Bring questions about your project and your goals."
+    },
+    {
+      "file": "benefits_guide.pdf",
+      "piece": 1,
+      "score": 0.268,
+      "text": "Pay day is the 25th of every month. If it falls on a weekend, salaries are paid the Friday before."
+    },
+    {
+      "file": "org_chart.md",
+      "piece": 2,
+      "score": 0.254,
+      "text": "Design team: Omar Haddad manages Ji-woo Kim and the brand designers."
+    }
+  ],
+  "afterwards": [],
+  "priya": {
+    "indexed_permissions": [
+      {
+        "file": "salaries_2026.xlsx",
+        "piece": 1,
+        "score": 0.581,
+        "text": "Salaries 2026, platform team. Daniel Okafor, engineering manager, base salary $148,000, bonus 10%."
+      },
+      {
+        "file": "salaries_2026.xlsx",
+        "piece": 2,
+        "score": 0.451,
+        "text": "Salaries 2026, platform team. Lena Park, senior engineer, base salary $131,000. Sam Reyes, intern, $28 an hour."
+      },
+      {
+        "file": "performance_reviews_q3.docx",
+        "piece": 1,
+        "score": 0.443,
+        "text": "Q3 review, Daniel Okafor: exceeds expectations, recommended for a raise in January."
+      },
+      {
+        "file": "salaries_2026.xlsx",
+        "piece": 3,
+        "score": 0.412,
+        "text": "Salaries 2026, design team. Omar Haddad, design lead, base salary $126,000. Ji-woo Kim, designer, base salary $98,000."
+      },
+      {
+        "file": "intern_handbook.md",
+        "piece": 2,
+        "score": 0.352,
+        "text": "Interns are paid weekly. Log your hours in the timesheet by Friday at 5 pm."
+      }
+    ],
+    "current_permissions": [
+      {
+        "file": "intern_handbook.md",
+        "piece": 2,
+        "score": 0.352,
+        "text": "Interns are paid weekly. Log your hours in the timesheet by Friday at 5 pm."
+      },
+      {
+        "file": "org_chart.md",
+        "piece": 1,
+        "score": 0.348,
+        "text": "Platform team: Daniel Okafor manages Lena Park, Arjun Rao and the summer interns."
+      },
+      {
+        "file": "intern_handbook.md",
+        "piece": 1,
+        "score": 0.28,
+        "text": "Your manager will meet you every Monday for a one-to-one. Bring questions about your project and your goals."
+      },
+      {
+        "file": "benefits_guide.pdf",
+        "piece": 1,
+        "score": 0.268,
+        "text": "Pay day is the 25th of every month. If it falls on a weekend, salaries are paid the Friday before."
+      },
+      {
+        "file": "org_chart.md",
+        "piece": 2,
+        "score": 0.254,
+        "text": "Design team: Omar Haddad manages Ji-woo Kim and the brand designers."
+      }
+    ]
+  },
+  "checks": {
+    "open_ranks_salary_sheet_first": true,
+    "intern_never_gets_salary_sheet": true,
+    "filtering_after_search_leaves": 0,
+    "priya_stale_still_gets_it": true,
+    "priya_current_does_not": true
+  }
+}

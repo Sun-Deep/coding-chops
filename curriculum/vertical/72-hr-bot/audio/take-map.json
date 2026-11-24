@@ -1,0 +1,16 @@
+[
+  {"stem":1,"speaker":"tara","firstWord":"Ravi","startS":0,"endS":3.98,"text":"Ravi, my HR bot just told the intern his manager's salary!"},
+  {"stem":2,"speaker":"ravi","firstWord":"The","startS":4.52,"endS":8.03,"text":"The one you sent to all four hundred people this morning?"},
+  {"stem":3,"speaker":"tara","firstWord":"Yes","startS":8.35,"endS":11.68,"text":"Yes, but my prompt tells it never to share salaries!"},
+  {"stem":4,"speaker":"ravi","firstWord":"Your","startS":11.98,"endS":16.33,"text":"Your search handed it the salary sheet, because that was the closest match to his question."},
+  {"stem":5,"speaker":"tara","firstWord":"Then","startS":16.69,"endS":20.3,"text":"Then I'll make the prompt stricter. Look, now it refuses!"},
+  {"stem":6,"speaker":"ravi","firstWord":"Look","startS":20.63,"endS":23.8,"text":"Look under the answer, your sources box still shows his row."},
+  {"stem":7,"speaker":"tara","firstWord":"So","startS":24.16,"endS":26.6,"text":"So it leaked before the model even answered?"},
+  {"stem":8,"speaker":"ravi","firstWord":"Yes","startS":26.85,"endS":31.45,"text":"Yes, the search doesn't know who's asking, and a prompt is only a request."},
+  {"stem":9,"speaker":"tara","firstWord":"Then","startS":31.7,"endS":35.16,"text":"Then how is the bot supposed to know the intern can't open that file?"},
+  {"stem":10,"speaker":"ravi","firstWord":"Copy","startS":35.43,"endS":40.29,"text":"Copy each file's permissions onto every piece of it, and only search what their login can open."},
+  {"stem":11,"speaker":"tara","firstWord":"Okay","startS":40.7,"endS":46.38,"text":"Okay, the intern gets nothing now, but Priya left HR last week and still sees it!"},
+  {"stem":12,"speaker":"ravi","firstWord":"Because","startS":46.7,"endS":51.37,"text":"Because your index copied the permissions on the day you built it, and nobody told it she moved."},
+  {"stem":13,"speaker":"tara","firstWord":"So","startS":51.75,"endS":55.47,"text":"So when someone's access changes, the index has to change too?"},
+  {"stem":14,"speaker":"ravi","firstWord":"Right","startS":55.77,"endS":61.2,"text":"Right away, or check the real file on every question, which is slower but never out of date."}
+]

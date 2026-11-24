@@ -1,3 +1,12 @@
+import { HrBotReel, REEL_DURATION as HR_BOT_DURATION } from "./72-hr-bot/Reel";
+import { HrBotCover } from "./72-hr-bot/Cover";
+import { HrBotBilibiliCover } from "./72-hr-bot/BilibiliCover";
+import {
+  HrBotScreen,
+  SCREEN_FRAMES as HR_BOT_SCREEN_FRAMES,
+  SCREEN_H as HR_BOT_SCREEN_H,
+  SCREEN_W as HR_BOT_SCREEN_W,
+} from "./72-hr-bot/Screen";
 import {
   PoisonedPackageReel,
   REEL_DURATION as POISONED_PACKAGE_DURATION,
@@ -200,6 +209,22 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR72-HrBot"
+      component={HrBotReel}
+      durationInFrames={HR_BOT_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR72-Screen"
+      component={HrBotScreen}
+      durationInFrames={HR_BOT_SCREEN_FRAMES}
+      fps={FPS}
+      width={HR_BOT_SCREEN_W}
+      height={HR_BOT_SCREEN_H}
+    />
     <Composition
       id="VR71-PoisonedPackage"
       component={PoisonedPackageReel}
@@ -669,6 +694,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR71-Bilibili-Cover"
         component={PoisonedPackageBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR72-Cover"
+        component={HrBotCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR72-Bilibili-Cover"
+        component={HrBotBilibiliCover}
         width={1920}
         height={1080}
       />

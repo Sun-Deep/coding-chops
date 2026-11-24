@@ -1,0 +1,16 @@
+[
+  {"stem":1,"speaker":"tara","firstWord":"Ravi","startS":0,"endS":5.89,"text":"Ravi, I went to delete twelve banned users' orders, and Postgres says it deleted one million!"},
+  {"stem":2,"speaker":"ravi","firstWord":"That's","startS":6.3,"endS":11.25,"text":"That's every order we have. Tell me you typed BEGIN first."},
+  {"stem":3,"speaker":"tara","firstWord":"I","startS":11.57,"endS":17.98,"text":"I did. But the banned users table doesn't even have a user ID column, so why didn't it fail?"},
+  {"stem":4,"speaker":"ravi","firstWord":"Because","startS":18.32,"endS":22.72,"text":"Because a subquery that can't find a column quietly borrows it from the outer query."},
+  {"stem":5,"speaker":"tara","firstWord":"So","startS":23.16,"endS":27.05,"text":"So every order checked its own user ID against itself?"},
+  {"stem":6,"speaker":"ravi","firstWord":"Yes","startS":27.32,"endS":32.47,"text":"Yes, look at the plan. Inside the subquery, it's reading orders dot user ID."},
+  {"stem":7,"speaker":"tara","firstWord":"Wait","startS":32.95,"endS":38.57,"text":"Wait, I copied this line from the nightly cleanup job, and that runs at two without a BEGIN!"},
+  {"stem":8,"speaker":"ravi","firstWord":"It's","startS":38.86,"endS":42.52,"text":"It's run every night since March. Why hasn't it wiped us already?"},
+  {"stem":9,"speaker":"tara","firstWord":"Because","startS":42.86,"endS":50.06,"text":"Because nobody was banned until today, and an empty list matches nothing. Tonight it has twelve names."},
+  {"stem":10,"speaker":"ravi","firstWord":"Then","startS":50.29,"endS":53.83,"text":"Then fix it now. Put a short table name in front of every column."},
+  {"stem":11,"speaker":"tara","firstWord":"Okay","startS":54.12,"endS":59.06,"text":"Okay, now it's an error, and the hint says I probably meant o dot user ID!"},
+  {"stem":12,"speaker":"ravi","firstWord":"Don't","startS":59.25,"endS":63.52,"text":"Don't take that hint, it's the same mistake again. You want b dot ID."},
+  {"stem":13,"speaker":"tara","firstWord":"240","startS":63.87,"endS":69.13,"text":"Two hundred and forty orders, just those twelve users, and it's committed long before two."},
+  {"stem":14,"speaker":"ravi","firstWord":"Good","startS":69.4,"endS":75.18,"text":"Good. Now run every subquery in that job on its own, because if one fails alone, it's borrowing."}
+]

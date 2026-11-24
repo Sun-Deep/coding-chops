@@ -1,0 +1,14 @@
+{
+  "take": [
+    { "from": "banned", "before": "users", "occurrence": 2, "merge": 1, "text": " banned_users" },
+    { "from": "banned", "before": "users", "text": " banned" },
+    { "from": "users", "before": "orders", "text": " users'" },
+    { "from": "12", "before": "banned", "text": " twelve" },
+    { "from": "begin", "before": "first", "text": " BEGIN" },
+    { "from": "begin", "before": "it's", "text": " BEGIN!" },
+    { "from": "2", "before": "without", "text": " two" },
+    { "from": "2", "before": "good", "text": " two." },
+    { "from": "12", "before": "names", "text": " twelve" },
+    { "from": "12", "before": "users", "text": " twelve" }
+  ]
+}

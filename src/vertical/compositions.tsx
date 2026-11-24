@@ -1,3 +1,15 @@
+import {
+  BannedOrdersScreen,
+  SCREEN_FRAMES as BANNED_ORDERS_SCREEN_FRAMES,
+  SCREEN_H as BANNED_ORDERS_SCREEN_H,
+  SCREEN_W as BANNED_ORDERS_SCREEN_W,
+} from "./73-banned-orders/Screen";
+import {
+  BannedOrdersReel,
+  REEL_DURATION as BANNED_ORDERS_DURATION,
+} from "./73-banned-orders/Reel";
+import { BannedOrdersCover } from "./73-banned-orders/Cover";
+import { BannedOrdersBilibiliCover } from "./73-banned-orders/BilibiliCover";
 import { HrBotReel, REEL_DURATION as HR_BOT_DURATION } from "./72-hr-bot/Reel";
 import { HrBotCover } from "./72-hr-bot/Cover";
 import { HrBotBilibiliCover } from "./72-hr-bot/BilibiliCover";
@@ -209,6 +221,22 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR73-BannedOrders"
+      component={BannedOrdersReel}
+      durationInFrames={BANNED_ORDERS_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR73-Screen"
+      component={BannedOrdersScreen}
+      durationInFrames={BANNED_ORDERS_SCREEN_FRAMES}
+      fps={FPS}
+      width={BANNED_ORDERS_SCREEN_W}
+      height={BANNED_ORDERS_SCREEN_H}
+    />
     <Composition
       id="VR72-HrBot"
       component={HrBotReel}
@@ -706,6 +734,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR73-Cover"
+        component={BannedOrdersCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR73-Bilibili-Cover"
+        component={BannedOrdersBilibiliCover}
         width={1920}
         height={1080}
       />

@@ -1,0 +1,83 @@
+{
+  "conditions": {
+    "postgres": "15.13 (Homebrew)",
+    "machine": "Darwin arm64, Apple M5 Pro",
+    "date": "2026-11-24",
+    "orders": 1000000,
+    "users": 50000,
+    "banned": 12,
+    "banned_ids": [
+      101,
+      2026,
+      3141,
+      4404,
+      7777,
+      9001,
+      12345,
+      18000,
+      23456,
+      31337,
+      40404,
+      49999
+    ],
+    "user_id_of_order": "(id % 50000) + 1",
+    "note": "Made-up tables. Every DELETE runs inside BEGIN and is rolled back."
+  },
+  "tables": {
+    "orders": "id, user_id, total",
+    "banned_users": "id, reason"
+  },
+  "empty": {
+    "query": "DELETE FROM orders WHERE user_id IN (SELECT user_id FROM banned_users);",
+    "banned_rows": 0,
+    "result": "DELETE 0",
+    "ms": 240.477
+  },
+  "banned": {
+    "query": "DELETE FROM orders WHERE user_id IN (SELECT user_id FROM banned_users);",
+    "banned_rows": 12,
+    "result": "DELETE 1000000",
+    "ms": 592.817,
+    "orders_before": 1000000,
+    "orders_inside_transaction_after": 0,
+    "orders_after_rollback": 1000000
+  },
+  "plan": [
+    "Delete on public.orders",
+    "  ->  Seq Scan on public.orders",
+    "        Output: orders.ctid",
+    "        Filter: (SubPlan 1)",
+    "        SubPlan 1",
+    "          ->  Seq Scan on public.banned_users",
+    "                Output: orders.user_id",
+    "Time: 0.378 ms"
+  ],
+  "alone": {
+    "query": "SELECT user_id FROM banned_users;",
+    "error": "ERROR:  column \"user_id\" does not exist\nLINE 1: SELECT user_id FROM banned_users;\n               ^"
+  },
+  "qualified_wrong": {
+    "query": "DELETE FROM orders o WHERE o.user_id IN (SELECT b.user_id FROM banned_users b);",
+    "error": "ERROR:  column b.user_id does not exist\nLINE 1: DELETE FROM orders o WHERE o.user_id IN (SELECT b.user_id FR...\n                                                        ^\nHINT:  Perhaps you meant to reference the column \"o.user_id\"."
+  },
+  "took_the_hint": {
+    "query": "DELETE FROM orders o WHERE o.user_id IN (SELECT o.user_id FROM banned_users b);",
+    "result": "DELETE 1000000",
+    "ms": 591.67
+  },
+  "qualified_right": {
+    "query": "DELETE FROM orders o WHERE o.user_id IN (SELECT b.id FROM banned_users b);",
+    "orders_by_banned_users": 240,
+    "result": "DELETE 240",
+    "ms": 0.266
+  },
+  "checks": {
+    "empty_list_deletes_nothing": true,
+    "twelve_bans_delete_every_order": true,
+    "rollback_brings_them_back": true,
+    "inner_query_fails_alone": true,
+    "alias_turns_it_into_an_error": true,
+    "the_hint_deletes_every_order": true,
+    "right_query_deletes_only_banned": true
+  }
+}

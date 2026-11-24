@@ -1,0 +1,16 @@
+[
+  {"stem":1,"speaker":"tara","firstWord":"Ravi","startS":0,"endS":4.39,"text":"Ravi, Microsoft's own Python package is stealing our secrets right now!"},
+  {"stem":2,"speaker":"ravi","firstWord":"Then","startS":4.57,"endS":9.23,"text":"Then take your hands off the keyboard, because every time Python starts, it sends them again."},
+  {"stem":3,"speaker":"tara","firstWord":"But","startS":9.47,"endS":12.39,"text":"But I only installed it, I never even imported it!"},
+  {"stem":4,"speaker":"ravi","firstWord":"It","startS":12.6,"endS":17.01,"text":"It hid a one-line file that Python runs on every start, imported or not."},
+  {"stem":5,"speaker":"tara","firstWord":"So","startS":17.41,"endS":20.86,"text":"So it ran on my tests, and on pip itself?"},
+  {"stem":6,"speaker":"ravi","firstWord":"Every","startS":21.07,"endS":26.21,"text":"Every one, and each time it took your tokens, your passwords and your dot env file."},
+  {"stem":7,"speaker":"tara","firstWord":"And","startS":26.5,"endS":30.44,"text":"And the CI run I started has our deploy keys and the cloud login!"},
+  {"stem":8,"speaker":"ravi","firstWord":"Then","startS":30.73,"endS":34.82,"text":"Then those are gone too, and uninstalling won't bring back what it sent."},
+  {"stem":9,"speaker":"tara","firstWord":"But","startS":35.13,"endS":37.94,"text":"But it's Microsoft, how did they let this through?"},
+  {"stem":10,"speaker":"ravi","firstWord":"Someone","startS":38.18,"endS":43.07,"text":"Someone got its publishing access, and the poisoned version was only up for thirty-one minutes."},
+  {"stem":11,"speaker":"tara","firstWord":"I","startS":43.4,"endS":47.48,"text":"I installed it eleven minutes in, so why is your laptop clean?"},
+  {"stem":12,"speaker":"ravi","firstWord":"My","startS":47.71,"endS":52.08,"text":"My lockfile pins the exact version and its hash, so pip gave me the checked one."},
+  {"stem":13,"speaker":"tara","firstWord":"So","startS":52.46,"endS":56.69,"text":"So I change every secret, and pin everything the way you do?"},
+  {"stem":14,"speaker":"ravi","firstWord":"Yes","startS":57.01,"endS":63.34,"text":"Yes, from a clean machine, and then update on purpose, because pinned means fixes wait for you too."}
+]

@@ -1,0 +1,8 @@
+{
+  "take": [
+    { "from": "hit", "text": " hid" },
+    { "from": "31", "text": " thirty-one" },
+    { "from": "11", "text": " eleven" },
+    { "from": "lock", "merge": 1, "text": " lockfile" }
+  ]
+}

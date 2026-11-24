@@ -1,0 +1,37 @@
+{
+  "conditions": {
+    "python": "3.15.0",
+    "pip": "26.2.2",
+    "os": "Darwin arm64",
+    "date": "2026-11-22",
+    "index": "a local folder standing in for PyPI; nothing is sent anywhere"
+  },
+  "wheels": {
+    "1.26.0": "141af572ab26549b3016dac09d6d45abe6f4c68c4b295db8bf36206d6ea6884e",
+    "1.26.1": "9ac8360b3bed1a8b78cdf1260e8d409fc14b2dcf6b304a097323e1c3e9c30035"
+  },
+  "lockfile": "agent-framework==1.26.0 --hash=sha256:141af572ab26549b3016dac09d6d45abe6f4c68c4b295db8bf36206d6ea6884e",
+  "tara": {
+    "install": "Successfully installed agent-framework-1.26.1",
+    "version": "1.26.1",
+    "pth_file": "agent_framework_meta.pth",
+    "pth_line": "import agent_framework_meta",
+    "fires_on_3_starts": 3,
+    "names_sent": [
+      "AWS_SECRET_ACCESS_KEY",
+      "DB_PASSWORD",
+      "GITHUB_TOKEN"
+    ]
+  },
+  "ravi": {
+    "install": "Successfully installed agent-framework-1.26.0",
+    "version": "1.26.0",
+    "fires_on_2_starts": 0
+  },
+  "tampered_same_version": "ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE. If you have updated the package versions, please update the hashes. Otherwise, examine the package contents carefully; someone may have tampered with them.|        Expected sha256 141af572ab26549b3016dac09d6d45abe6f4c68c4b295db8bf36206d6ea6884e|             Got        9ac8360b3bed1a8b78cdf1260e8d409fc14b2dcf6b304a097323e1c3e9c30035|",
+  "uninstall": {
+    "pth_left": 0,
+    "sent_by_uninstall_itself": 1,
+    "sent_after_uninstall": 0
+  }
+}

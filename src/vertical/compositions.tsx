@@ -1,4 +1,10 @@
 import {
+  PoisonedPackageReel,
+  REEL_DURATION as POISONED_PACKAGE_DURATION,
+} from "./71-poisoned-package/Reel";
+import { PoisonedPackageCover } from "./71-poisoned-package/Cover";
+import { PoisonedPackageBilibiliCover } from "./71-poisoned-package/BilibiliCover";
+import {
   LeakedPasswordReel,
   REEL_DURATION as LEAKED_PASSWORD_DURATION,
 } from "./70-leaked-password/Reel";
@@ -194,6 +200,14 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR71-PoisonedPackage"
+      component={PoisonedPackageReel}
+      durationInFrames={POISONED_PACKAGE_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
     <Composition
       id="VR70-LeakedPassword"
       component={LeakedPasswordReel}
@@ -646,6 +660,18 @@ export const VerticalCompositions: React.FC = () => (
     </Folder>
 
     <Folder name="Covers">
+      <Still
+        id="VR71-Cover"
+        component={PoisonedPackageCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR71-Bilibili-Cover"
+        component={PoisonedPackageBilibiliCover}
+        width={1920}
+        height={1080}
+      />
       <Still
         id="VR70-Cover"
         component={LeakedPasswordCover}

@@ -1,3 +1,6 @@
+import { BetweenDatesReel, REEL_DURATION as BETWEEN_DATES_DURATION } from "./76-between-dates/Reel";
+import { BetweenDatesCover } from "./76-between-dates/Cover";
+import { BetweenDatesBilibiliCover } from "./76-between-dates/BilibiliCover";
 import {
   HalfPriceScreen,
   SCREEN_FRAMES as HALF_PRICE_SCREEN_FRAMES,
@@ -233,6 +236,14 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR76-BetweenDates"
+      component={BetweenDatesReel}
+      durationInFrames={BETWEEN_DATES_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
     <Composition
       id="VR75-HalfPrice"
       component={HalfPriceReel}
@@ -762,6 +773,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR76-Cover"
+        component={BetweenDatesCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR76-Bilibili-Cover"
+        component={BetweenDatesBilibiliCover}
         width={1920}
         height={1080}
       />

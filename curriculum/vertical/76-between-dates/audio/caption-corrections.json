@@ -1,0 +1,51 @@
+{
+  "take": [
+    {
+      "from": "created",
+      "merge": 1,
+      "text": " created_at"
+    },
+    {
+      "from": "1159",
+      "text": " 11:59"
+    },
+    {
+      "from": "greater",
+      "before": "than",
+      "text": " Greater"
+    },
+    {
+      "from": "than",
+      "before": "or",
+      "text": " than"
+    },
+    {
+      "from": "equal",
+      "before": "and",
+      "text": " equal,"
+    },
+    {
+      "from": "less",
+      "before": "than",
+      "occurrence": -1,
+      "text": " less"
+    },
+    {
+      "from": "than",
+      "before": "the",
+      "text": " than"
+    },
+    {
+      "from": "greater",
+      "before": "than",
+      "occurrence": -1,
+      "text": " greater"
+    },
+    {
+      "from": "than",
+      "before": "or",
+      "occurrence": -1,
+      "text": " than"
+    }
+  ]
+}

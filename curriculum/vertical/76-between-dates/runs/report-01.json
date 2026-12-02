@@ -1,0 +1,129 @@
+{
+  "conditions": {
+    "postgres": "15.13 (Homebrew)",
+    "machine": "Darwin arm64, Apple M5 Pro",
+    "date": "2026-12-01",
+    "column": "created_at timestamp (microseconds), UTC",
+    "note": "Made-up orders, seeded with setseed(0.76)."
+  },
+  "november": {
+    "count": 14900,
+    "sum": "1335335.34"
+  },
+  "cyber_monday": {
+    "count": 4100,
+    "sum": "366642.92"
+  },
+  "black_friday": {
+    "count": 2400,
+    "sum": "213851.74"
+  },
+  "last_second": {
+    "count": 12,
+    "sum": "1043.36"
+  },
+  "last_second_sample": [
+    "2026-11-30 23:59:59.145863",
+    "2026-11-30 23:59:59.206525",
+    "2026-11-30 23:59:59.217609",
+    "2026-11-30 23:59:59.296538",
+    "2026-11-30 23:59:59.382381",
+    "2026-11-30 23:59:59.432408",
+    "2026-11-30 23:59:59.566667",
+    "2026-11-30 23:59:59.590388",
+    "2026-11-30 23:59:59.729838",
+    "2026-11-30 23:59:59.769659",
+    "2026-11-30 23:59:59.774641",
+    "2026-11-30 23:59:59.793398"
+  ],
+  "cyber_monday_per_hour": [
+    150,
+    115,
+    122,
+    113,
+    137,
+    106,
+    127,
+    142,
+    149,
+    146,
+    122,
+    122,
+    130,
+    135,
+    140,
+    121,
+    151,
+    127,
+    138,
+    147,
+    145,
+    148,
+    130,
+    1037
+  ],
+  "december_orders": [
+    "2026-12-01 00:00:00.000412",
+    "2026-12-01 00:00:03.18"
+  ],
+  "first_of_cyber_monday": "2026-11-30 00:00:00.599426",
+  "literal": "2026-11-30 00:00:00",
+  "per_day": [
+    26613,
+    25760,
+    27078,
+    27523,
+    26620,
+    27316,
+    27546,
+    27535,
+    25886,
+    27074,
+    27683,
+    27507,
+    28019,
+    28021,
+    26166,
+    27025,
+    28212,
+    27709,
+    26744,
+    27739,
+    27594,
+    24964,
+    25846,
+    27278,
+    26163,
+    26246,
+    213852,
+    27150,
+    25827,
+    366643
+  ],
+  "between": {
+    "query": "SELECT count(*), sum(total) FROM orders\nWHERE created_at BETWEEN '2026-11-01' AND '2026-11-30';",
+    "count": 10800,
+    "sum": "968692.42"
+  },
+  "between_235959": {
+    "query": "SELECT count(*), sum(total) FROM orders\nWHERE created_at BETWEEN '2026-11-01' AND '2026-11-30 23:59:59';",
+    "count": 14888,
+    "sum": "1334291.98"
+  },
+  "half_open": {
+    "query": "SELECT count(*), sum(total) FROM orders\nWHERE created_at >= '2026-11-01' AND created_at < '2026-12-01';",
+    "count": 14900,
+    "sum": "1335335.34"
+  },
+  "missing_from_between": {
+    "count": 4100,
+    "sum": "366642.92"
+  },
+  "checks": {
+    "literal_is_midnight": true,
+    "between_leaves_out_cyber_monday": true,
+    "between_235959_misses_the_last_second": true,
+    "half_open_is_all_november": true,
+    "december_left_out": true
+  }
+}

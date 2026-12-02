@@ -1,0 +1,14 @@
+[
+  {"stem": 1, "speaker": "egg", "firstWord": "Potato", "startS": 0, "endS": 4.37, "text": "Potato, our November report says Cyber Monday made zero dollars!"},
+  {"stem": 2, "speaker": "potato", "firstWord": "Zero", "startS": 4.57, "endS": 8.23, "text": "Zero? Cyber Monday was our biggest day of the whole year."},
+  {"stem": 3, "speaker": "egg", "firstWord": "I", "startS": 8.52, "endS": 13.82, "text": "I wrote created at between November first and November thirtieth, so the thirtieth is in there."},
+  {"stem": 4, "speaker": "potato", "firstWord": "Only", "startS": 14.07, "endS": 20.65, "text": "Only its first instant. November thirtieth means midnight, so every order after twelve AM is left out."},
+  {"stem": 5, "speaker": "egg", "firstWord": "That's", "startS": 20.88, "endS": 25.83, "text": "That's four thousand one hundred orders, and the boss already sent this report to the investors!"},
+  {"stem": 6, "speaker": "potato", "firstWord": "Then", "startS": 26.02, "endS": 27.67, "text": "Then fix it before they read it."},
+  {"stem": 7, "speaker": "egg", "firstWord": "Easy", "startS": 27.89, "endS": 31.31, "text": "Easy, I'll end it at eleven fifty nine and fifty nine seconds."},
+  {"stem": 8, "speaker": "potato", "firstWord": "That", "startS": 31.52, "endS": 37.75, "text": "That still loses the last second. Our timestamps keep microseconds, and twelve orders landed in it."},
+  {"stem": 9, "speaker": "egg", "firstWord": "Then", "startS": 37.96, "endS": 40.15, "text": "Then how do I ask for all of November?"},
+  {"stem": 10, "speaker": "potato", "firstWord": "Greater", "startS": 40.37, "endS": 47.85, "text": "Greater than or equal to November first, and less than December first. December first at midnight is never a November order."},
+  {"stem": 11, "speaker": "egg", "firstWord": "1.33", "startS": 48.19, "endS": 52.89, "text": "One point three three million, Cyber Monday included. Sending it to the boss now."},
+  {"stem": 12, "speaker": "potato", "firstWord": "Good", "startS": 53.11, "endS": 59.1, "text": "Good. For any time range, start with greater than or equal, and end with less than the next day."}
+]

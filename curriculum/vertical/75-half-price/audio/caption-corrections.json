@@ -1,0 +1,122 @@
+{
+  "take": [
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "",
+      "drop": true
+    },
+    {
+      "from": "price",
+      "before": "every",
+      "text": " price!"
+    },
+    {
+      "from": "wrote",
+      "before": "category",
+      "text": " wrote!"
+    },
+    {
+      "from": "and",
+      "before": "before",
+      "text": " AND"
+    },
+    {
+      "from": "or",
+      "before": "the",
+      "text": " OR,"
+    },
+    {
+      "from": "2000",
+      "text": " two thousand"
+    },
+    {
+      "from": "price",
+      "before": "so",
+      "text": " price,"
+    },
+    {
+      "from": "so",
+      "before": "running",
+      "text": " so"
+    },
+    {
+      "from": "3250",
+      "text": " $32.50."
+    },
+    {
+      "from": "360",
+      "text": " 360,"
+    },
+    {
+      "from": "only",
+      "before": "nike",
+      "occurrence": -1,
+      "text": " only"
+    },
+    {
+      "from": "anywhere",
+      "text": " any WHERE"
+    },
+    {
+      "from": "or",
+      "before": "in",
+      "text": " OR"
+    },
+    {
+      "from": "brackets",
+      "before": "even",
+      "text": " brackets,"
+    },
+    {
+      "from": "even",
+      "text": " even"
+    }
+  ]
+}

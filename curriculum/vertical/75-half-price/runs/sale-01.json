@@ -1,0 +1,388 @@
+{
+  "conditions": {
+    "postgres": "15.13 (Homebrew)",
+    "machine": "Darwin arm64, Apple M5 Pro",
+    "date": "2026-11-26",
+    "products": 6000,
+    "orders_placed_before_the_fix": 41,
+    "note": "Made-up catalogue, seeded. products_backup is last night's copy."
+  },
+  "catalogue": {
+    "products": 6000,
+    "shoes": 2160,
+    "nike_shoes": 270,
+    "nike_bags": 90,
+    "other_brand_shoes": 1890,
+    "hero": {
+      "id": 1000,
+      "brand": "Nike",
+      "category": "shoes",
+      "price": "130.00"
+    }
+  },
+  "plan": [
+    "Update on products",
+    "  ->  Seq Scan on products",
+    "        Filter: ((category = 'shoes'::text) OR ((category = 'bags'::text) AND (brand = 'Nike'::text)))"
+  ],
+  "plan_right": [
+    "Update on products",
+    "  ->  Seq Scan on products",
+    "        Filter: ((brand = 'Nike'::text) AND ((category = 'shoes'::text) OR (category = 'bags'::text)))"
+  ],
+  "wrong": {
+    "query": "UPDATE products SET price = price * 0.5\nWHERE category = 'shoes' OR category = 'bags' AND brand = 'Nike';",
+    "result": "UPDATE 2250",
+    "hero_price": "65.00",
+    "halved_other_brand_shoes": 1890,
+    "halved_nike_bags": 90,
+    "halved_total": 2250,
+    "sample": [
+      {
+        "id": 1,
+        "brand": "Reebok",
+        "category": "shoes",
+        "was": "149.99",
+        "now": "75.00"
+      },
+      {
+        "id": 4,
+        "brand": "Asics",
+        "category": "shoes",
+        "was": "89.99",
+        "now": "45.00"
+      },
+      {
+        "id": 7,
+        "brand": "Adidas",
+        "category": "shoes",
+        "was": "139.99",
+        "now": "70.00"
+      },
+      {
+        "id": 8,
+        "brand": "Nike",
+        "category": "shoes",
+        "was": "119.99",
+        "now": "60.00"
+      },
+      {
+        "id": 11,
+        "brand": "Vans",
+        "category": "shoes",
+        "was": "59.99",
+        "now": "30.00"
+      },
+      {
+        "id": 14,
+        "brand": "Puma",
+        "category": "shoes",
+        "was": "109.99",
+        "now": "55.00"
+      },
+      {
+        "id": 18,
+        "brand": "Converse",
+        "category": "shoes",
+        "was": "139.99",
+        "now": "70.00"
+      },
+      {
+        "id": 21,
+        "brand": "New Balance",
+        "category": "shoes",
+        "was": "79.99",
+        "now": "40.00"
+      },
+      {
+        "id": 136,
+        "brand": "Nike",
+        "category": "bags",
+        "was": "74.99",
+        "now": "37.50"
+      }
+    ]
+  },
+  "orders": {
+    "list": [
+      {
+        "id": 1,
+        "brand": "Vans",
+        "was": "59.99",
+        "paid": "30.00"
+      },
+      {
+        "id": 2,
+        "brand": "New Balance",
+        "was": "79.99",
+        "paid": "40.00"
+      },
+      {
+        "id": 3,
+        "brand": "Adidas",
+        "was": "99.99",
+        "paid": "50.00"
+      },
+      {
+        "id": 4,
+        "brand": "Reebok",
+        "was": "119.99",
+        "paid": "60.00"
+      },
+      {
+        "id": 5,
+        "brand": "Puma",
+        "was": "139.99",
+        "paid": "70.00"
+      },
+      {
+        "id": 6,
+        "brand": "Converse",
+        "was": "69.99",
+        "paid": "35.00"
+      },
+      {
+        "id": 7,
+        "brand": "Asics",
+        "was": "89.99",
+        "paid": "45.00"
+      },
+      {
+        "id": 8,
+        "brand": "Reebok",
+        "was": "109.99",
+        "paid": "55.00"
+      },
+      {
+        "id": 9,
+        "brand": "Vans",
+        "was": "129.99",
+        "paid": "65.00"
+      },
+      {
+        "id": 10,
+        "brand": "New Balance",
+        "was": "149.99",
+        "paid": "75.00"
+      },
+      {
+        "id": 11,
+        "brand": "Asics",
+        "was": "89.99",
+        "paid": "45.00"
+      },
+      {
+        "id": 12,
+        "brand": "Converse",
+        "was": "59.99",
+        "paid": "30.00"
+      },
+      {
+        "id": 13,
+        "brand": "Puma",
+        "was": "109.99",
+        "paid": "55.00"
+      },
+      {
+        "id": 14,
+        "brand": "Converse",
+        "was": "149.99",
+        "paid": "75.00"
+      },
+      {
+        "id": 15,
+        "brand": "Adidas",
+        "was": "59.99",
+        "paid": "30.00"
+      },
+      {
+        "id": 16,
+        "brand": "Reebok",
+        "was": "79.99",
+        "paid": "40.00"
+      },
+      {
+        "id": 17,
+        "brand": "Vans",
+        "was": "99.99",
+        "paid": "50.00"
+      },
+      {
+        "id": 18,
+        "brand": "New Balance",
+        "was": "119.99",
+        "paid": "60.00"
+      },
+      {
+        "id": 19,
+        "brand": "Converse",
+        "was": "139.99",
+        "paid": "70.00"
+      },
+      {
+        "id": 20,
+        "brand": "Asics",
+        "was": "159.99",
+        "paid": "80.00"
+      },
+      {
+        "id": 21,
+        "brand": "Puma",
+        "was": "69.99",
+        "paid": "35.00"
+      },
+      {
+        "id": 22,
+        "brand": "Vans",
+        "was": "89.99",
+        "paid": "45.00"
+      },
+      {
+        "id": 23,
+        "brand": "New Balance",
+        "was": "109.99",
+        "paid": "55.00"
+      },
+      {
+        "id": 24,
+        "brand": "Reebok",
+        "was": "159.99",
+        "paid": "80.00"
+      },
+      {
+        "id": 25,
+        "brand": "Adidas",
+        "was": "129.99",
+        "paid": "65.00"
+      },
+      {
+        "id": 26,
+        "brand": "Vans",
+        "was": "69.99",
+        "paid": "35.00"
+      },
+      {
+        "id": 27,
+        "brand": "Converse",
+        "was": "109.99",
+        "paid": "55.00"
+      },
+      {
+        "id": 28,
+        "brand": "Asics",
+        "was": "129.99",
+        "paid": "65.00"
+      },
+      {
+        "id": 29,
+        "brand": "Puma",
+        "was": "149.99",
+        "paid": "75.00"
+      },
+      {
+        "id": 30,
+        "brand": "Vans",
+        "was": "59.99",
+        "paid": "30.00"
+      },
+      {
+        "id": 31,
+        "brand": "New Balance",
+        "was": "79.99",
+        "paid": "40.00"
+      },
+      {
+        "id": 32,
+        "brand": "Adidas",
+        "was": "99.99",
+        "paid": "50.00"
+      },
+      {
+        "id": 33,
+        "brand": "Asics",
+        "was": "119.99",
+        "paid": "60.00"
+      },
+      {
+        "id": 34,
+        "brand": "Puma",
+        "was": "139.99",
+        "paid": "70.00"
+      },
+      {
+        "id": 35,
+        "brand": "Asics",
+        "was": "99.99",
+        "paid": "50.00"
+      },
+      {
+        "id": 36,
+        "brand": "Converse",
+        "was": "69.99",
+        "paid": "35.00"
+      },
+      {
+        "id": 37,
+        "brand": "Reebok",
+        "was": "119.99",
+        "paid": "60.00"
+      },
+      {
+        "id": 38,
+        "brand": "Vans",
+        "was": "139.99",
+        "paid": "70.00"
+      },
+      {
+        "id": 39,
+        "brand": "New Balance",
+        "was": "159.99",
+        "paid": "80.00"
+      },
+      {
+        "id": 40,
+        "brand": "Adidas",
+        "was": "69.99",
+        "paid": "35.00"
+      },
+      {
+        "id": 41,
+        "brand": "Asics",
+        "was": "89.99",
+        "paid": "45.00"
+      }
+    ],
+    "placed": 41,
+    "paid": "2195.00",
+    "full_price": "4389.59",
+    "lost": "2194.59"
+  },
+  "again": {
+    "query": "UPDATE products SET price = price * 0.5\nWHERE (category = 'shoes' OR category = 'bags') AND brand = 'Nike';",
+    "result": "UPDATE 360",
+    "hero_price": "32.50"
+  },
+  "restore": {
+    "query": "UPDATE products p SET price = b.price\nFROM products_backup b\nWHERE p.id = b.id AND p.price <> b.price;",
+    "result": "UPDATE 2250",
+    "differing_after": 0
+  },
+  "right": {
+    "query": "UPDATE products SET price = price * 0.5\nWHERE (category = 'shoes' OR category = 'bags') AND brand = 'Nike';",
+    "result": "UPDATE 360",
+    "hero_price": "65.00",
+    "halved_off_sale": 0,
+    "halved_on_sale": 360
+  },
+  "checks": {
+    "wrong_halves_every_shoe_and_nike_bags": true,
+    "wrong_halves_other_brands": true,
+    "plan_shows_and_inside_brackets": true,
+    "hero_halved": true,
+    "again_halves_twice": true,
+    "restore_puts_back_every_changed_row": true,
+    "right_halves_only_nike_shoes_and_bags": true,
+    "hero_halved_once": true,
+    "orders_placed": true
+  }
+}

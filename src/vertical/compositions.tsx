@@ -1,4 +1,16 @@
 import {
+  HalfPriceScreen,
+  SCREEN_FRAMES as HALF_PRICE_SCREEN_FRAMES,
+  SCREEN_H as HALF_PRICE_SCREEN_H,
+  SCREEN_W as HALF_PRICE_SCREEN_W,
+} from "./75-half-price/Screen";
+import {
+  HalfPriceReel,
+  REEL_DURATION as HALF_PRICE_DURATION,
+} from "./75-half-price/Reel";
+import { HalfPriceCover } from "./75-half-price/Cover";
+import { HalfPriceBilibiliCover } from "./75-half-price/BilibiliCover";
+import {
   BannedOrdersScreen,
   SCREEN_FRAMES as BANNED_ORDERS_SCREEN_FRAMES,
   SCREEN_H as BANNED_ORDERS_SCREEN_H,
@@ -221,6 +233,22 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR75-HalfPrice"
+      component={HalfPriceReel}
+      durationInFrames={HALF_PRICE_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR75-Screen"
+      component={HalfPriceScreen}
+      durationInFrames={HALF_PRICE_SCREEN_FRAMES}
+      fps={FPS}
+      width={HALF_PRICE_SCREEN_W}
+      height={HALF_PRICE_SCREEN_H}
+    />
     <Composition
       id="VR73-BannedOrders"
       component={BannedOrdersReel}
@@ -734,6 +762,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR75-Cover"
+        component={HalfPriceCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR75-Bilibili-Cover"
+        component={HalfPriceBilibiliCover}
         width={1920}
         height={1080}
       />

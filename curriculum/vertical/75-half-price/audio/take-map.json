@@ -1,0 +1,14 @@
+[
+  {"stem": 1, "speaker": "egg", "firstWord": "Potato", "startS": 0, "endS": 3.4, "text": "Potato, every shoe in our store just went half price!"},
+  {"stem": 2, "speaker": "potato", "firstWord": "Every", "startS": 3.62, "endS": 8.29, "text": "Every shoe? The Black Friday sale was only for Nike shoes and Nike bags."},
+  {"stem": 3, "speaker": "egg", "firstWord": "That's", "startS": 8.5, "endS": 14.37, "text": "That's what I wrote! Category is shoes or category is bags, and brand is Nike."},
+  {"stem": 4, "speaker": "potato", "firstWord": "But", "startS": 14.62, "endS": 22.98, "text": "But SQL does AND before OR, the way you multiply before you add, so it read every shoe, or Nike bags."},
+  {"stem": 5, "speaker": "egg", "firstWord": "It", "startS": 23.22, "endS": 29.45, "text": "It changed over two thousand prices, and people are buying them right now! I'll add brackets and run it again."},
+  {"stem": 6, "speaker": "potato", "firstWord": "Don't", "startS": 29.56, "endS": 35.31, "text": "Don't! Every Nike item is already half price, so running it again halves them a second time."},
+  {"stem": 7, "speaker": "egg", "firstWord": "So", "startS": 35.57, "endS": 39.58, "text": "So that hundred and thirty dollar Nike would sell for thirty two fifty."},
+  {"stem": 8, "speaker": "potato", "firstWord": "Put", "startS": 39.84, "endS": 45.47, "text": "Put every price back from last night's backup first, and then run the sale once, with brackets."},
+  {"stem": 9, "speaker": "egg", "firstWord": "Okay", "startS": 45.75, "endS": 52.14, "text": "Okay, every price is back, and the sale changed three hundred and sixty, only Nike shoes and Nike bags."},
+  {"stem": 10, "speaker": "potato", "firstWord": "And", "startS": 52.41, "endS": 55.75, "text": "And the forty one orders people already placed at half price?"},
+  {"stem": 11, "speaker": "egg", "firstWord": "We", "startS": 56.06, "endS": 62.12, "text": "We keep them. Losing twenty two hundred dollars is better than forty one angry customers on Black Friday."},
+  {"stem": 12, "speaker": "potato", "firstWord": "Good", "startS": 62.39, "endS": 67.8, "text": "Good. From now on, any WHERE with an OR in it gets brackets, even when you're sure."}
+]

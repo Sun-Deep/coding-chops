@@ -1,0 +1,1241 @@
+[
+  {
+    "text": " Potato,",
+    "startMs": 70,
+    "endMs": 850,
+    "timestampMs": 460,
+    "confidence": 0.825444
+  },
+  {
+    "text": " every",
+    "startMs": 850,
+    "endMs": 1020,
+    "timestampMs": 935,
+    "confidence": 0.991403
+  },
+  {
+    "text": " shoe",
+    "startMs": 1020,
+    "endMs": 1320,
+    "timestampMs": 1170,
+    "confidence": 0.993949
+  },
+  {
+    "text": " in",
+    "startMs": 1320,
+    "endMs": 1470,
+    "timestampMs": 1395,
+    "confidence": 0.994287
+  },
+  {
+    "text": " our",
+    "startMs": 1470,
+    "endMs": 1690,
+    "timestampMs": 1580,
+    "confidence": 0.993779
+  },
+  {
+    "text": " store",
+    "startMs": 1690,
+    "endMs": 2100,
+    "timestampMs": 1895,
+    "confidence": 0.998407
+  },
+  {
+    "text": " just",
+    "startMs": 2100,
+    "endMs": 2400,
+    "timestampMs": 2250,
+    "confidence": 0.958122
+  },
+  {
+    "text": " went",
+    "startMs": 2400,
+    "endMs": 2870,
+    "timestampMs": 2635,
+    "confidence": 0.984819
+  },
+  {
+    "text": " half",
+    "startMs": 2870,
+    "endMs": 3000,
+    "timestampMs": 2935,
+    "confidence": 0.992685
+  },
+  {
+    "text": " price!",
+    "startMs": 3000,
+    "endMs": 3400,
+    "timestampMs": 3200,
+    "confidence": 0.920799
+  },
+  {
+    "text": " Every",
+    "startMs": 3680,
+    "endMs": 4120,
+    "timestampMs": 3900,
+    "confidence": 0.994112
+  },
+  {
+    "text": " shoe?",
+    "startMs": 4120,
+    "endMs": 4760,
+    "timestampMs": 4440,
+    "confidence": 0.990652
+  },
+  {
+    "text": " The",
+    "startMs": 4760,
+    "endMs": 4940,
+    "timestampMs": 4850,
+    "confidence": 0.991378
+  },
+  {
+    "text": " Black",
+    "startMs": 4940,
+    "endMs": 5270,
+    "timestampMs": 5105,
+    "confidence": 0.928623
+  },
+  {
+    "text": " Friday",
+    "startMs": 5270,
+    "endMs": 5620,
+    "timestampMs": 5445,
+    "confidence": 0.989029
+  },
+  {
+    "text": " sale",
+    "startMs": 5620,
+    "endMs": 5880,
+    "timestampMs": 5750,
+    "confidence": 0.957269
+  },
+  {
+    "text": " was",
+    "startMs": 5880,
+    "endMs": 6040,
+    "timestampMs": 5960,
+    "confidence": 0.937551
+  },
+  {
+    "text": " only",
+    "startMs": 6040,
+    "endMs": 6240,
+    "timestampMs": 6140,
+    "confidence": 0.987724
+  },
+  {
+    "text": " for",
+    "startMs": 6240,
+    "endMs": 6400,
+    "timestampMs": 6320,
+    "confidence": 0.534193
+  },
+  {
+    "text": " Nike",
+    "startMs": 6400,
+    "endMs": 6760,
+    "timestampMs": 6580,
+    "confidence": 0.970363
+  },
+  {
+    "text": " shoes",
+    "startMs": 6760,
+    "endMs": 7220,
+    "timestampMs": 6990,
+    "confidence": 0.981135
+  },
+  {
+    "text": " and",
+    "startMs": 7220,
+    "endMs": 7480,
+    "timestampMs": 7350,
+    "confidence": 0.998624
+  },
+  {
+    "text": " Nike",
+    "startMs": 7480,
+    "endMs": 7830,
+    "timestampMs": 7655,
+    "confidence": 0.999535
+  },
+  {
+    "text": " bags.",
+    "startMs": 7830,
+    "endMs": 8290,
+    "timestampMs": 8060,
+    "confidence": 0.997784
+  },
+  {
+    "text": " That's",
+    "startMs": 8520,
+    "endMs": 8920,
+    "timestampMs": 8720,
+    "confidence": 0.999504
+  },
+  {
+    "text": " what",
+    "startMs": 8920,
+    "endMs": 9190,
+    "timestampMs": 9055,
+    "confidence": 0.99934
+  },
+  {
+    "text": " I",
+    "startMs": 9190,
+    "endMs": 9250,
+    "timestampMs": 9220,
+    "confidence": 0.999035
+  },
+  {
+    "text": " wrote!",
+    "startMs": 9250,
+    "endMs": 9840,
+    "timestampMs": 9545,
+    "confidence": 0.999615
+  },
+  {
+    "text": " Category",
+    "startMs": 9840,
+    "endMs": 10520,
+    "timestampMs": 10180,
+    "confidence": 0.960704
+  },
+  {
+    "text": " is",
+    "startMs": 10520,
+    "endMs": 10690,
+    "timestampMs": 10605,
+    "confidence": 0.987931
+  },
+  {
+    "text": " shoes",
+    "startMs": 10690,
+    "endMs": 11200,
+    "timestampMs": 10945,
+    "confidence": 0.969213
+  },
+  {
+    "text": " or",
+    "startMs": 11200,
+    "endMs": 11350,
+    "timestampMs": 11275,
+    "confidence": 0.597795
+  },
+  {
+    "text": " category",
+    "startMs": 11350,
+    "endMs": 12340,
+    "timestampMs": 11845,
+    "confidence": 0.972886
+  },
+  {
+    "text": " is",
+    "startMs": 12340,
+    "endMs": 12490,
+    "timestampMs": 12415,
+    "confidence": 0.985853
+  },
+  {
+    "text": " bags",
+    "startMs": 12490,
+    "endMs": 12990,
+    "timestampMs": 12740,
+    "confidence": 0.999554
+  },
+  {
+    "text": " and",
+    "startMs": 12990,
+    "endMs": 13240,
+    "timestampMs": 13115,
+    "confidence": 0.408338
+  },
+  {
+    "text": " brand",
+    "startMs": 13240,
+    "endMs": 13710,
+    "timestampMs": 13475,
+    "confidence": 0.99704
+  },
+  {
+    "text": " is",
+    "startMs": 13710,
+    "endMs": 13890,
+    "timestampMs": 13800,
+    "confidence": 0.998647
+  },
+  {
+    "text": " Nike.",
+    "startMs": 13890,
+    "endMs": 14370,
+    "timestampMs": 14130,
+    "confidence": 0.999508
+  },
+  {
+    "text": " But",
+    "startMs": 14700,
+    "endMs": 15180,
+    "timestampMs": 14940,
+    "confidence": 0.999066
+  },
+  {
+    "text": " SQL",
+    "startMs": 15180,
+    "endMs": 15540,
+    "timestampMs": 15360,
+    "confidence": 0.987758
+  },
+  {
+    "text": " does",
+    "startMs": 15540,
+    "endMs": 16100,
+    "timestampMs": 15820,
+    "confidence": 0.998182
+  },
+  {
+    "text": " AND",
+    "startMs": 16100,
+    "endMs": 16580,
+    "timestampMs": 16340,
+    "confidence": 0.684123
+  },
+  {
+    "text": " before",
+    "startMs": 16580,
+    "endMs": 17360,
+    "timestampMs": 16970,
+    "confidence": 0.994025
+  },
+  {
+    "text": " OR,",
+    "startMs": 17360,
+    "endMs": 17680,
+    "timestampMs": 17520,
+    "confidence": 0.977905
+  },
+  {
+    "text": " the",
+    "startMs": 17680,
+    "endMs": 17890,
+    "timestampMs": 17785,
+    "confidence": 0.999024
+  },
+  {
+    "text": " way",
+    "startMs": 17890,
+    "endMs": 18100,
+    "timestampMs": 17995,
+    "confidence": 0.999691
+  },
+  {
+    "text": " you",
+    "startMs": 18100,
+    "endMs": 18310,
+    "timestampMs": 18205,
+    "confidence": 0.999211
+  },
+  {
+    "text": " multiply",
+    "startMs": 18310,
+    "endMs": 18890,
+    "timestampMs": 18600,
+    "confidence": 0.939295
+  },
+  {
+    "text": " before",
+    "startMs": 18890,
+    "endMs": 19320,
+    "timestampMs": 19105,
+    "confidence": 0.987811
+  },
+  {
+    "text": " you",
+    "startMs": 19320,
+    "endMs": 19520,
+    "timestampMs": 19420,
+    "confidence": 0.999295
+  },
+  {
+    "text": " add.",
+    "startMs": 19520,
+    "endMs": 19800,
+    "timestampMs": 19660,
+    "confidence": 0.998365
+  },
+  {
+    "text": " So",
+    "startMs": 19800,
+    "endMs": 20020,
+    "timestampMs": 19910,
+    "confidence": 0.999127
+  },
+  {
+    "text": " it",
+    "startMs": 20020,
+    "endMs": 20240,
+    "timestampMs": 20130,
+    "confidence": 0.944119
+  },
+  {
+    "text": " read",
+    "startMs": 20240,
+    "endMs": 20690,
+    "timestampMs": 20465,
+    "confidence": 0.998346
+  },
+  {
+    "text": " every",
+    "startMs": 20690,
+    "endMs": 21250,
+    "timestampMs": 20970,
+    "confidence": 0.865768
+  },
+  {
+    "text": " shoe",
+    "startMs": 21250,
+    "endMs": 21700,
+    "timestampMs": 21475,
+    "confidence": 0.996542
+  },
+  {
+    "text": " or",
+    "startMs": 21700,
+    "endMs": 21920,
+    "timestampMs": 21810,
+    "confidence": 0.983134
+  },
+  {
+    "text": " Nike",
+    "startMs": 21920,
+    "endMs": 22400,
+    "timestampMs": 22160,
+    "confidence": 0.999028
+  },
+  {
+    "text": " bags.",
+    "startMs": 22400,
+    "endMs": 22980,
+    "timestampMs": 22690,
+    "confidence": 0.998239
+  },
+  {
+    "text": " It",
+    "startMs": 23220,
+    "endMs": 23411,
+    "timestampMs": 23316,
+    "confidence": 0.999073
+  },
+  {
+    "text": " changed",
+    "startMs": 23411,
+    "endMs": 23920,
+    "timestampMs": 23666,
+    "confidence": 0.998254
+  },
+  {
+    "text": " over",
+    "startMs": 23920,
+    "endMs": 24210,
+    "timestampMs": 24065,
+    "confidence": 0.998772
+  },
+  {
+    "text": " two thousand",
+    "startMs": 24210,
+    "endMs": 25270,
+    "timestampMs": 24740,
+    "confidence": 0.447122
+  },
+  {
+    "text": " prices",
+    "startMs": 25270,
+    "endMs": 25680,
+    "timestampMs": 25475,
+    "confidence": 0.997394
+  },
+  {
+    "text": " and",
+    "startMs": 25680,
+    "endMs": 25920,
+    "timestampMs": 25800,
+    "confidence": 0.999813
+  },
+  {
+    "text": " people",
+    "startMs": 25920,
+    "endMs": 26270,
+    "timestampMs": 26095,
+    "confidence": 0.999855
+  },
+  {
+    "text": " are",
+    "startMs": 26270,
+    "endMs": 26470,
+    "timestampMs": 26370,
+    "confidence": 0.99926
+  },
+  {
+    "text": " buying",
+    "startMs": 26470,
+    "endMs": 26860,
+    "timestampMs": 26665,
+    "confidence": 0.999577
+  },
+  {
+    "text": " them",
+    "startMs": 26860,
+    "endMs": 27120,
+    "timestampMs": 26990,
+    "confidence": 0.999424
+  },
+  {
+    "text": " right",
+    "startMs": 27120,
+    "endMs": 27430,
+    "timestampMs": 27275,
+    "confidence": 0.998875
+  },
+  {
+    "text": " now.",
+    "startMs": 27430,
+    "endMs": 27880,
+    "timestampMs": 27655,
+    "confidence": 0.999783
+  },
+  {
+    "text": " I'll",
+    "startMs": 27880,
+    "endMs": 28080,
+    "timestampMs": 27980,
+    "confidence": 0.990248
+  },
+  {
+    "text": " add",
+    "startMs": 28080,
+    "endMs": 28200,
+    "timestampMs": 28140,
+    "confidence": 0.996223
+  },
+  {
+    "text": " brackets",
+    "startMs": 28200,
+    "endMs": 28660,
+    "timestampMs": 28430,
+    "confidence": 0.997969
+  },
+  {
+    "text": " and",
+    "startMs": 28660,
+    "endMs": 28800,
+    "timestampMs": 28730,
+    "confidence": 0.996808
+  },
+  {
+    "text": " run",
+    "startMs": 28800,
+    "endMs": 28950,
+    "timestampMs": 28875,
+    "confidence": 0.999237
+  },
+  {
+    "text": " it",
+    "startMs": 28950,
+    "endMs": 29050,
+    "timestampMs": 29000,
+    "confidence": 0.999424
+  },
+  {
+    "text": " again.",
+    "startMs": 29050,
+    "endMs": 29450,
+    "timestampMs": 29250,
+    "confidence": 0.999279
+  },
+  {
+    "text": " Don't!",
+    "startMs": 29610,
+    "endMs": 30360,
+    "timestampMs": 29985,
+    "confidence": 0.993415
+  },
+  {
+    "text": " Every",
+    "startMs": 30360,
+    "endMs": 30750,
+    "timestampMs": 30555,
+    "confidence": 0.994442
+  },
+  {
+    "text": " Nike",
+    "startMs": 30750,
+    "endMs": 31070,
+    "timestampMs": 30910,
+    "confidence": 0.99883
+  },
+  {
+    "text": " item",
+    "startMs": 31070,
+    "endMs": 31390,
+    "timestampMs": 31230,
+    "confidence": 0.993627
+  },
+  {
+    "text": " is",
+    "startMs": 31390,
+    "endMs": 31550,
+    "timestampMs": 31470,
+    "confidence": 0.994894
+  },
+  {
+    "text": " already",
+    "startMs": 31550,
+    "endMs": 32100,
+    "timestampMs": 31825,
+    "confidence": 0.998239
+  },
+  {
+    "text": " half",
+    "startMs": 32100,
+    "endMs": 32420,
+    "timestampMs": 32260,
+    "confidence": 0.997406
+  },
+  {
+    "text": " price,",
+    "startMs": 32420,
+    "endMs": 32860,
+    "timestampMs": 32640,
+    "confidence": 0.941311
+  },
+  {
+    "text": " so",
+    "startMs": 32860,
+    "endMs": 32990,
+    "timestampMs": 32925,
+    "confidence": 0.998936
+  },
+  {
+    "text": " running",
+    "startMs": 32990,
+    "endMs": 33450,
+    "timestampMs": 33220,
+    "confidence": 0.980266
+  },
+  {
+    "text": " it",
+    "startMs": 33450,
+    "endMs": 33580,
+    "timestampMs": 33515,
+    "confidence": 0.996497
+  },
+  {
+    "text": " again",
+    "startMs": 33580,
+    "endMs": 33960,
+    "timestampMs": 33770,
+    "confidence": 0.998719
+  },
+  {
+    "text": " halves",
+    "startMs": 33960,
+    "endMs": 34300,
+    "timestampMs": 34130,
+    "confidence": 0.851806
+  },
+  {
+    "text": " them",
+    "startMs": 34300,
+    "endMs": 34560,
+    "timestampMs": 34430,
+    "confidence": 0.997409
+  },
+  {
+    "text": " a",
+    "startMs": 34560,
+    "endMs": 34620,
+    "timestampMs": 34590,
+    "confidence": 0.996375
+  },
+  {
+    "text": " second",
+    "startMs": 34620,
+    "endMs": 35010,
+    "timestampMs": 34815,
+    "confidence": 0.997969
+  },
+  {
+    "text": " time.",
+    "startMs": 35010,
+    "endMs": 35310,
+    "timestampMs": 35160,
+    "confidence": 0.999363
+  },
+  {
+    "text": " So",
+    "startMs": 35570,
+    "endMs": 35776,
+    "timestampMs": 35673,
+    "confidence": 0.999516
+  },
+  {
+    "text": " that",
+    "startMs": 35776,
+    "endMs": 36120,
+    "timestampMs": 35948,
+    "confidence": 0.983438
+  },
+  {
+    "text": " $130",
+    "startMs": 36120,
+    "endMs": 36990,
+    "timestampMs": 36555,
+    "confidence": 0.882517
+  },
+  {
+    "text": " Nike",
+    "startMs": 36990,
+    "endMs": 37340,
+    "timestampMs": 37165,
+    "confidence": 0.987504
+  },
+  {
+    "text": " would",
+    "startMs": 37340,
+    "endMs": 37780,
+    "timestampMs": 37560,
+    "confidence": 0.982032
+  },
+  {
+    "text": " sell",
+    "startMs": 37780,
+    "endMs": 38190,
+    "timestampMs": 37985,
+    "confidence": 0.996854
+  },
+  {
+    "text": " for",
+    "startMs": 38190,
+    "endMs": 38450,
+    "timestampMs": 38320,
+    "confidence": 0.996413
+  },
+  {
+    "text": " $32.50.",
+    "startMs": 38450,
+    "endMs": 39580,
+    "timestampMs": 39015,
+    "confidence": 0.328574
+  },
+  {
+    "text": " Put",
+    "startMs": 39880,
+    "endMs": 40110,
+    "timestampMs": 39995,
+    "confidence": 0.999127
+  },
+  {
+    "text": " every",
+    "startMs": 40110,
+    "endMs": 40400,
+    "timestampMs": 40255,
+    "confidence": 0.996915
+  },
+  {
+    "text": " price",
+    "startMs": 40400,
+    "endMs": 40740,
+    "timestampMs": 40570,
+    "confidence": 0.998563
+  },
+  {
+    "text": " back",
+    "startMs": 40740,
+    "endMs": 41120,
+    "timestampMs": 40930,
+    "confidence": 0.996721
+  },
+  {
+    "text": " from",
+    "startMs": 41120,
+    "endMs": 41310,
+    "timestampMs": 41215,
+    "confidence": 0.986395
+  },
+  {
+    "text": " last",
+    "startMs": 41310,
+    "endMs": 41580,
+    "timestampMs": 41445,
+    "confidence": 0.994522
+  },
+  {
+    "text": " night's",
+    "startMs": 41580,
+    "endMs": 42040,
+    "timestampMs": 41810,
+    "confidence": 0.936586
+  },
+  {
+    "text": " backup",
+    "startMs": 42040,
+    "endMs": 42440,
+    "timestampMs": 42240,
+    "confidence": 0.737765
+  },
+  {
+    "text": " first",
+    "startMs": 42440,
+    "endMs": 42800,
+    "timestampMs": 42620,
+    "confidence": 0.996717
+  },
+  {
+    "text": " and",
+    "startMs": 42800,
+    "endMs": 43040,
+    "timestampMs": 42920,
+    "confidence": 0.99968
+  },
+  {
+    "text": " then",
+    "startMs": 43040,
+    "endMs": 43360,
+    "timestampMs": 43200,
+    "confidence": 0.998818
+  },
+  {
+    "text": " run",
+    "startMs": 43360,
+    "endMs": 43600,
+    "timestampMs": 43480,
+    "confidence": 0.997874
+  },
+  {
+    "text": " the",
+    "startMs": 43600,
+    "endMs": 43840,
+    "timestampMs": 43720,
+    "confidence": 0.999397
+  },
+  {
+    "text": " sale",
+    "startMs": 43840,
+    "endMs": 44160,
+    "timestampMs": 44000,
+    "confidence": 0.99755
+  },
+  {
+    "text": " once",
+    "startMs": 44160,
+    "endMs": 44650,
+    "timestampMs": 44405,
+    "confidence": 0.997916
+  },
+  {
+    "text": " with",
+    "startMs": 44650,
+    "endMs": 44800,
+    "timestampMs": 44725,
+    "confidence": 0.841439
+  },
+  {
+    "text": " brackets.",
+    "startMs": 44800,
+    "endMs": 45470,
+    "timestampMs": 45135,
+    "confidence": 0.998331
+  },
+  {
+    "text": " Okay,",
+    "startMs": 45790,
+    "endMs": 46510,
+    "timestampMs": 46150,
+    "confidence": 0.977745
+  },
+  {
+    "text": " every",
+    "startMs": 46510,
+    "endMs": 46640,
+    "timestampMs": 46575,
+    "confidence": 0.994423
+  },
+  {
+    "text": " price",
+    "startMs": 46640,
+    "endMs": 47030,
+    "timestampMs": 46835,
+    "confidence": 0.977428
+  },
+  {
+    "text": " is",
+    "startMs": 47030,
+    "endMs": 47180,
+    "timestampMs": 47105,
+    "confidence": 0.993631
+  },
+  {
+    "text": " back",
+    "startMs": 47180,
+    "endMs": 47520,
+    "timestampMs": 47350,
+    "confidence": 0.999531
+  },
+  {
+    "text": " and",
+    "startMs": 47520,
+    "endMs": 47930,
+    "timestampMs": 47725,
+    "confidence": 0.664583
+  },
+  {
+    "text": " the",
+    "startMs": 47930,
+    "endMs": 48100,
+    "timestampMs": 48015,
+    "confidence": 0.939091
+  },
+  {
+    "text": " sale",
+    "startMs": 48100,
+    "endMs": 48480,
+    "timestampMs": 48290,
+    "confidence": 0.997185
+  },
+  {
+    "text": " changed",
+    "startMs": 48480,
+    "endMs": 49150,
+    "timestampMs": 48815,
+    "confidence": 0.98213
+  },
+  {
+    "text": " 360,",
+    "startMs": 49150,
+    "endMs": 50040,
+    "timestampMs": 49595,
+    "confidence": 0.916843
+  },
+  {
+    "text": " only",
+    "startMs": 50040,
+    "endMs": 50380,
+    "timestampMs": 50210,
+    "confidence": 0.998677
+  },
+  {
+    "text": " Nike",
+    "startMs": 50380,
+    "endMs": 50720,
+    "timestampMs": 50550,
+    "confidence": 0.998494
+  },
+  {
+    "text": " shoes",
+    "startMs": 50720,
+    "endMs": 51140,
+    "timestampMs": 50930,
+    "confidence": 0.994084
+  },
+  {
+    "text": " and",
+    "startMs": 51140,
+    "endMs": 51390,
+    "timestampMs": 51265,
+    "confidence": 0.997881
+  },
+  {
+    "text": " Nike",
+    "startMs": 51390,
+    "endMs": 51730,
+    "timestampMs": 51560,
+    "confidence": 0.999573
+  },
+  {
+    "text": " bags.",
+    "startMs": 51730,
+    "endMs": 52140,
+    "timestampMs": 51935,
+    "confidence": 0.999439
+  },
+  {
+    "text": " And",
+    "startMs": 52410,
+    "endMs": 52690,
+    "timestampMs": 52550,
+    "confidence": 0.999405
+  },
+  {
+    "text": " the",
+    "startMs": 52690,
+    "endMs": 52970,
+    "timestampMs": 52830,
+    "confidence": 0.997052
+  },
+  {
+    "text": " 41",
+    "startMs": 52970,
+    "endMs": 53270,
+    "timestampMs": 53120,
+    "confidence": 0.99415
+  },
+  {
+    "text": " orders",
+    "startMs": 53270,
+    "endMs": 53690,
+    "timestampMs": 53480,
+    "confidence": 0.995397
+  },
+  {
+    "text": " people",
+    "startMs": 53690,
+    "endMs": 54110,
+    "timestampMs": 53900,
+    "confidence": 0.968487
+  },
+  {
+    "text": " already",
+    "startMs": 54110,
+    "endMs": 54610,
+    "timestampMs": 54360,
+    "confidence": 0.992532
+  },
+  {
+    "text": " placed",
+    "startMs": 54610,
+    "endMs": 55020,
+    "timestampMs": 54815,
+    "confidence": 0.986997
+  },
+  {
+    "text": " at",
+    "startMs": 55020,
+    "endMs": 55160,
+    "timestampMs": 55090,
+    "confidence": 0.988715
+  },
+  {
+    "text": " half",
+    "startMs": 55160,
+    "endMs": 55440,
+    "timestampMs": 55300,
+    "confidence": 0.999005
+  },
+  {
+    "text": " price?",
+    "startMs": 55440,
+    "endMs": 55750,
+    "timestampMs": 55595,
+    "confidence": 0.993146
+  },
+  {
+    "text": " We",
+    "startMs": 56060,
+    "endMs": 56266,
+    "timestampMs": 56163,
+    "confidence": 0.999413
+  },
+  {
+    "text": " keep",
+    "startMs": 56266,
+    "endMs": 56610,
+    "timestampMs": 56438,
+    "confidence": 0.998833
+  },
+  {
+    "text": " them.",
+    "startMs": 56610,
+    "endMs": 57200,
+    "timestampMs": 56905,
+    "confidence": 0.999546
+  },
+  {
+    "text": " Losing",
+    "startMs": 57270,
+    "endMs": 57750,
+    "timestampMs": 57510,
+    "confidence": 0.989533
+  },
+  {
+    "text": " $2,200",
+    "startMs": 57750,
+    "endMs": 58770,
+    "timestampMs": 58260,
+    "confidence": 0.971284
+  },
+  {
+    "text": " is",
+    "startMs": 58770,
+    "endMs": 58910,
+    "timestampMs": 58840,
+    "confidence": 0.991219
+  },
+  {
+    "text": " better",
+    "startMs": 58910,
+    "endMs": 59400,
+    "timestampMs": 59155,
+    "confidence": 0.9995
+  },
+  {
+    "text": " than",
+    "startMs": 59400,
+    "endMs": 59720,
+    "timestampMs": 59560,
+    "confidence": 0.946126
+  },
+  {
+    "text": " 41",
+    "startMs": 59720,
+    "endMs": 60160,
+    "timestampMs": 59940,
+    "confidence": 0.729205
+  },
+  {
+    "text": " angry",
+    "startMs": 60160,
+    "endMs": 60620,
+    "timestampMs": 60390,
+    "confidence": 0.927589
+  },
+  {
+    "text": " customers",
+    "startMs": 60620,
+    "endMs": 61180,
+    "timestampMs": 60900,
+    "confidence": 0.98031
+  },
+  {
+    "text": " on",
+    "startMs": 61180,
+    "endMs": 61320,
+    "timestampMs": 61250,
+    "confidence": 0.99939
+  },
+  {
+    "text": " Black",
+    "startMs": 61320,
+    "endMs": 61680,
+    "timestampMs": 61500,
+    "confidence": 0.992366
+  },
+  {
+    "text": " Friday.",
+    "startMs": 61680,
+    "endMs": 62120,
+    "timestampMs": 61900,
+    "confidence": 0.999893
+  },
+  {
+    "text": " Good.",
+    "startMs": 62440,
+    "endMs": 63180,
+    "timestampMs": 62810,
+    "confidence": 0.999203
+  },
+  {
+    "text": " From",
+    "startMs": 63180,
+    "endMs": 63490,
+    "timestampMs": 63335,
+    "confidence": 0.989923
+  },
+  {
+    "text": " now",
+    "startMs": 63490,
+    "endMs": 63720,
+    "timestampMs": 63605,
+    "confidence": 0.99862
+  },
+  {
+    "text": " on,",
+    "startMs": 63720,
+    "endMs": 64100,
+    "timestampMs": 63910,
+    "confidence": 0.986323
+  },
+  {
+    "text": " any WHERE",
+    "startMs": 64100,
+    "endMs": 64700,
+    "timestampMs": 64400,
+    "confidence": 0.341531
+  },
+  {
+    "text": " with",
+    "startMs": 64700,
+    "endMs": 65030,
+    "timestampMs": 64865,
+    "confidence": 0.985616
+  },
+  {
+    "text": " an",
+    "startMs": 65030,
+    "endMs": 65190,
+    "timestampMs": 65110,
+    "confidence": 0.993911
+  },
+  {
+    "text": " OR",
+    "startMs": 65190,
+    "endMs": 65380,
+    "timestampMs": 65285,
+    "confidence": 0.46588
+  },
+  {
+    "text": " in",
+    "startMs": 65380,
+    "endMs": 65520,
+    "timestampMs": 65450,
+    "confidence": 0.973069
+  },
+  {
+    "text": " it",
+    "startMs": 65520,
+    "endMs": 65740,
+    "timestampMs": 65630,
+    "confidence": 0.980688
+  },
+  {
+    "text": " gets",
+    "startMs": 65740,
+    "endMs": 66030,
+    "timestampMs": 65885,
+    "confidence": 0.893983
+  },
+  {
+    "text": " brackets,",
+    "startMs": 66030,
+    "endMs": 66780,
+    "timestampMs": 66405,
+    "confidence": 0.996417
+  },
+  {
+    "text": " even",
+    "startMs": 66780,
+    "endMs": 67010,
+    "timestampMs": 66895,
+    "confidence": 0.998193
+  },
+  {
+    "text": " when",
+    "startMs": 67010,
+    "endMs": 67240,
+    "timestampMs": 67125,
+    "confidence": 0.998551
+  },
+  {
+    "text": " you're",
+    "startMs": 67240,
+    "endMs": 67580,
+    "timestampMs": 67410,
+    "confidence": 0.996101
+  },
+  {
+    "text": " sure.",
+    "startMs": 67580,
+    "endMs": 67800,
+    "timestampMs": 67690,
+    "confidence": 0.998799
+  }
+]

@@ -78,6 +78,7 @@ public/vr72/
 public/vr73/
 public/vr75/
 public/vr76/
+public/vr77/
 
 # Local embedding model for scripts/measure-rag-leak.mjs, downloaded on demand.
 .models

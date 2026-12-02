@@ -1,0 +1,14 @@
+[
+  {"stem": 1, "speaker": "egg", "firstWord": "Potato", "startS": 0, "endS": 4.83, "text": "Potato, I moved our shop to a new server, and half our customers can't reach it!"},
+  {"stem": 2, "speaker": "potato", "firstWord": "Can't", "startS": 5.06, "endS": 8.29, "text": "Can't reach it? Did you already switch the old server off?"},
+  {"stem": 3, "speaker": "egg", "firstWord": "Yes", "startS": 8.48, "endS": 13.91, "text": "Yes! I changed our DNS to the new address an hour ago, so the old one isn't needed."},
+  {"stem": 4, "speaker": "potato", "firstWord": "Customers", "startS": 14.16, "endS": 23.23, "text": "Customers don't ask our DNS every time. Their internet provider asks once, writes the address down, and keeps it as long as the TTL says."},
+  {"stem": 5, "speaker": "egg", "firstWord": "Our", "startS": 23.63, "endS": 29.76, "text": "Our TTL is eighty six thousand four hundred seconds. That's a whole day!"},
+  {"stem": 6, "speaker": "potato", "firstWord": "So", "startS": 29.99, "endS": 34.72, "text": "So anyone whose provider asked yesterday keeps the old address until tomorrow."},
+  {"stem": 7, "speaker": "egg", "firstWord": "Then", "startS": 35.01, "endS": 37.77, "text": "Then I'll change the TTL to sixty seconds right now!"},
+  {"stem": 8, "speaker": "potato", "firstWord": "Too", "startS": 37.99, "endS": 43.96, "text": "Too late. The TTL is written on the copy they already saved, and that copy still says a day."},
+  {"stem": 9, "speaker": "egg", "firstWord": "So", "startS": 44.2, "endS": 46.93, "text": "So we just lose a whole day of customers?"},
+  {"stem": 10, "speaker": "potato", "firstWord": "No", "startS": 47.12, "endS": 53.56, "text": "No. Turn the old server back on, and pass everything it gets to the new one until the last copy runs out."},
+  {"stem": 11, "speaker": "egg", "firstWord": "It's", "startS": 53.89, "endS": 58.3, "text": "It's back, and orders are coming in again. So how do I move next time?"},
+  {"stem": 12, "speaker": "potato", "firstWord": "Set", "startS": 58.54, "endS": 64.91, "text": "Set the TTL to sixty seconds a day before. Then the old address is forgotten one minute after you move."}
+]

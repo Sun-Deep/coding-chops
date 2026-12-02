@@ -1,3 +1,6 @@
+import { DnsTtlReel, REEL_DURATION as DNS_TTL_DURATION } from "./77-dns-ttl/Reel";
+import { DnsTtlCover } from "./77-dns-ttl/Cover";
+import { DnsTtlBilibiliCover } from "./77-dns-ttl/BilibiliCover";
 import { BetweenDatesReel, REEL_DURATION as BETWEEN_DATES_DURATION } from "./76-between-dates/Reel";
 import { BetweenDatesCover } from "./76-between-dates/Cover";
 import { BetweenDatesBilibiliCover } from "./76-between-dates/BilibiliCover";
@@ -236,6 +239,14 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR77-DnsTtl"
+      component={DnsTtlReel}
+      durationInFrames={DNS_TTL_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
     <Composition
       id="VR76-BetweenDates"
       component={BetweenDatesReel}
@@ -773,6 +784,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR77-Cover"
+        component={DnsTtlCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR77-Bilibili-Cover"
+        component={DnsTtlBilibiliCover}
         width={1920}
         height={1080}
       />

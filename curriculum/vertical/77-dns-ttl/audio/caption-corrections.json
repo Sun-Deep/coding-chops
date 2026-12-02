@@ -1,0 +1,23 @@
+{
+  "take": [
+    {
+      "from": "it",
+      "before": "cant",
+      "text": " it!"
+    },
+    {
+      "from": "yes",
+      "text": " Yes!"
+    },
+    {
+      "from": "day",
+      "before": "so",
+      "text": " day!"
+    },
+    {
+      "from": "now",
+      "before": "too",
+      "text": " now!"
+    }
+  ]
+}

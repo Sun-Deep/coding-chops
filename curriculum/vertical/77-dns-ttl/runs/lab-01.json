@@ -1,0 +1,97 @@
+{
+  "conditions": {
+    "unbound": "Version 1.23.1",
+    "dig": "dig 9.10.6",
+    "machine": "Darwin arm64, Apple M5 Pro",
+    "date": "2026-12-02",
+    "name": "shop.test",
+    "old_ip": "203.0.113.10",
+    "new_ip": "203.0.113.20",
+    "note": "A lab on one Mac: our nameserver on 127.0.0.1:5302, unbound as the customers' resolver on 127.0.0.1:5354, dig as the customer."
+  },
+  "first": {
+    "t": 0,
+    "ip": "203.0.113.10",
+    "ttl": 86400,
+    "ms": 1,
+    "nameserver_asked": 1
+  },
+  "second": {
+    "t": 5.1,
+    "ip": "203.0.113.10",
+    "ttl": 86395,
+    "ms": 0,
+    "nameserver_asked": 1
+  },
+  "third": {
+    "t": 10.1,
+    "ip": "203.0.113.10",
+    "ttl": 86390,
+    "ms": 0,
+    "nameserver_asked": 1
+  },
+  "moved": {
+    "nameserver": {
+      "t": 10.1,
+      "ip": "203.0.113.20",
+      "ttl": 86400,
+      "ms": 0
+    },
+    "resolver": {
+      "t": 10.1,
+      "ip": "203.0.113.10",
+      "ttl": 86390,
+      "ms": 0
+    },
+    "nameserver_asked_by_resolver": 2
+  },
+  "lowered_late": {
+    "nameserver": {
+      "t": 13.1,
+      "ip": "203.0.113.20",
+      "ttl": 60,
+      "ms": 0
+    },
+    "resolver": {
+      "t": 13.1,
+      "ip": "203.0.113.10",
+      "ttl": 86387,
+      "ms": 0
+    }
+  },
+  "flushed": {
+    "t": 13.8,
+    "ip": "203.0.113.20",
+    "ttl": 60,
+    "ms": 0
+  },
+  "right_order": {
+    "before": {
+      "t": 13.8,
+      "ip": "203.0.113.10",
+      "ttl": 60,
+      "ms": 0
+    },
+    "just_after_move": {
+      "t": 13.8,
+      "ip": "203.0.113.10",
+      "ttl": 60,
+      "ms": 0
+    },
+    "a_minute_later": {
+      "t": 74.8,
+      "ip": "203.0.113.20",
+      "ttl": 60,
+      "ms": 0
+    }
+  },
+  "checks": {
+    "first_goes_to_the_nameserver": true,
+    "then_from_memory": true,
+    "ttl_counts_down": true,
+    "stale_after_move": true,
+    "lowering_late_does_not_help": true,
+    "flush_gets_new": true,
+    "right_order_works": true
+  }
+}

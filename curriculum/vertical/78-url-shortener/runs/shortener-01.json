@@ -1,0 +1,49 @@
+{
+  "conditions": {
+    "node": "v22.14.0",
+    "machine": "Darwin arm64, Apple M5 Pro",
+    "date": "2026-12-02",
+    "links": 10000000,
+    "url_pattern": "https://shop.example.com/products/<i>?ref=newsletter",
+    "per_month": 100000000
+  },
+  "hash7": {
+    "codes_possible": 268435456,
+    "collisions": 184110,
+    "share": 0.018411,
+    "first": {
+      "code": "1d85f72",
+      "url_a": "https://shop.example.com/products/14039?ref=newsletter",
+      "url_b": "https://shop.example.com/products/27330?ref=newsletter",
+      "at_link": 27331,
+      "md5_a": "1d85f72a6ddb916e240e4f511a2fa0a8",
+      "md5_b": "1d85f72ee65103ea627433b06a9a6b12"
+    }
+  },
+  "b62_7": {
+    "codes_possible": 3521614606208,
+    "collisions": 14,
+    "share": 0.0000014
+  },
+  "counter": {
+    "codes_7_chars": 3521614606208,
+    "code_for_100m": "6LAze",
+    "code_for_1b": "15FTGg",
+    "code_for_10b": "aUKYOA",
+    "first_7_char_number": 56800235584,
+    "years_at_100m_a_month": 2934
+  },
+  "blocks": {
+    "block": 1000000,
+    "db_calls_a_month_per_link": 100000000,
+    "db_calls_a_month_with_blocks": 100
+  },
+  "ms": {
+    "hashing": 18095
+  },
+  "checks": {
+    "hex_collides_a_lot": true,
+    "b62_collides_too": true,
+    "counter_never_collides": true
+  }
+}

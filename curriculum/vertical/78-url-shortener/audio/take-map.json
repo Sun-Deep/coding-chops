@@ -1,0 +1,15 @@
+[
+  {"stem": 1, "speaker": "potato", "firstWord": "Design", "startS": 0, "endS": 5.68, "text": "Design a URL shortener, like bitly, for a hundred million new links a month. Go."},
+  {"stem": 2, "speaker": "egg", "firstWord": "Easy", "startS": 6.09, "endS": 11.62, "text": "Easy. I hash the long URL with MD5 and keep the first seven characters as the short code."},
+  {"stem": 3, "speaker": "potato", "firstWord": "Two", "startS": 11.69, "endS": 15.89, "text": "Two different links, same seven characters. Then what?"},
+  {"stem": 4, "speaker": "egg", "firstWord": "That's", "startS": 16.37, "endS": 19.11, "text": "That's so unlikely it'll basically never happen."},
+  {"stem": 5, "speaker": "potato", "firstWord": "We", "startS": 19.18, "endS": 27.66, "text": "We hashed ten million links. The first clash came at link twenty seven thousand, and a hundred and eighty four thousand clashed in total."},
+  {"stem": 6, "speaker": "egg", "firstWord": "Okay", "startS": 28.14, "endS": 34.28, "text": "Okay, no hashing then. A counter gives every new link the next number, written in base sixty two."},
+  {"stem": 7, "speaker": "potato", "firstWord": "How", "startS": 34.69, "endS": 37.15, "text": "How long until the codes need an eighth character?"},
+  {"stem": 8, "speaker": "egg", "firstWord": "62", "startS": 37.56, "endS": 43.92, "text": "Sixty two to the seventh is three and a half trillion. At a hundred million a month, that's about three thousand years."},
+  {"stem": 9, "speaker": "potato", "firstWord": "Your", "startS": 44.27, "endS": 49.22, "text": "Your counter lives on one database, and every new link asks it. It goes down."},
+  {"stem": 10, "speaker": "egg", "firstWord": "Then", "startS": 49.63, "endS": 55.73, "text": "Then each server grabs a block of a million numbers, so it asks a hundred times a month, not a hundred million."},
+  {"stem": 11, "speaker": "potato", "firstWord": "Last", "startS": 56.14, "endS": 60.03, "text": "Last one. Do you redirect with a 301 or a 302?"},
+  {"stem": 12, "speaker": "egg", "firstWord": "A", "startS": 60.41, "endS": 66.2, "text": "A 302. A 301 gets cached by the browser, and then we never see the clicks we're supposed to count."},
+  {"stem": 13, "speaker": "potato", "firstWord": "That's", "startS": 66.62, "endS": 70.05, "text": "That's the answer I wanted. Every choice came with a reason."}
+]

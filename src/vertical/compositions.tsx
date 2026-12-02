@@ -1,3 +1,6 @@
+import { UrlShortenerReel, REEL_DURATION as URL_SHORTENER_DURATION } from "./78-url-shortener/Reel";
+import { UrlShortenerCover } from "./78-url-shortener/Cover";
+import { UrlShortenerBilibiliCover } from "./78-url-shortener/BilibiliCover";
 import { DnsTtlReel, REEL_DURATION as DNS_TTL_DURATION } from "./77-dns-ttl/Reel";
 import { DnsTtlCover } from "./77-dns-ttl/Cover";
 import { DnsTtlBilibiliCover } from "./77-dns-ttl/BilibiliCover";
@@ -239,6 +242,14 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR78-UrlShortener"
+      component={UrlShortenerReel}
+      durationInFrames={URL_SHORTENER_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
     <Composition
       id="VR77-DnsTtl"
       component={DnsTtlReel}
@@ -784,6 +795,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR78-Cover"
+        component={UrlShortenerCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR78-Bilibili-Cover"
+        component={UrlShortenerBilibiliCover}
         width={1920}
         height={1080}
       />

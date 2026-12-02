@@ -1,0 +1,21 @@
+{
+  "take": [
+    {
+      "from": "shortcode",
+      "text": " short code."
+    },
+    {
+      "from": "go",
+      "text": " Go."
+    },
+    {
+      "from": "27000",
+      "text": " 27,000,"
+    },
+    {
+      "from": "hashed",
+      "before": "the",
+      "text": " hash"
+    }
+  ]
+}

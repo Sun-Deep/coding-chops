@@ -1,3 +1,6 @@
+import { SemanticSearchReel, REEL_DURATION as SEMANTIC_SEARCH_DURATION } from "./81-semantic-search/Reel";
+import { SemanticSearchCover } from "./81-semantic-search/Cover";
+import { SemanticSearchBilibiliCover } from "./81-semantic-search/BilibiliCover";
 import { EventLoopReel, REEL_DURATION as EVENT_LOOP_DURATION } from "./80-event-loop/Reel";
 import { EventLoopCover } from "./80-event-loop/Cover";
 import { EventLoopBilibiliCover } from "./80-event-loop/BilibiliCover";
@@ -248,6 +251,14 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR81-SemanticSearch"
+      component={SemanticSearchReel}
+      durationInFrames={SEMANTIC_SEARCH_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
     <Composition
       id="VR80-EventLoop"
       component={EventLoopReel}
@@ -817,6 +828,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR81-Cover"
+        component={SemanticSearchCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR81-Bilibili-Cover"
+        component={SemanticSearchBilibiliCover}
         width={1920}
         height={1080}
       />

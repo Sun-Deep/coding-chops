@@ -1,0 +1,12 @@
+[
+  {"stem":1,"speaker":"egg","firstWord":"AI","startS":0.4,"endS":12.74,"text":"AI round. Our help center search is keyword based. A customer types, you took my money twice, and gets zero results, even though we have an article about duplicate payments. How would you fix it?"},
+  {"stem":2,"speaker":"potato","firstWord":"Keyword","startS":15.79,"endS":30.73,"text":"Keyword search only matches words, and that article never says took, money or twice. So I'd turn every article and every query into an embedding, a list of numbers where similar meanings land close together, and return the closest ones."},
+  {"stem":3,"speaker":"egg","firstWord":"Close","startS":31.03,"endS":34.16,"text":"Close how? How do you actually compare two of them?"},
+  {"stem":4,"speaker":"potato","firstWord":"Cosine","startS":34.46,"endS":43.7,"text":"Cosine similarity, which is the angle between them. With a small open model, the duplicate payments article scored point three five, the highest of all twenty four."},
+  {"stem":5,"speaker":"egg","firstWord":"Fine","startS":44,"endS":50.25,"text":"Fine for twenty four articles. We have a million chunks. Do you compare every search against all of them?"},
+  {"stem":6,"speaker":"potato","firstWord":"Not","startS":53.3,"endS":67.45,"text":"Not on every search. One query against a million vectors took a quarter of a second on one core in our test, so I'd use an approximate index like HNSW, which only checks a small part of the data and gives up a little accuracy."},
+  {"stem":7,"speaker":"egg","firstWord":"Last","startS":67.75,"endS":73.71,"text":"Last one. A customer searches for the error code E ten forty-two. What does your search return?"},
+  {"stem":8,"speaker":"potato","firstWord":"Probably","startS":76.76,"endS":87.42,"text":"Probably the wrong article. The model splits the code into pieces like E, ten and forty-two, so E ten twenty-four looked closer, and the right one came third."},
+  {"stem":9,"speaker":"potato","firstWord":"So","startS":87.72,"endS":96.52,"text":"So I'd run keyword search and vector search together and merge the two rankings. Exact codes win on keywords, and meaning wins on vectors."},
+  {"stem":10,"speaker":"egg","firstWord":"Good","startS":96.82,"endS":101.74,"text":"Good. Most candidates stop at embeddings, and you found exactly where they break."}
+]

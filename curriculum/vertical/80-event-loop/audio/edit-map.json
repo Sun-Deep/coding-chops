@@ -1,0 +1,14 @@
+[
+  {"stem":1,"speaker":"potato","firstWord":"Front","startS":0.4,"endS":6.52,"text":"Frontend round, no laptop. Read these four lines and tell me exactly what they print, in order."},
+  {"stem":2,"speaker":"egg","firstWord":"A","startS":9.57,"endS":17.9,"text":"A and D first, because they're plain code. Then B, since its timer is zero and it was scheduled before the promise, and C last."},
+  {"stem":3,"speaker":"potato","firstWord":"Here's","startS":18.2,"endS":25.86,"text":"Here's what Node actually prints. A, D, C, B. So why did C beat a zero millisecond timer?"},
+  {"stem":4,"speaker":"egg","firstWord":"Oh","startS":26.16,"endS":33.9,"text":"Oh, because they wait in different queues. The timer's callback goes in the task queue, but a promise's then goes in the microtask queue."},
+  {"stem":5,"speaker":"egg","firstWord":"And","startS":34.2,"endS":42.21,"text":"And when the call stack is empty, the event loop runs every microtask first and only then takes the next task, so C jumps ahead of B."},
+  {"stem":6,"speaker":"potato","firstWord":"So","startS":42.51,"endS":45.65,"text":"So what does zero milliseconds actually promise you?"},
+  {"stem":7,"speaker":"egg","firstWord":"Only","startS":45.95,"endS":53.8,"text":"Only that it won't run sooner. In our run a zero timer took about a millisecond, and it still waits for the stack and every microtask."},
+  {"stem":8,"speaker":"potato","firstWord":"Next","startS":54.1,"endS":57.32,"text":"Next one, with an async function this time. What prints?"},
+  {"stem":9,"speaker":"egg","firstWord":"One","startS":60.37,"endS":71.92,"text":"One first, because calling an async function runs it straight away until the first await. The await puts the rest in the microtask queue, so four prints, then two, and the timer's three comes last."},
+  {"stem":10,"speaker":"potato","firstWord":"One","startS":72.22,"endS":83.21,"text":"One, four, two, three. Right. Last one, and this is the one that sinks people. A microtask keeps queueing another microtask. When does the timer run?"},
+  {"stem":11,"speaker":"egg","firstWord":"Not","startS":86.26,"endS":98.47,"text":"Not until the microtask queue is empty, because the loop always drains it before a task. Ten million of them held a zero millisecond timer for four hundred milliseconds, and in a browser the page can't even repaint."},
+  {"stem":12,"speaker":"potato","firstWord":"Good","startS":98.77,"endS":105.12,"text":"Good. Plenty of people memorise the order, but you explained the queues, and that's what I'm actually grading."}
+]

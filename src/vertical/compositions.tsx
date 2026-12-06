@@ -1,3 +1,6 @@
+import { EventLoopReel, REEL_DURATION as EVENT_LOOP_DURATION } from "./80-event-loop/Reel";
+import { EventLoopCover } from "./80-event-loop/Cover";
+import { EventLoopBilibiliCover } from "./80-event-loop/BilibiliCover";
 import { LruCacheReel, REEL_DURATION as LRU_CACHE_DURATION } from "./79-lru-cache/Reel";
 import { LruCacheCover } from "./79-lru-cache/Cover";
 import { LruCacheBilibiliCover } from "./79-lru-cache/BilibiliCover";
@@ -245,6 +248,14 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR80-EventLoop"
+      component={EventLoopReel}
+      durationInFrames={EVENT_LOOP_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
     <Composition
       id="VR79-LruCache"
       component={LruCacheReel}
@@ -806,6 +817,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR80-Cover"
+        component={EventLoopCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR80-Bilibili-Cover"
+        component={EventLoopBilibiliCover}
         width={1920}
         height={1080}
       />

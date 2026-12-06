@@ -1,0 +1,104 @@
+{
+  "conditions": {
+    "node": "v22.14.0",
+    "machine": "Darwin arm64, Apple M5 Pro",
+    "date": "2026-12-06",
+    "note": "Each snippet in a fresh Node process. Browsers follow the same task and microtask order."
+  },
+  "q1": {
+    "source": "console.log(\"A\");\nsetTimeout(() => console.log(\"B\"), 0);\nPromise.resolve().then(() => console.log(\"C\"));\nconsole.log(\"D\");\n",
+    "prints": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "same_in_10_runs": true
+  },
+  "q2": {
+    "source": "async function load() {\n  console.log(\"1\");\n  await null;\n  console.log(\"2\");\n}\nsetTimeout(() => console.log(\"3\"), 0);\nload();\nconsole.log(\"4\");\n",
+    "prints": [
+      "1",
+      "4",
+      "2",
+      "3"
+    ],
+    "same_in_10_runs": true
+  },
+  "q3": {
+    "source": "setTimeout(() => console.log(\"timer\"), 0);\nlet n = 0;\nfunction again() {\n  if (++n < 1e7) queueMicrotask(again);\n}\nqueueMicrotask(again);\n"
+  },
+  "zero": {
+    "timers": 1000,
+    "median_ms": 1.2716250000000002,
+    "worst_ms": 1.4788749999999027
+  },
+  "starve": {
+    "runs": [
+      {
+        "timer_waited_ms": 466.201959,
+        "microtasks_before_timer": 10000000,
+        "microtasks_finished_ms": 466.1375
+      },
+      {
+        "timer_waited_ms": 496.967041,
+        "microtasks_before_timer": 10000000,
+        "microtasks_finished_ms": 496.898375
+      },
+      {
+        "timer_waited_ms": 407.881333,
+        "microtasks_before_timer": 10000000,
+        "microtasks_finished_ms": 407.80816599999997
+      },
+      {
+        "timer_waited_ms": 500.02945900000003,
+        "microtasks_before_timer": 10000000,
+        "microtasks_finished_ms": 499.961875
+      },
+      {
+        "timer_waited_ms": 414.351791,
+        "microtasks_before_timer": 10000000,
+        "microtasks_finished_ms": 414.280375
+      },
+      {
+        "timer_waited_ms": 407.2425,
+        "microtasks_before_timer": 10000000,
+        "microtasks_finished_ms": 407.170041
+      },
+      {
+        "timer_waited_ms": 408.98162499999995,
+        "microtasks_before_timer": 10000000,
+        "microtasks_finished_ms": 408.91666699999996
+      },
+      {
+        "timer_waited_ms": 503.19083300000005,
+        "microtasks_before_timer": 10000000,
+        "microtasks_finished_ms": 503.1234170000001
+      },
+      {
+        "timer_waited_ms": 504.036708,
+        "microtasks_before_timer": 10000000,
+        "microtasks_finished_ms": 503.963375
+      },
+      {
+        "timer_waited_ms": 499.94170799999995,
+        "microtasks_before_timer": 10000000,
+        "microtasks_finished_ms": 499.883625
+      },
+      {
+        "timer_waited_ms": 407.94487499999997,
+        "microtasks_before_timer": 10000000,
+        "microtasks_finished_ms": 407.887833
+      }
+    ],
+    "median_wait_ms": 466.201959,
+    "fastest_ms": 407.2425,
+    "slowest_ms": 504.036708,
+    "microtasks": 10000000
+  },
+  "checks": {
+    "q1_is_ADCB": true,
+    "q2_is_1423": true,
+    "timer_waits_for_every_microtask": true
+  }
+}

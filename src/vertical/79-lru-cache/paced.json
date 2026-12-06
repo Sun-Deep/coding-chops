@@ -1,0 +1,235 @@
+{
+ "end": 179.72,
+ "start1": 3.86,
+ "freezes": [
+  {
+   "after": 8,
+   "at": 71.72
+  },
+  {
+   "after": 16,
+   "at": 133.37
+  },
+  {
+   "after": 20,
+   "at": 160.48
+  }
+ ],
+ "runs": [
+  {
+   "after": 9,
+   "at": 78.3,
+   "version": "first"
+  },
+  {
+   "after": 13,
+   "at": 108.6,
+   "version": "answer"
+  }
+ ],
+ "typed": [
+  {
+   "stage": "first",
+   "line": 2,
+   "text": "    this.capacity = capacity;",
+   "keep": [
+    4,
+    0
+   ],
+   "anchor": {
+    "stem": 5,
+    "word": "keeps"
+   },
+   "at": 36.96,
+   "end": 39.46
+  },
+  {
+   "stage": "first",
+   "line": 3,
+   "text": "    this.map = new Map();",
+   "keep": [
+    4,
+    0
+   ],
+   "anchor": {
+    "stem": 5,
+    "word": "empty"
+   },
+   "at": 39.58,
+   "end": 41.68
+  },
+  {
+   "stage": "first",
+   "line": 6,
+   "text": "    if (!this.map.has(key)) return -1;",
+   "keep": [
+    4,
+    0
+   ],
+   "anchor": {
+    "stem": 6,
+    "word": "checks"
+   },
+   "at": 42.45,
+   "end": 45.85
+  },
+  {
+   "stage": "first",
+   "line": 7,
+   "text": "    return this.map.get(key);",
+   "keep": [
+    4,
+    0
+   ],
+   "anchor": {
+    "stem": 6,
+    "word": "otherwise"
+   },
+   "at": 48.29,
+   "end": 50.79
+  },
+  {
+   "stage": "first",
+   "line": 10,
+   "text": "    this.map.set(key, value);",
+   "keep": [
+    4,
+    0
+   ],
+   "anchor": {
+    "stem": 7,
+    "word": "sets"
+   },
+   "at": 51.57,
+   "end": 54.07
+  },
+  {
+   "stage": "first",
+   "line": 11,
+   "text": "    if (this.map.size > this.capacity) {",
+   "keep": [
+    4,
+    0
+   ],
+   "anchor": {
+    "stem": 7,
+    "word": "if"
+   },
+   "at": 54.19,
+   "end": 57.79
+  },
+  {
+   "stage": "first",
+   "line": 14,
+   "text": "    }",
+   "keep": [
+    4,
+    0
+   ],
+   "anchor": null,
+   "auto": true,
+   "at": 57.79,
+   "end": 57.79
+  },
+  {
+   "stage": "first",
+   "line": 12,
+   "text": "      const [oldest] = this.map.keys();",
+   "keep": [
+    6,
+    0
+   ],
+   "anchor": {
+    "stem": 7,
+    "word": "delete"
+   },
+   "at": 57.91,
+   "end": 61.21
+  },
+  {
+   "stage": "first",
+   "line": 13,
+   "text": "      this.map.delete(oldest);",
+   "keep": [
+    6,
+    0
+   ],
+   "anchor": null,
+   "at": 61.29,
+   "end": 63.69
+  },
+  {
+   "stage": "answer",
+   "line": 7,
+   "was": "    return this.map.get(key);",
+   "text": "    const value = this.map.get(key);",
+   "keep": [
+    4,
+    18
+   ],
+   "anchor": {
+    "stem": 12,
+    "word": "get"
+   },
+   "at": 95.06,
+   "end": 97.01
+  },
+  {
+   "stage": "answer",
+   "line": 8,
+   "text": "    this.map.delete(key);",
+   "keep": [
+    4,
+    0
+   ],
+   "anchor": {
+    "stem": 12,
+    "word": "deletes"
+   },
+   "at": 97.13,
+   "end": 99.23
+  },
+  {
+   "stage": "answer",
+   "line": 9,
+   "text": "    this.map.set(key, value);",
+   "keep": [
+    4,
+    0
+   ],
+   "anchor": {
+    "stem": 12,
+    "word": "sets"
+   },
+   "at": 99.35,
+   "end": 101.85
+  },
+  {
+   "stage": "answer",
+   "line": 10,
+   "text": "    return value;",
+   "keep": [
+    4,
+    0
+   ],
+   "anchor": null,
+   "at": 101.93,
+   "end": 103.23
+  },
+  {
+   "stage": "answer",
+   "line": 13,
+   "text": "    this.map.delete(key);",
+   "keep": [
+    4,
+    0
+   ],
+   "anchor": {
+    "stem": 13,
+    "word": "deletes"
+   },
+   "at": 104,
+   "end": 106.1
+  }
+ ]
+}

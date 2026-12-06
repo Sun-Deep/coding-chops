@@ -1,3 +1,6 @@
+import { LruCacheReel, REEL_DURATION as LRU_CACHE_DURATION } from "./79-lru-cache/Reel";
+import { LruCacheCover } from "./79-lru-cache/Cover";
+import { LruCacheBilibiliCover } from "./79-lru-cache/BilibiliCover";
 import { UrlShortenerReel, REEL_DURATION as URL_SHORTENER_DURATION } from "./78-url-shortener/Reel";
 import { UrlShortenerCover } from "./78-url-shortener/Cover";
 import { UrlShortenerBilibiliCover } from "./78-url-shortener/BilibiliCover";
@@ -242,6 +245,14 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR79-LruCache"
+      component={LruCacheReel}
+      durationInFrames={LRU_CACHE_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
     <Composition
       id="VR78-UrlShortener"
       component={UrlShortenerReel}
@@ -795,6 +806,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR79-Cover"
+        component={LruCacheCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR79-Bilibili-Cover"
+        component={LruCacheBilibiliCover}
         width={1920}
         height={1080}
       />

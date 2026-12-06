@@ -1,0 +1,225 @@
+{
+  "conditions": {
+    "node": "v22.14.0",
+    "machine": "Darwin arm64, Apple M5 Pro",
+    "date": "2026-12-05",
+    "capacity_in_trace": 2,
+    "calls": [
+      "put(1, 1)",
+      "put(2, 2)",
+      "get(1)",
+      "put(3, 3)",
+      "get(1)",
+      "get(2)"
+    ],
+    "cost": "ns per get on a full cache, random existing keys, median of 5 rounds"
+  },
+  "source": {
+    "first": "class LRUCache {\n  constructor(capacity) {\n    this.capacity = capacity;\n    this.map = new Map();\n  }\n  get(key) {\n    if (!this.map.has(key)) return -1;\n    return this.map.get(key);\n  }\n  put(key, value) {\n    this.map.set(key, value);\n    if (this.map.size > this.capacity) {\n      const [oldest] = this.map.keys();\n      this.map.delete(oldest);\n    }\n  }\n}\n",
+    "answer": "class LRUCache {\n  constructor(capacity) {\n    this.capacity = capacity;\n    this.map = new Map();\n  }\n  get(key) {\n    if (!this.map.has(key)) return -1;\n    const value = this.map.get(key);\n    this.map.delete(key);\n    this.map.set(key, value);\n    return value;\n  }\n  put(key, value) {\n    this.map.delete(key);\n    this.map.set(key, value);\n    if (this.map.size > this.capacity) {\n      const [oldest] = this.map.keys();\n      this.map.delete(oldest);\n    }\n  }\n}\n"
+  },
+  "trace": {
+    "first": [
+      {
+        "call": "put(1, 1)",
+        "returned": null,
+        "order_oldest_first": [
+          1
+        ],
+        "evicted": null
+      },
+      {
+        "call": "put(2, 2)",
+        "returned": null,
+        "order_oldest_first": [
+          1,
+          2
+        ],
+        "evicted": null
+      },
+      {
+        "call": "get(1)",
+        "returned": 1,
+        "order_oldest_first": [
+          1,
+          2
+        ],
+        "evicted": null
+      },
+      {
+        "call": "put(3, 3)",
+        "returned": null,
+        "order_oldest_first": [
+          2,
+          3
+        ],
+        "evicted": 1
+      },
+      {
+        "call": "get(1)",
+        "returned": -1,
+        "order_oldest_first": [
+          2,
+          3
+        ],
+        "evicted": null
+      },
+      {
+        "call": "get(2)",
+        "returned": 2,
+        "order_oldest_first": [
+          2,
+          3
+        ],
+        "evicted": null
+      }
+    ],
+    "answer": [
+      {
+        "call": "put(1, 1)",
+        "returned": null,
+        "order_oldest_first": [
+          1
+        ],
+        "evicted": null
+      },
+      {
+        "call": "put(2, 2)",
+        "returned": null,
+        "order_oldest_first": [
+          1,
+          2
+        ],
+        "evicted": null
+      },
+      {
+        "call": "get(1)",
+        "returned": 1,
+        "order_oldest_first": [
+          2,
+          1
+        ],
+        "evicted": null
+      },
+      {
+        "call": "put(3, 3)",
+        "returned": null,
+        "order_oldest_first": [
+          1,
+          3
+        ],
+        "evicted": 2
+      },
+      {
+        "call": "get(1)",
+        "returned": 1,
+        "order_oldest_first": [
+          3,
+          1
+        ],
+        "evicted": null
+      },
+      {
+        "call": "get(2)",
+        "returned": -1,
+        "order_oldest_first": [
+          3,
+          1
+        ],
+        "evicted": null
+      }
+    ],
+    "list": [
+      null,
+      null,
+      1,
+      null,
+      1,
+      -1
+    ]
+  },
+  "cost": {
+    "map": {
+      "1000": {
+        "gets_per_round": 200000,
+        "ns_per_get": 56
+      },
+      "10000": {
+        "gets_per_round": 200000,
+        "ns_per_get": 52
+      },
+      "100000": {
+        "gets_per_round": 200000,
+        "ns_per_get": 64
+      },
+      "1000000": {
+        "gets_per_round": 200000,
+        "ns_per_get": 221
+      }
+    },
+    "list": {
+      "1000": {
+        "gets_per_round": 200000,
+        "ns_per_get": 9
+      },
+      "10000": {
+        "gets_per_round": 200000,
+        "ns_per_get": 10
+      },
+      "100000": {
+        "gets_per_round": 200000,
+        "ns_per_get": 19
+      },
+      "1000000": {
+        "gets_per_round": 200000,
+        "ns_per_get": 41
+      }
+    },
+    "array": {
+      "1000": {
+        "gets_per_round": 4000,
+        "ns_per_get": 177
+      },
+      "10000": {
+        "gets_per_round": 400,
+        "ns_per_get": 1328
+      },
+      "100000": {
+        "gets_per_round": 40,
+        "ns_per_get": 12989
+      },
+      "1000000": {
+        "gets_per_round": 40,
+        "ns_per_get": 128876
+      }
+    }
+  },
+  "checks": {
+    "first_evicts_1": true,
+    "first_get1_after_is_minus_1": true,
+    "answer_evicts_2": true,
+    "answer_returns": true,
+    "list_matches_answer": true
+  },
+  "summary": {
+    "map_ns": [
+      56,
+      52,
+      64,
+      221
+    ],
+    "list_ns": [
+      9,
+      10,
+      19,
+      41
+    ],
+    "array_ns": [
+      177,
+      1328,
+      12989,
+      128876
+    ],
+    "array_over_map_at_1m": 583
+  }
+}

@@ -1,3 +1,7 @@
+import { LayoutMock } from "./85-join-or/LayoutMock";
+import { JoinOrReel, REEL_FRAMES as JOIN_OR_FRAMES } from "./85-join-or/Reel";
+import { JoinOrCover } from "./85-join-or/Cover";
+import { JoinOrBilibiliCover } from "./85-join-or/BilibiliCover";
 import { SemanticSearchReel, REEL_DURATION as SEMANTIC_SEARCH_DURATION } from "./81-semantic-search/Reel";
 import { SemanticSearchCover } from "./81-semantic-search/Cover";
 import { SemanticSearchBilibiliCover } from "./81-semantic-search/BilibiliCover";
@@ -251,6 +255,14 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR85-JoinOr"
+      component={JoinOrReel}
+      durationInFrames={JOIN_OR_FRAMES}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
     <Composition
       id="VR81-SemanticSearch"
       component={SemanticSearchReel}
@@ -830,6 +842,25 @@ export const VerticalCompositions: React.FC = () => (
         component={HrBotBilibiliCover}
         width={1920}
         height={1080}
+      />
+      <Still
+        id="VR85-Cover"
+        component={JoinOrCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR85-Bilibili-Cover"
+        component={JoinOrBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR85-LayoutMock"
+        component={LayoutMock}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={{ layout: "film" as const, shot: 1 }}
       />
       <Still
         id="VR81-Cover"

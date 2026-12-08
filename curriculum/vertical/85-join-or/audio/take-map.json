@@ -1,0 +1,16 @@
+[
+  {"stem": 1, "speaker": "egg", "firstWord": "Potato", "startS": 0.0, "endS": 5.48, "text": ""},
+  {"stem": 2, "speaker": "potato", "firstWord": "It's", "startS": 5.81, "endS": 8.41, "text": ""},
+  {"stem": 3, "speaker": "egg", "firstWord": "Orders", "startS": 8.65, "endS": 14.5, "text": ""},
+  {"stem": 4, "speaker": "potato", "firstWord": "Is", "startS": 14.74, "endS": 16.66, "text": ""},
+  {"stem": 5, "speaker": "egg", "firstWord": "Should", "startS": 17.01, "endS": 17.81, "text": ""},
+  {"stem": 6, "speaker": "potato", "firstWord": "Then", "startS": 18.21, "endS": 24.5, "text": ""},
+  {"stem": 7, "speaker": "egg", "firstWord": "We", "startS": 24.79, "endS": 27.07, "text": ""},
+  {"stem": 8, "speaker": "potato", "firstWord": "And", "startS": 27.22, "endS": 31.39, "text": ""},
+  {"stem": 9, "speaker": "egg", "firstWord": "For", "startS": 31.75, "endS": 33.05, "text": ""},
+  {"stem": 10, "speaker": "potato", "firstWord": "Split", "startS": 33.33, "endS": 38.61, "text": ""},
+  {"stem": 11, "speaker": "egg", "firstWord": "40", "startS": 38.9, "endS": 40.32, "text": ""},
+  {"stem": 12, "speaker": "potato", "firstWord": "Each", "startS": 40.54, "endS": 44.83, "text": ""},
+  {"stem": 13, "speaker": "egg", "firstWord": "But", "startS": 45.09, "endS": 47.16, "text": ""},
+  {"stem": 14, "speaker": "potato", "firstWord": "Your", "startS": 47.98, "endS": 50.01, "text": ""}
+]

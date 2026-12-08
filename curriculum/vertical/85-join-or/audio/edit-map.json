@@ -1,0 +1,16 @@
+[
+  {"stem":1,"speaker":"egg","firstWord":"Potato","startS":0.3,"endS":5.78,"text":""},
+  {"stem":2,"speaker":"potato","firstWord":"It's","startS":6.11,"endS":8.71,"text":""},
+  {"stem":3,"speaker":"egg","firstWord":"Orders","startS":8.95,"endS":14.8,"text":""},
+  {"stem":4,"speaker":"potato","firstWord":"Is","startS":15.04,"endS":16.96,"text":""},
+  {"stem":5,"speaker":"egg","firstWord":"Should","startS":17.31,"endS":18.11,"text":""},
+  {"stem":6,"speaker":"potato","firstWord":"Then","startS":18.51,"endS":24.8,"text":""},
+  {"stem":7,"speaker":"egg","firstWord":"We","startS":25.09,"endS":27.37,"text":""},
+  {"stem":8,"speaker":"potato","firstWord":"And","startS":27.52,"endS":31.69,"text":""},
+  {"stem":9,"speaker":"egg","firstWord":"For","startS":32.05,"endS":33.35,"text":""},
+  {"stem":10,"speaker":"potato","firstWord":"Split","startS":33.63,"endS":38.91,"text":""},
+  {"stem":11,"speaker":"egg","firstWord":"40","startS":39.2,"endS":40.62,"text":""},
+  {"stem":12,"speaker":"potato","firstWord":"Each","startS":40.84,"endS":45.13,"text":""},
+  {"stem":13,"speaker":"egg","firstWord":"But","startS":45.39,"endS":47.46,"text":""},
+  {"stem":14,"speaker":"potato","firstWord":"Your","startS":48.28,"endS":50.31,"text":""}
+]

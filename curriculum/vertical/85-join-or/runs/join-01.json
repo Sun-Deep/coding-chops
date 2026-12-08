@@ -1,0 +1,59 @@
+{
+  "conditions": {
+    "postgres": "15.13 (Homebrew)",
+    "machine": "Darwin arm64, Apple M5 Pro",
+    "date": "2026-12-08",
+    "orders": 200000,
+    "customers": 50000,
+    "guest_orders": 20000,
+    "settings": "fresh cluster, default settings, tables ANALYZEd, warm cache; customers.id is the primary key, customers.email has no index",
+    "note": "Made-up shop, seeded. Every tenth order is a guest checkout with an email and no customer_id."
+  },
+  "queries": {
+    "slow": "SELECT c.name, o.total\nFROM orders o\nJOIN customers c\n  ON o.customer_id = c.id\n  OR o.email = c.email;",
+    "fast": "SELECT c.name, o.total\nFROM orders o JOIN customers c\n  ON o.customer_id = c.id\nUNION ALL\nSELECT c.name, o.total\nFROM orders o JOIN customers c\n  ON o.email = c.email\nWHERE o.customer_id IS NULL;"
+  },
+  "same_small": {
+    "orders": 20000,
+    "customers": 5000,
+    "slow_rows": 20000,
+    "fast_rows": 20000,
+    "only_in_slow": 0,
+    "only_in_fast": 0
+  },
+  "fast": {
+    "plan": "Append (actual rows=200000 loops=1)\n  ->  Hash Join (actual rows=180000 loops=1)\n        Hash Cond: (o.customer_id = c.id)\n        ->  Seq Scan on orders o (actual rows=200000 loops=1)\n        ->  Hash (actual rows=50000 loops=1)\n              Buckets: 65536  Batches: 1  Memory Usage: 3051kB\n              ->  Seq Scan on customers c (actual rows=50000 loops=1)\n  ->  Hash Join (actual rows=20000 loops=1)\n        Hash Cond: (o_1.email = c_1.email)\n        ->  Seq Scan on orders o_1 (actual rows=20000 loops=1)\n              Filter: (customer_id IS NULL)\n              Rows Removed by Filter: 180000\n        ->  Hash (actual rows=50000 loops=1)\n              Buckets: 65536  Batches: 1  Memory Usage: 3616kB\n              ->  Seq Scan on customers c_1 (actual rows=50000 loops=1)\nPlanning Time: 0.311 ms\nExecution Time: 28.956 ms",
+    "explain_execution_ms": 28.956,
+    "timed_ms": [
+      40.859,
+      40.431,
+      40.301,
+      40.548,
+      40.802
+    ],
+    "median_ms": 40.548,
+    "hash_joins": 2
+  },
+  "same": {
+    "slow_rows": 200000,
+    "fast_rows": 200000
+  },
+  "slow": {
+    "plan": "Nested Loop (actual rows=200000 loops=1)\n  Join Filter: ((o.customer_id = c.id) OR (o.email = c.email))\n  Rows Removed by Join Filter: 9999800000\n  ->  Seq Scan on orders o (actual rows=200000 loops=1)\n  ->  Materialize (actual rows=50000 loops=200000)\n        ->  Seq Scan on customers c (actual rows=50000 loops=1)\nPlanning Time: 0.175 ms\nExecution Time: 382487.861 ms",
+    "explain_execution_ms": 382487.861,
+    "wall_ms": 382494,
+    "nested_loop": true,
+    "join_filter": "((o.customer_id = c.id) OR (o.email = c.email))",
+    "rows_removed_by_join_filter": 9999800000,
+    "rows_out": 200000,
+    "pairs_tested": 10000000000
+  },
+  "pairs_expected": 10000000000,
+  "speedup": 9433,
+  "indexed": {
+    "note": "the same OR join after CREATE INDEX ON customers (email)",
+    "plan": "Gather (actual rows=200000 loops=1)\n  Workers Planned: 1\n  Workers Launched: 1\n  ->  Nested Loop (actual rows=100000 loops=2)\n        ->  Parallel Seq Scan on orders o (actual rows=100000 loops=2)\n        ->  Bitmap Heap Scan on customers c (actual rows=1 loops=200000)\n              Recheck Cond: ((o.customer_id = id) OR (o.email = email))\n              Heap Blocks: exact=100476\n              ->  BitmapOr (actual rows=0 loops=200000)\n                    ->  Bitmap Index Scan on customers_pkey (actual rows=1 loops=200000)\n                          Index Cond: (id = o.customer_id)\n                    ->  Bitmap Index Scan on customers_email (actual rows=0 loops=200000)\n                          Index Cond: (email = o.email)\nPlanning Time: 0.249 ms\nExecution Time: 129.390 ms",
+    "explain_execution_ms": 129.39,
+    "bitmap_or": true
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {"stem":1,"speaker":"egg","firstWord":"Potato","startS":0.3,"endS":5.37,"text":""},
+  {"stem":2,"speaker":"potato","firstWord":"That's","startS":5.78,"endS":9.88,"text":""},
+  {"stem":3,"speaker":"egg","firstWord":"Truncate","startS":10.26,"endS":14.65,"text":""},
+  {"stem":4,"speaker":"potato","firstWord":"Egg","startS":15.07,"endS":19.88,"text":""},
+  {"stem":5,"speaker":"egg","firstWord":"The","startS":20.24,"endS":21.91,"text":""},
+  {"stem":6,"speaker":"potato","firstWord":"Then","startS":22.25,"endS":29.82,"text":""},
+  {"stem":7,"speaker":"egg","firstWord":"50,000","startS":30.12,"endS":35.26,"text":""},
+  {"stem":8,"speaker":"potato","firstWord":"Days","startS":35.58,"endS":37.97,"text":""},
+  {"stem":9,"speaker":"egg","firstWord":"Okay","startS":38.3,"endS":41.49,"text":""},
+  {"stem":10,"speaker":"potato","firstWord":"Give","startS":41.72,"endS":47.8,"text":""},
+  {"stem":11,"speaker":"egg","firstWord":"It","startS":48.16,"endS":53.22,"text":""},
+  {"stem":12,"speaker":"potato","firstWord":"Great","startS":53.49,"endS":60.25,"text":""}
+]

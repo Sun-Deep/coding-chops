@@ -1,0 +1,67 @@
+{
+  "conditions": {
+    "postgres": "15.13 (Homebrew)",
+    "machine": "Darwin arm64, Apple M5 Pro",
+    "date": "2026-12-08",
+    "settings": "fresh local cluster, default settings; the agent connects as the database owner in the wipe case",
+    "note": "Made-up shop, seeded. Last night's backup is a pg_dump -Fc taken before today's signups and orders were added."
+  },
+  "story": {
+    "test_users": 37,
+    "signups_since_backup": 412,
+    "orders_since_backup": 1834
+  },
+  "before": {
+    "users": 50412,
+    "orders": 201834
+  },
+  "meant": {
+    "sql": "DELETE FROM users WHERE email LIKE '%@test.example';",
+    "result": "DELETE 37",
+    "rows": 37,
+    "ms": 165.275,
+    "after": {
+      "users": 50375,
+      "orders": 201834
+    }
+  },
+  "wipe": {
+    "sql": "TRUNCATE users CASCADE;",
+    "result": "TRUNCATE TABLE",
+    "notice": "NOTICE:  truncate cascades to table \"orders\"",
+    "ms": 2.126,
+    "after": {
+      "users": 0,
+      "orders": 0
+    }
+  },
+  "backup": {
+    "dump_ms": 178
+  },
+  "restore": {
+    "ms": 157,
+    "rows": {
+      "users": 50000,
+      "orders": 200000
+    },
+    "lost": {
+      "users": 412,
+      "orders": 1834
+    }
+  },
+  "readonly": {
+    "truncate": {
+      "status": 3,
+      "error": "ERROR:  permission denied for table users"
+    },
+    "delete": {
+      "status": 3,
+      "error": "ERROR:  permission denied for table users"
+    },
+    "select_test_users": 37,
+    "rows_after": {
+      "users": 50000,
+      "orders": 200000
+    }
+  }
+}

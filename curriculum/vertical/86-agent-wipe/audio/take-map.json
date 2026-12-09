@@ -1,0 +1,14 @@
+[
+  {"stem": 1, "speaker": "egg", "firstWord": "Potato", "startS": 0.0, "endS": 5.07, "text": ""},
+  {"stem": 2, "speaker": "potato", "firstWord": "That's", "startS": 5.48, "endS": 9.58, "text": ""},
+  {"stem": 3, "speaker": "egg", "firstWord": "Truncate", "startS": 9.96, "endS": 14.35, "text": ""},
+  {"stem": 4, "speaker": "potato", "firstWord": "Egg", "startS": 14.77, "endS": 19.58, "text": ""},
+  {"stem": 5, "speaker": "egg", "firstWord": "The", "startS": 19.94, "endS": 21.61, "text": ""},
+  {"stem": 6, "speaker": "potato", "firstWord": "Then", "startS": 21.95, "endS": 29.52, "text": ""},
+  {"stem": 7, "speaker": "egg", "firstWord": "50,000", "startS": 29.82, "endS": 34.96, "text": ""},
+  {"stem": 8, "speaker": "potato", "firstWord": "Days", "startS": 35.28, "endS": 37.67, "text": ""},
+  {"stem": 9, "speaker": "egg", "firstWord": "Okay", "startS": 38.0, "endS": 41.19, "text": ""},
+  {"stem": 10, "speaker": "potato", "firstWord": "Give", "startS": 41.42, "endS": 47.5, "text": ""},
+  {"stem": 11, "speaker": "egg", "firstWord": "It", "startS": 47.86, "endS": 52.92, "text": ""},
+  {"stem": 12, "speaker": "potato", "firstWord": "Great", "startS": 53.19, "endS": 59.95, "text": ""}
+]

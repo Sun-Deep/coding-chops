@@ -2,6 +2,9 @@ import { LayoutMock } from "./85-join-or/LayoutMock";
 import { JoinOrReel, REEL_FRAMES as JOIN_OR_FRAMES } from "./85-join-or/Reel";
 import { JoinOrCover } from "./85-join-or/Cover";
 import { JoinOrBilibiliCover } from "./85-join-or/BilibiliCover";
+import { AgentWipeReel, REEL_FRAMES as AGENT_WIPE_FRAMES } from "./86-agent-wipe/Reel";
+import { AgentWipeCover } from "./86-agent-wipe/Cover";
+import { AgentWipeBilibiliCover } from "./86-agent-wipe/BilibiliCover";
 import { SemanticSearchReel, REEL_DURATION as SEMANTIC_SEARCH_DURATION } from "./81-semantic-search/Reel";
 import { SemanticSearchCover } from "./81-semantic-search/Cover";
 import { SemanticSearchBilibiliCover } from "./81-semantic-search/BilibiliCover";
@@ -259,6 +262,14 @@ export const VerticalCompositions: React.FC = () => (
       id="VR85-JoinOr"
       component={JoinOrReel}
       durationInFrames={JOIN_OR_FRAMES}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR86-AgentWipe"
+      component={AgentWipeReel}
+      durationInFrames={AGENT_WIPE_FRAMES}
       fps={FPS}
       width={WIDTH}
       height={HEIGHT}
@@ -840,6 +851,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR86-Cover"
+        component={AgentWipeCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR86-Bilibili-Cover"
+        component={AgentWipeBilibiliCover}
         width={1920}
         height={1080}
       />

@@ -17,8 +17,12 @@ rm -rf * .log has one space too many, and it deleted all 812 files in the folder
 
 They were still on the disk. Then Bean downloaded a cat video on top of them.
 
+Code and measurements: github.com/Sun-Deep/coding-chops
+
 #linux #terminal #git #programming #coding
 ```
+
+261 characters. The YouTube Shorts description is the same text.
 
 ## First comment
 

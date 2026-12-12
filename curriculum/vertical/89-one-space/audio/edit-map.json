@@ -1,0 +1,21 @@
+[
+  {"stem":1,"speaker":"bean","firstWord":"Moose","startS":0.15,"endS":4.45,"text":""},
+  {"stem":2,"speaker":"moose","firstWord":"You","startS":4.79,"endS":8.665,"text":""},
+  {"stem":3,"speaker":"bean","firstWord":"It's","startS":8.92,"endS":10.31,"text":""},
+  {"stem":4,"speaker":"moose","firstWord":"A","startS":10.56,"endS":18.19,"text":""},
+  {"stem":5,"speaker":"bean","firstWord":"Why","startS":18.53,"endS":20.365,"text":""},
+  {"stem":6,"speaker":"moose","firstWord":"Because","startS":20.67,"endS":24.19,"text":""},
+  {"stem":7,"speaker":"bean","firstWord":"So","startS":24.58,"endS":27.73,"text":""},
+  {"stem":8,"speaker":"moose","firstWord":"Only","startS":28.045,"endS":35.87,"text":""},
+  {"stem":9,"speaker":"bean","firstWord":"Oh","startS":36.15,"endS":39.55,"text":""},
+  {"stem":10,"speaker":"moose","firstWord":"You're","startS":39.79,"endS":43.25,"text":""},
+  {"stem":11,"speaker":"bean","firstWord":"It's","startS":43.45,"endS":44.98,"text":""},
+  {"stem":12,"speaker":"moose","firstWord":"That","startS":45.2,"endS":50.635,"text":""},
+  {"stem":13,"speaker":"bean","firstWord":"Can","startS":50.93,"endS":52.1,"text":""},
+  {"stem":14,"speaker":"moose","firstWord":"From","startS":52.4,"endS":61.56,"text":""},
+  {"stem":15,"speaker":"bean","firstWord":"Then","startS":61.89,"endS":63.86,"text":""},
+  {"stem":16,"speaker":"moose","firstWord":"Put","startS":64.14,"endS":69.81,"text":""},
+  {"stem":17,"speaker":"bean","firstWord":"That","startS":70.21,"endS":72.05,"text":""},
+  {"stem":18,"speaker":"moose","firstWord":"So","startS":72.335,"endS":74.75,"text":""},
+  {"stem":19,"speaker":"bean","firstWord":"What","startS":75.1,"endS":77.48,"text":""}
+]

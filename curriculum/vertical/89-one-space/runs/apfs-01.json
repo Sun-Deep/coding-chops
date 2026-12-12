@@ -1,0 +1,73 @@
+{
+  "machine": "Apple M5 Pro, macOS 26.5.1",
+  "shell": "GNU bash, version 3.2.57(1)-release (arm64-apple-darwin25)",
+  "disk": "64 MB APFS disk image",
+  "commit": "9671ca7",
+  "files": 812,
+  "bytes": 4403974,
+  "logFiles": 3,
+  "meant": "rm -rf access.log debug.log error.log",
+  "typed": "rm -rf access.log debug.log docs error.log scripts src .log",
+  "filesBefore": 812,
+  "filesAfter": 0,
+  "rmOutput": "exit 0",
+  "stillOnDisk": 812,
+  "curve": [
+    {
+      "savedMB": 0,
+      "readable": 812
+    },
+    {
+      "savedMB": 4,
+      "readable": 812
+    },
+    {
+      "savedMB": 5,
+      "readable": 683
+    },
+    {
+      "savedMB": 6,
+      "readable": 599
+    },
+    {
+      "savedMB": 7,
+      "readable": 454
+    },
+    {
+      "savedMB": 8,
+      "readable": 454
+    },
+    {
+      "savedMB": 9,
+      "readable": 454
+    },
+    {
+      "savedMB": 10,
+      "readable": 454
+    },
+    {
+      "savedMB": 11,
+      "readable": 454
+    },
+    {
+      "savedMB": 12,
+      "readable": 454
+    },
+    {
+      "savedMB": 13,
+      "readable": 454
+    },
+    {
+      "savedMB": 14,
+      "readable": 454
+    },
+    {
+      "savedMB": 15,
+      "readable": 454
+    },
+    {
+      "savedMB": 16,
+      "readable": 454
+    }
+  ]
+}

@@ -1,0 +1,1737 @@
+{
+  "machine": "Apple M5 Pro, macOS 26.5.1",
+  "shell": "GNU bash, version 3.2.57(1)-release (arm64-apple-darwin25)",
+  "disk": "64 MB ExFAT disk image",
+  "commit": "9671ca7",
+  "files": 812,
+  "bytes": 4403974,
+  "logFiles": 3,
+  "meant": "rm -rf access.log debug.log error.log",
+  "typed": "rm -rf access.log debug.log docs error.log scripts src .log",
+  "filesBefore": 812,
+  "filesAfter": 0,
+  "rmOutput": "exit 0",
+  "stillOnDisk": 812,
+  "curve": [
+    {
+      "savedMB": 0,
+      "readable": 812
+    },
+    {
+      "savedMB": 4,
+      "readable": 537
+    },
+    {
+      "savedMB": 5,
+      "readable": 448
+    },
+    {
+      "savedMB": 6,
+      "readable": 352
+    },
+    {
+      "savedMB": 7,
+      "readable": 265
+    },
+    {
+      "savedMB": 8,
+      "readable": 174
+    },
+    {
+      "savedMB": 9,
+      "readable": 70
+    },
+    {
+      "savedMB": 10,
+      "readable": 3
+    },
+    {
+      "savedMB": 11,
+      "readable": 0
+    },
+    {
+      "savedMB": 12,
+      "readable": 0
+    },
+    {
+      "savedMB": 13,
+      "readable": 0
+    },
+    {
+      "savedMB": 14,
+      "readable": 0
+    },
+    {
+      "savedMB": 15,
+      "readable": 0
+    },
+    {
+      "savedMB": 16,
+      "readable": 0
+    }
+  ],
+  "overwritten": [
+    {
+      "slot": 0,
+      "file": "docs/affiliate-and-sponsor-standard.md",
+      "atKB": 0,
+      "lost": true
+    },
+    {
+      "slot": 1,
+      "file": "docs/ink-format.md",
+      "atKB": 12,
+      "lost": true
+    },
+    {
+      "slot": 2,
+      "file": "docs/problem-solving-visual-language.md",
+      "atKB": 28,
+      "lost": true
+    },
+    {
+      "slot": 3,
+      "file": "docs/research/2026-12-08-layouts.md",
+      "atKB": 72,
+      "lost": true
+    },
+    {
+      "slot": 4,
+      "file": "docs/social-assets.md",
+      "atKB": 84,
+      "lost": true
+    },
+    {
+      "slot": 5,
+      "file": "docs/vertical-cut-playbook.md",
+      "atKB": 92,
+      "lost": true
+    },
+    {
+      "slot": 6,
+      "file": "docs/vertical-format-standard.md",
+      "atKB": 116,
+      "lost": true
+    },
+    {
+      "slot": 7,
+      "file": "docs/video-production-standard.md",
+      "atKB": 144,
+      "lost": true
+    },
+    {
+      "slot": 8,
+      "file": "docs/visual-language.md",
+      "atKB": 160,
+      "lost": true
+    },
+    {
+      "slot": 9,
+      "file": "scripts/blender/agent-wipe/film.py",
+      "atKB": 196,
+      "lost": true
+    },
+    {
+      "slot": 10,
+      "file": "scripts/blender/agent-wipe/render.sh",
+      "atKB": 216,
+      "lost": true
+    },
+    {
+      "slot": 11,
+      "file": "scripts/blender/agent-wipe/set.py",
+      "atKB": 224,
+      "lost": true
+    },
+    {
+      "slot": 12,
+      "file": "scripts/blender/banned-orders/film.py",
+      "atKB": 252,
+      "lost": true
+    },
+    {
+      "slot": 13,
+      "file": "scripts/blender/banned-orders/render.sh",
+      "atKB": 280,
+      "lost": true
+    },
+    {
+      "slot": 14,
+      "file": "scripts/blender/birthdays/classes.py",
+      "atKB": 296,
+      "lost": true
+    },
+    {
+      "slot": 15,
+      "file": "scripts/blender/birthdays/export.mjs",
+      "atKB": 320,
+      "lost": true
+    },
+    {
+      "slot": 16,
+      "file": "scripts/blender/birthdays/render.sh",
+      "atKB": 328,
+      "lost": true
+    },
+    {
+      "slot": 17,
+      "file": "scripts/blender/bisect/export.mjs",
+      "atKB": 344,
+      "lost": true
+    },
+    {
+      "slot": 18,
+      "file": "scripts/blender/bisect/history.py",
+      "atKB": 352,
+      "lost": true
+    },
+    {
+      "slot": 19,
+      "file": "scripts/blender/bisect/render.sh",
+      "atKB": 372,
+      "lost": true
+    },
+    {
+      "slot": 20,
+      "file": "scripts/blender/cast/attic.py",
+      "atKB": 388,
+      "lost": true
+    },
+    {
+      "slot": 21,
+      "file": "scripts/blender/cast/concepts.py",
+      "atKB": 412,
+      "lost": true
+    },
+    {
+      "slot": 22,
+      "file": "scripts/blender/cast/kit.py",
+      "atKB": 440,
+      "lost": true
+    },
+    {
+      "slot": 23,
+      "file": "scripts/blender/cast/pantry.py",
+      "atKB": 452,
+      "lost": true
+    },
+    {
+      "slot": 24,
+      "file": "scripts/blender/cast/plushie.py",
+      "atKB": 488,
+      "lost": true
+    },
+    {
+      "slot": 25,
+      "file": "scripts/blender/coins/export.mjs",
+      "atKB": 516,
+      "lost": true
+    },
+    {
+      "slot": 26,
+      "file": "scripts/blender/coins/render.sh",
+      "atKB": 524,
+      "lost": true
+    },
+    {
+      "slot": 27,
+      "file": "scripts/blender/coins/scene.py",
+      "atKB": 532,
+      "lost": true
+    },
+    {
+      "slot": 28,
+      "file": "scripts/blender/deplane/animate.py",
+      "atKB": 560,
+      "lost": true
+    },
+    {
+      "slot": 29,
+      "file": "scripts/blender/deplane/export.mjs",
+      "atKB": 580,
+      "lost": true
+    },
+    {
+      "slot": 30,
+      "file": "scripts/blender/deplane/render.sh",
+      "atKB": 588,
+      "lost": true
+    },
+    {
+      "slot": 31,
+      "file": "scripts/blender/deplane/scene.py",
+      "atKB": 596,
+      "lost": true
+    },
+    {
+      "slot": 32,
+      "file": "scripts/blender/elevator/animate.py",
+      "atKB": 632,
+      "lost": true
+    },
+    {
+      "slot": 33,
+      "file": "scripts/blender/elevator/export.mjs",
+      "atKB": 656,
+      "lost": true
+    },
+    {
+      "slot": 34,
+      "file": "scripts/blender/elevator/lobby.py",
+      "atKB": 664,
+      "lost": true
+    },
+    {
+      "slot": 35,
+      "file": "scripts/blender/elevator/render.sh",
+      "atKB": 684,
+      "lost": true
+    },
+    {
+      "slot": 36,
+      "file": "scripts/blender/force-push/film.py",
+      "atKB": 700,
+      "lost": true
+    },
+    {
+      "slot": 37,
+      "file": "scripts/blender/gangnam/dancer.py",
+      "atKB": 744,
+      "lost": true
+    },
+    {
+      "slot": 38,
+      "file": "scripts/blender/gangnam/export.mjs",
+      "atKB": 764,
+      "lost": true
+    },
+    {
+      "slot": 39,
+      "file": "scripts/blender/gangnam/render.sh",
+      "atKB": 772,
+      "lost": true
+    },
+    {
+      "slot": 40,
+      "file": "scripts/blender/half-price/film.py",
+      "atKB": 788,
+      "lost": true
+    },
+    {
+      "slot": 41,
+      "file": "scripts/blender/half-price/render.sh",
+      "atKB": 820,
+      "lost": true
+    },
+    {
+      "slot": 42,
+      "file": "scripts/blender/hr-bot/film.py",
+      "atKB": 836,
+      "lost": true
+    },
+    {
+      "slot": 43,
+      "file": "scripts/blender/hr-bot/render.sh",
+      "atKB": 868,
+      "lost": true
+    },
+    {
+      "slot": 44,
+      "file": "scripts/blender/interview/export.mjs",
+      "atKB": 884,
+      "lost": true
+    },
+    {
+      "slot": 45,
+      "file": "scripts/blender/interview/render.sh",
+      "atKB": 892,
+      "lost": true
+    },
+    {
+      "slot": 46,
+      "file": "scripts/blender/interview/room.py",
+      "atKB": 900,
+      "lost": true
+    },
+    {
+      "slot": 47,
+      "file": "scripts/blender/join-or/film.py",
+      "atKB": 928,
+      "lost": true
+    },
+    {
+      "slot": 48,
+      "file": "scripts/blender/join-or/look.py",
+      "atKB": 952,
+      "lost": true
+    },
+    {
+      "slot": 49,
+      "file": "scripts/blender/join-or/render.sh",
+      "atKB": 976,
+      "lost": true
+    },
+    {
+      "slot": 50,
+      "file": "scripts/blender/leaked-password/desk.py",
+      "atKB": 992,
+      "lost": true
+    },
+    {
+      "slot": 51,
+      "file": "scripts/blender/leaked-password/film.py",
+      "atKB": 1012,
+      "lost": true
+    },
+    {
+      "slot": 52,
+      "file": "scripts/blender/leaked-password/patch-terminal.sh",
+      "atKB": 1044,
+      "lost": true
+    },
+    {
+      "slot": 53,
+      "file": "scripts/blender/leaked-password/patch.sh",
+      "atKB": 1052,
+      "lost": true
+    },
+    {
+      "slot": 54,
+      "file": "scripts/blender/leaked-password/render.sh",
+      "atKB": 1060,
+      "lost": true
+    },
+    {
+      "slot": 55,
+      "file": "scripts/blender/manhattan/city.py",
+      "atKB": 1076,
+      "lost": true
+    },
+    {
+      "slot": 56,
+      "file": "scripts/blender/manhattan/export.mjs",
+      "atKB": 1100,
+      "lost": true
+    },
+    {
+      "slot": 57,
+      "file": "scripts/blender/manhattan/render.sh",
+      "atKB": 1108,
+      "lost": true
+    },
+    {
+      "slot": 58,
+      "file": "scripts/blender/monty/doors.py",
+      "atKB": 1124,
+      "lost": true
+    },
+    {
+      "slot": 59,
+      "file": "scripts/blender/monty/export.mjs",
+      "atKB": 1148,
+      "lost": true
+    },
+    {
+      "slot": 60,
+      "file": "scripts/blender/monty/render.sh",
+      "atKB": 1156,
+      "lost": true
+    },
+    {
+      "slot": 61,
+      "file": "scripts/blender/monty/studio.py",
+      "atKB": 1164,
+      "lost": true
+    },
+    {
+      "slot": 62,
+      "file": "scripts/blender/no-where/plush.py",
+      "atKB": 1196,
+      "lost": true
+    },
+    {
+      "slot": 63,
+      "file": "scripts/blender/offset/export.mjs",
+      "atKB": 1224,
+      "lost": true
+    },
+    {
+      "slot": 64,
+      "file": "scripts/blender/offset/render.sh",
+      "atKB": 1232,
+      "lost": true
+    },
+    {
+      "slot": 65,
+      "file": "scripts/blender/offset/wall.py",
+      "atKB": 1240,
+      "lost": true
+    },
+    {
+      "slot": 66,
+      "file": "scripts/blender/php/export.mjs",
+      "atKB": 1272,
+      "lost": true
+    },
+    {
+      "slot": 67,
+      "file": "scripts/blender/php/render.sh",
+      "atKB": 1280,
+      "lost": true
+    },
+    {
+      "slot": 68,
+      "file": "scripts/blender/php/server.py",
+      "atKB": 1288,
+      "lost": true
+    },
+    {
+      "slot": 69,
+      "file": "scripts/blender/poisoned-package/film.py",
+      "atKB": 1324,
+      "lost": true
+    },
+    {
+      "slot": 70,
+      "file": "scripts/blender/poisoned-package/render.sh",
+      "atKB": 1360,
+      "lost": true
+    },
+    {
+      "slot": 71,
+      "file": "scripts/blender/rain/export.mjs",
+      "atKB": 1376,
+      "lost": true
+    },
+    {
+      "slot": 72,
+      "file": "scripts/blender/rain/render.sh",
+      "atKB": 1384,
+      "lost": true
+    },
+    {
+      "slot": 73,
+      "file": "scripts/blender/rain/street.py",
+      "atKB": 1392,
+      "lost": true
+    },
+    {
+      "slot": 74,
+      "file": "scripts/blender/roadster/export.mjs",
+      "atKB": 1444,
+      "lost": true
+    },
+    {
+      "slot": 75,
+      "file": "scripts/blender/roadster/render.sh",
+      "atKB": 1452,
+      "lost": true
+    },
+    {
+      "slot": 76,
+      "file": "scripts/blender/roadster/scene.py",
+      "atKB": 1460,
+      "lost": true
+    },
+    {
+      "slot": 77,
+      "file": "scripts/blender/roundabout/export.mjs",
+      "atKB": 1504,
+      "lost": true
+    },
+    {
+      "slot": 78,
+      "file": "scripts/blender/roundabout/junction.py",
+      "atKB": 1512,
+      "lost": true
+    },
+    {
+      "slot": 79,
+      "file": "scripts/blender/roundabout/render.sh",
+      "atKB": 1540,
+      "lost": true
+    },
+    {
+      "slot": 80,
+      "file": "scripts/blender/sql/export.mjs",
+      "atKB": 1556,
+      "lost": true
+    },
+    {
+      "slot": 81,
+      "file": "scripts/blender/sql/mailroom.py",
+      "atKB": 1564,
+      "lost": true
+    },
+    {
+      "slot": 82,
+      "file": "scripts/blender/sql/render.sh",
+      "atKB": 1592,
+      "lost": true
+    },
+    {
+      "slot": 83,
+      "file": "scripts/blender/stock/export.mjs",
+      "atKB": 1608,
+      "lost": true
+    },
+    {
+      "slot": 84,
+      "file": "scripts/blender/stock/pillars.py",
+      "atKB": 1616,
+      "lost": true
+    },
+    {
+      "slot": 85,
+      "file": "scripts/blender/stock/render.sh",
+      "atKB": 1640,
+      "lost": true
+    },
+    {
+      "slot": 86,
+      "file": "scripts/blender/ticket/cinema.py",
+      "atKB": 1656,
+      "lost": true
+    },
+    {
+      "slot": 87,
+      "file": "scripts/blender/ticket/export.mjs",
+      "atKB": 1680,
+      "lost": true
+    },
+    {
+      "slot": 88,
+      "file": "scripts/blender/ticket/render.sh",
+      "atKB": 1688,
+      "lost": true
+    },
+    {
+      "slot": 89,
+      "file": "scripts/blender/wordle/board.py",
+      "atKB": 1704,
+      "lost": true
+    },
+    {
+      "slot": 90,
+      "file": "scripts/blender/wordle/render.sh",
+      "atKB": 1720,
+      "lost": true
+    },
+    {
+      "slot": 91,
+      "file": "scripts/build-sfx.sh",
+      "atKB": 1728,
+      "lost": true
+    },
+    {
+      "slot": 92,
+      "file": "scripts/build-srt.mjs",
+      "atKB": 1752,
+      "lost": true
+    },
+    {
+      "slot": 93,
+      "file": "scripts/check-coin-motion.mjs",
+      "atKB": 1760,
+      "lost": true
+    },
+    {
+      "slot": 94,
+      "file": "scripts/clean-voiceover.sh",
+      "atKB": 1768,
+      "lost": true
+    },
+    {
+      "slot": 95,
+      "file": "scripts/crop-cover.sh",
+      "atKB": 1776,
+      "lost": true
+    },
+    {
+      "slot": 96,
+      "file": "scripts/elevenlabs-dialogue.mjs",
+      "atKB": 1784,
+      "lost": true
+    },
+    {
+      "slot": 97,
+      "file": "scripts/fixtures/wordle/README.md",
+      "atKB": 1808,
+      "lost": true
+    },
+    {
+      "slot": 98,
+      "file": "scripts/measure-agent-wipe.mjs",
+      "atKB": 1816,
+      "lost": true
+    },
+    {
+      "slot": 99,
+      "file": "scripts/measure-attention.py",
+      "atKB": 1832,
+      "lost": true
+    },
+    {
+      "slot": 100,
+      "file": "scripts/measure-attention.sh",
+      "atKB": 1844,
+      "lost": true
+    },
+    {
+      "slot": 101,
+      "file": "scripts/measure-between-dates.mjs",
+      "atKB": 1852,
+      "lost": true
+    },
+    {
+      "slot": 102,
+      "file": "scripts/measure-big-o-cheat-sheet.mjs",
+      "atKB": 1864,
+      "lost": true
+    },
+    {
+      "slot": 103,
+      "file": "scripts/measure-birthdays.mjs",
+      "atKB": 1872,
+      "lost": true
+    },
+    {
+      "slot": 104,
+      "file": "scripts/measure-buffet.mjs",
+      "atKB": 1880,
+      "lost": true
+    },
+    {
+      "slot": 105,
+      "file": "scripts/measure-bus-bunching.mjs",
+      "atKB": 1888,
+      "lost": true
+    },
+    {
+      "slot": 106,
+      "file": "scripts/measure-checkout.mjs",
+      "atKB": 1896,
+      "lost": true
+    },
+    {
+      "slot": 107,
+      "file": "scripts/measure-cinema.mjs",
+      "atKB": 1916,
+      "lost": true
+    },
+    {
+      "slot": 108,
+      "file": "scripts/measure-coin-puzzle.mjs",
+      "atKB": 1924,
+      "lost": true
+    },
+    {
+      "slot": 109,
+      "file": "scripts/measure-cron.mjs",
+      "atKB": 1932,
+      "lost": true
+    },
+    {
+      "slot": 110,
+      "file": "scripts/measure-database-index.sh",
+      "atKB": 1948,
+      "lost": true
+    },
+    {
+      "slot": 111,
+      "file": "scripts/measure-delivery-route.mjs",
+      "atKB": 1956,
+      "lost": true
+    },
+    {
+      "slot": 112,
+      "file": "scripts/measure-deplane.mjs",
+      "atKB": 1968,
+      "lost": true
+    },
+    {
+      "slot": 113,
+      "file": "scripts/measure-dns-ttl.mjs",
+      "atKB": 1976,
+      "lost": true
+    },
+    {
+      "slot": 114,
+      "file": "scripts/measure-docker-layers.sh",
+      "atKB": 1988,
+      "lost": true
+    },
+    {
+      "slot": 115,
+      "file": "scripts/measure-elevator-door.mjs",
+      "atKB": 1996,
+      "lost": true
+    },
+    {
+      "slot": 116,
+      "file": "scripts/measure-elevator.mjs",
+      "atKB": 2008,
+      "lost": true
+    },
+    {
+      "slot": 117,
+      "file": "scripts/measure-escalator.mjs",
+      "atKB": 2024,
+      "lost": true
+    },
+    {
+      "slot": 118,
+      "file": "scripts/measure-event-loop.mjs",
+      "atKB": 2032,
+      "lost": true
+    },
+    {
+      "slot": 119,
+      "file": "scripts/measure-file-modes.mjs",
+      "atKB": 2040,
+      "lost": true
+    },
+    {
+      "slot": 120,
+      "file": "scripts/measure-force-push.mjs",
+      "atKB": 2056,
+      "lost": true
+    },
+    {
+      "slot": 121,
+      "file": "scripts/measure-gangnam-counter.mjs",
+      "atKB": 2072,
+      "lost": true
+    },
+    {
+      "slot": 122,
+      "file": "scripts/measure-git-bisect.mjs",
+      "atKB": 2080,
+      "lost": true
+    },
+    {
+      "slot": 123,
+      "file": "scripts/measure-git-storage.sh",
+      "atKB": 2100,
+      "lost": true
+    },
+    {
+      "slot": 124,
+      "file": "scripts/measure-google-interview.mjs",
+      "atKB": 2108,
+      "lost": true
+    },
+    {
+      "slot": 125,
+      "file": "scripts/measure-gridlock.mjs",
+      "atKB": 2116,
+      "lost": true
+    },
+    {
+      "slot": 126,
+      "file": "scripts/measure-gym.mjs",
+      "atKB": 2124,
+      "lost": true
+    },
+    {
+      "slot": 127,
+      "file": "scripts/measure-half-price.mjs",
+      "atKB": 2132,
+      "lost": true
+    },
+    {
+      "slot": 128,
+      "file": "scripts/measure-hallway.mjs",
+      "atKB": 2148,
+      "lost": true
+    },
+    {
+      "slot": 129,
+      "file": "scripts/measure-index-only-scan.sh",
+      "atKB": 2156,
+      "lost": true
+    },
+    {
+      "slot": 130,
+      "file": "scripts/measure-join-or.mjs",
+      "atKB": 2168,
+      "lost": true
+    },
+    {
+      "slot": 131,
+      "file": "scripts/measure-kiosk.mjs",
+      "atKB": 2180,
+      "lost": true
+    },
+    {
+      "slot": 132,
+      "file": "scripts/measure-last-ticket.mjs",
+      "atKB": 2188,
+      "lost": true
+    },
+    {
+      "slot": 133,
+      "file": "scripts/measure-leaked-password.mjs",
+      "atKB": 2200,
+      "lost": true
+    },
+    {
+      "slot": 134,
+      "file": "scripts/measure-lights.mjs",
+      "atKB": 2216,
+      "lost": true
+    },
+    {
+      "slot": 135,
+      "file": "scripts/measure-lru-cache.mjs",
+      "atKB": 2224,
+      "lost": true
+    },
+    {
+      "slot": 136,
+      "file": "scripts/measure-ls-long.sh",
+      "atKB": 2236,
+      "lost": true
+    },
+    {
+      "slot": 137,
+      "file": "scripts/measure-maze-generators.mjs",
+      "atKB": 2244,
+      "lost": true
+    },
+    {
+      "slot": 138,
+      "file": "scripts/measure-microwave.mjs",
+      "atKB": 2264,
+      "lost": true
+    },
+    {
+      "slot": 139,
+      "file": "scripts/measure-monty-hall.py",
+      "atKB": 2276,
+      "lost": true
+    },
+    {
+      "slot": 140,
+      "file": "scripts/measure-parking.mjs",
+      "atKB": 2288,
+      "lost": true
+    },
+    {
+      "slot": 141,
+      "file": "scripts/measure-password-hashing.mjs",
+      "atKB": 2296,
+      "lost": true
+    },
+    {
+      "slot": 142,
+      "file": "scripts/measure-pathfinding-race.mjs",
+      "atKB": 2312,
+      "lost": true
+    },
+    {
+      "slot": 143,
+      "file": "scripts/measure-phantom-jam.mjs",
+      "atKB": 2336,
+      "lost": true
+    },
+    {
+      "slot": 144,
+      "file": "scripts/measure-plane-boarding.mjs",
+      "atKB": 2348,
+      "lost": true
+    },
+    {
+      "slot": 145,
+      "file": "scripts/measure-poisoned-package.sh",
+      "atKB": 2356,
+      "lost": true
+    },
+    {
+      "slot": 146,
+      "file": "scripts/measure-qr.mjs",
+      "atKB": 2368,
+      "lost": true
+    },
+    {
+      "slot": 147,
+      "file": "scripts/measure-rag-leak.mjs",
+      "atKB": 2384,
+      "lost": true
+    },
+    {
+      "slot": 148,
+      "file": "scripts/measure-rain-run.mjs",
+      "atKB": 2396,
+      "lost": true
+    },
+    {
+      "slot": 149,
+      "file": "scripts/measure-rate-limiting.mjs",
+      "atKB": 2404,
+      "lost": true
+    },
+    {
+      "slot": 150,
+      "file": "scripts/measure-regex-backtracking.mjs",
+      "atKB": 2416,
+      "lost": true
+    },
+    {
+      "slot": 151,
+      "file": "scripts/measure-roadster-roll.mjs",
+      "atKB": 2424,
+      "lost": true
+    },
+    {
+      "slot": 152,
+      "file": "scripts/measure-roundabout.mjs",
+      "atKB": 2432,
+      "lost": true
+    },
+    {
+      "slot": 153,
+      "file": "scripts/measure-semantic-search.mjs",
+      "atKB": 2440,
+      "lost": true
+    },
+    {
+      "slot": 154,
+      "file": "scripts/measure-sorting-race.mjs",
+      "atKB": 2452,
+      "lost": true
+    },
+    {
+      "slot": 155,
+      "file": "scripts/measure-sql-offset.mjs",
+      "atKB": 2468,
+      "lost": true
+    },
+    {
+      "slot": 156,
+      "file": "scripts/measure-sql-order.mjs",
+      "atKB": 2480,
+      "lost": true
+    },
+    {
+      "slot": 157,
+      "file": "scripts/measure-stock.mjs",
+      "atKB": 2492,
+      "lost": true
+    },
+    {
+      "slot": 158,
+      "file": "scripts/measure-subquery-delete.mjs",
+      "atKB": 2504,
+      "lost": true
+    },
+    {
+      "slot": 159,
+      "file": "scripts/measure-text-search.mjs",
+      "atKB": 2516,
+      "lost": true
+    },
+    {
+      "slot": 160,
+      "file": "scripts/measure-token-generation.sh",
+      "atKB": 2532,
+      "lost": true
+    },
+    {
+      "slot": 161,
+      "file": "scripts/measure-tower-of-hanoi.mjs",
+      "atKB": 2548,
+      "lost": true
+    },
+    {
+      "slot": 162,
+      "file": "scripts/measure-url-shortener.mjs",
+      "atKB": 2556,
+      "lost": true
+    },
+    {
+      "slot": 163,
+      "file": "scripts/measure-voiceover.sh",
+      "atKB": 2564,
+      "lost": true
+    },
+    {
+      "slot": 164,
+      "file": "scripts/measure-wordle-game.mjs",
+      "atKB": 2572,
+      "lost": true
+    },
+    {
+      "slot": 165,
+      "file": "scripts/measure-wordle.mjs",
+      "atKB": 2580,
+      "lost": true
+    },
+    {
+      "slot": 166,
+      "file": "scripts/measure-zip.mjs",
+      "atKB": 2592,
+      "lost": true
+    },
+    {
+      "slot": 167,
+      "file": "scripts/measure-zipper.mjs",
+      "atKB": 2612,
+      "lost": true
+    },
+    {
+      "slot": 168,
+      "file": "scripts/narration-durations.mjs",
+      "atKB": 2624,
+      "lost": true
+    },
+    {
+      "slot": 169,
+      "file": "scripts/retime-take-captions.mjs",
+      "atKB": 2632,
+      "lost": true
+    },
+    {
+      "slot": 170,
+      "file": "scripts/silent-narration.mjs",
+      "atKB": 2640,
+      "lost": true
+    },
+    {
+      "slot": 171,
+      "file": "scripts/stem-bounds.mjs",
+      "atKB": 2652,
+      "lost": true
+    },
+    {
+      "slot": 172,
+      "file": "scripts/transcribe-narration.mjs",
+      "atKB": 2660,
+      "lost": true
+    },
+    {
+      "slot": 173,
+      "file": "scripts/ts-resolve.mjs",
+      "atKB": 2676,
+      "lost": true
+    },
+    {
+      "slot": 174,
+      "file": "scripts/validate-curriculum.mjs",
+      "atKB": 2684,
+      "lost": true
+    },
+    {
+      "slot": 175,
+      "file": "scripts/vr79-pace.mjs",
+      "atKB": 2692,
+      "lost": true
+    },
+    {
+      "slot": 176,
+      "file": "scripts/vr80-pace.mjs",
+      "atKB": 2704,
+      "lost": true
+    },
+    {
+      "slot": 177,
+      "file": "scripts/vr81-pace.mjs",
+      "atKB": 2716,
+      "lost": true
+    },
+    {
+      "slot": 178,
+      "file": "src/Root.tsx",
+      "atKB": 2736,
+      "lost": true
+    },
+    {
+      "slot": 179,
+      "file": "src/shared/brand/Lockup.tsx",
+      "atKB": 2760,
+      "lost": true
+    },
+    {
+      "slot": 180,
+      "file": "src/shared/brand/Logo.tsx",
+      "atKB": 2768,
+      "lost": true
+    },
+    {
+      "slot": 181,
+      "file": "src/shared/brand/Mark.tsx",
+      "atKB": 2776,
+      "lost": true
+    },
+    {
+      "slot": 182,
+      "file": "src/shared/brand/Outro.tsx",
+      "atKB": 2784,
+      "lost": true
+    },
+    {
+      "slot": 183,
+      "file": "src/shared/brand/Wordmark.tsx",
+      "atKB": 2792,
+      "lost": true
+    },
+    {
+      "slot": 184,
+      "file": "src/shared/brand/copy.ts",
+      "atKB": 2800,
+      "lost": true
+    },
+    {
+      "slot": 185,
+      "file": "src/shared/brand/geometry.ts",
+      "atKB": 2808,
+      "lost": true
+    },
+    {
+      "slot": 186,
+      "file": "src/shared/brand/social/Avatar.tsx",
+      "atKB": 2824,
+      "lost": true
+    },
+    {
+      "slot": 187,
+      "file": "src/shared/brand/social/Banner.tsx",
+      "atKB": 2832,
+      "lost": true
+    },
+    {
+      "slot": 188,
+      "file": "src/shared/brand/social/compositions.tsx",
+      "atKB": 2840,
+      "lost": true
+    },
+    {
+      "slot": 189,
+      "file": "src/shared/brand/theme.ts",
+      "atKB": 2848,
+      "lost": true
+    },
+    {
+      "slot": 190,
+      "file": "src/shared/ink/Ink.tsx",
+      "atKB": 2864,
+      "lost": true
+    },
+    {
+      "slot": 191,
+      "file": "src/shared/ink/types.ts",
+      "atKB": 2876,
+      "lost": true
+    },
+    {
+      "slot": 192,
+      "file": "src/shared/page/Mono.tsx",
+      "atKB": 2892,
+      "lost": true
+    },
+    {
+      "slot": 193,
+      "file": "src/shared/page/PriceChart.tsx",
+      "atKB": 2900,
+      "lost": true
+    },
+    {
+      "slot": 194,
+      "file": "src/shared/page/TradeMarks.tsx",
+      "atKB": 2912,
+      "lost": true
+    },
+    {
+      "slot": 195,
+      "file": "src/shared/page/layout.ts",
+      "atKB": 2932,
+      "lost": true
+    },
+    {
+      "slot": 196,
+      "file": "src/shared/page/motion.ts",
+      "atKB": 2940,
+      "lost": true
+    },
+    {
+      "slot": 197,
+      "file": "src/shared/primitives/Canvas.tsx",
+      "atKB": 2960,
+      "lost": true
+    },
+    {
+      "slot": 198,
+      "file": "src/shared/primitives/Captions.tsx",
+      "atKB": 2968,
+      "lost": true
+    },
+    {
+      "slot": 199,
+      "file": "src/shared/primitives/EditorialShot.tsx",
+      "atKB": 2976,
+      "lost": true
+    },
+    {
+      "slot": 200,
+      "file": "src/shared/primitives/Grade.tsx",
+      "atKB": 2984,
+      "lost": true
+    },
+    {
+      "slot": 201,
+      "file": "src/shared/primitives/MusicBed.tsx",
+      "atKB": 2992,
+      "lost": true
+    },
+    {
+      "slot": 202,
+      "file": "src/shared/primitives/SceneShell.tsx",
+      "atKB": 3000,
+      "lost": true
+    },
+    {
+      "slot": 203,
+      "file": "src/shared/primitives/Sfx.tsx",
+      "atKB": 3008,
+      "lost": true
+    },
+    {
+      "slot": 204,
+      "file": "src/shared/scene/callout.tsx",
+      "atKB": 3024,
+      "lost": true
+    },
+    {
+      "slot": 205,
+      "file": "src/shared/scene/machine.tsx",
+      "atKB": 3036,
+      "lost": true
+    },
+    {
+      "slot": 206,
+      "file": "src/shared/scene/meters.tsx",
+      "atKB": 3052,
+      "lost": true
+    },
+    {
+      "slot": 207,
+      "file": "src/shared/scene/stage.tsx",
+      "atKB": 3068,
+      "lost": true
+    },
+    {
+      "slot": 208,
+      "file": "src/shared/vertical/BilibiliCover.tsx",
+      "atKB": 3104,
+      "lost": true
+    },
+    {
+      "slot": 209,
+      "file": "src/shared/vertical/EggPotatoCaptions.tsx",
+      "atKB": 3116,
+      "lost": true
+    },
+    {
+      "slot": 210,
+      "file": "src/shared/vertical/Narration.tsx",
+      "atKB": 3128,
+      "lost": true
+    },
+    {
+      "slot": 211,
+      "file": "src/shared/vertical/SafeArea.tsx",
+      "atKB": 3136,
+      "lost": true
+    },
+    {
+      "slot": 212,
+      "file": "src/shared/vertical/VerticalShell.tsx",
+      "atKB": 3144,
+      "lost": true
+    },
+    {
+      "slot": 213,
+      "file": "src/shared/vertical/Watermark.tsx",
+      "atKB": 3152,
+      "lost": true
+    },
+    {
+      "slot": 214,
+      "file": "src/shared/vertical/geometry.ts",
+      "atKB": 3160,
+      "lost": true
+    },
+    {
+      "slot": 215,
+      "file": "src/shared/vertical/palette.ts",
+      "atKB": 3168,
+      "lost": true
+    },
+    {
+      "slot": 216,
+      "file": "src/shared/vertical/spoken.ts",
+      "atKB": 3176,
+      "lost": true
+    },
+    {
+      "slot": 217,
+      "file": "src/shared/vertical/type.tsx",
+      "atKB": 3184,
+      "lost": true
+    },
+    {
+      "slot": 218,
+      "file": "src/shared/video/captions.ts",
+      "atKB": 3204,
+      "lost": true
+    },
+    {
+      "slot": 219,
+      "file": "src/shared/video/motion.ts",
+      "atKB": 3212,
+      "lost": true
+    },
+    {
+      "slot": 220,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/InkSheet.tsx",
+      "atKB": 3248,
+      "lost": true
+    },
+    {
+      "slot": 221,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/Master.tsx",
+      "atKB": 3260,
+      "lost": true
+    },
+    {
+      "slot": 222,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/PackagingChart.tsx",
+      "atKB": 3268,
+      "lost": true
+    },
+    {
+      "slot": 223,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/Scene01.tsx",
+      "atKB": 3280,
+      "lost": true
+    },
+    {
+      "slot": 224,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/Scene02.tsx",
+      "atKB": 3304,
+      "lost": true
+    },
+    {
+      "slot": 225,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/Scene03.tsx",
+      "atKB": 3332,
+      "lost": true
+    },
+    {
+      "slot": 226,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/Scene04.tsx",
+      "atKB": 3360,
+      "lost": true
+    },
+    {
+      "slot": 227,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/Scene05.tsx",
+      "atKB": 3376,
+      "lost": true
+    },
+    {
+      "slot": 228,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/Scene06.tsx",
+      "atKB": 3396,
+      "lost": true
+    },
+    {
+      "slot": 229,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/Scene07.tsx",
+      "atKB": 3420,
+      "lost": true
+    },
+    {
+      "slot": 230,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/Scene08.tsx",
+      "atKB": 3440,
+      "lost": true
+    },
+    {
+      "slot": 231,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/Scene09.tsx",
+      "atKB": 3460,
+      "lost": true
+    },
+    {
+      "slot": 232,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/SocialCover.tsx",
+      "atKB": 3476,
+      "lost": true
+    },
+    {
+      "slot": 233,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/Thumbnail.tsx",
+      "atKB": 3488,
+      "lost": true
+    },
+    {
+      "slot": 234,
+      "file": "src/tracks/problem-solving/01-best-time-to-buy-and-sell-stock/narration.ts",
+      "atKB": 3496,
+      "lost": true
+    },
+    {
+      "slot": 235,
+      "file": "src/tracks/problem-solving/CaptionSafeArea.tsx",
+      "atKB": 3504,
+      "lost": true
+    },
+    {
+      "slot": 236,
+      "file": "src/tracks/problem-solving/compositions.tsx",
+      "atKB": 3512,
+      "lost": true
+    },
+    {
+      "slot": 237,
+      "file": "src/tracks/system-design/01-single-server/Master.tsx",
+      "atKB": 3540,
+      "lost": true
+    },
+    {
+      "slot": 238,
+      "file": "src/tracks/system-design/01-single-server/Scene01.tsx",
+      "atKB": 3548,
+      "lost": true
+    },
+    {
+      "slot": 239,
+      "file": "src/tracks/system-design/01-single-server/Scene02.tsx",
+      "atKB": 3564,
+      "lost": true
+    },
+    {
+      "slot": 240,
+      "file": "src/tracks/system-design/01-single-server/Scene03.tsx",
+      "atKB": 3580,
+      "lost": true
+    },
+    {
+      "slot": 241,
+      "file": "src/tracks/system-design/01-single-server/Scene04.tsx",
+      "atKB": 3600,
+      "lost": true
+    },
+    {
+      "slot": 242,
+      "file": "src/tracks/system-design/01-single-server/Scene05.tsx",
+      "atKB": 3624,
+      "lost": true
+    },
+    {
+      "slot": 243,
+      "file": "src/tracks/system-design/01-single-server/Scene05b.tsx",
+      "atKB": 3648,
+      "lost": true
+    },
+    {
+      "slot": 244,
+      "file": "src/tracks/system-design/01-single-server/Scene06.tsx",
+      "atKB": 3664,
+      "lost": true
+    },
+    {
+      "slot": 245,
+      "file": "src/tracks/system-design/01-single-server/Scene07.tsx",
+      "atKB": 3696,
+      "lost": true
+    },
+    {
+      "slot": 246,
+      "file": "src/tracks/system-design/01-single-server/SocialCover.tsx",
+      "atKB": 3720,
+      "lost": true
+    },
+    {
+      "slot": 247,
+      "file": "src/tracks/system-design/01-single-server/Thumbnail.tsx",
+      "atKB": 3728,
+      "lost": true
+    },
+    {
+      "slot": 248,
+      "file": "src/tracks/system-design/01-single-server/narration.ts",
+      "atKB": 3736,
+      "lost": true
+    },
+    {
+      "slot": 249,
+      "file": "src/tracks/system-design/01-single-server/scene-01/tangle.tsx",
+      "atKB": 3752,
+      "lost": true
+    },
+    {
+      "slot": 250,
+      "file": "src/tracks/system-design/01-single-server/scene-07/metrics.tsx",
+      "atKB": 3776,
+      "lost": true
+    },
+    {
+      "slot": 251,
+      "file": "src/tracks/system-design/compositions.tsx",
+      "atKB": 3796,
+      "lost": true
+    },
+    {
+      "slot": 252,
+      "file": "src/vertical/01-database-index/Cover.tsx",
+      "atKB": 3824,
+      "lost": true
+    },
+    {
+      "slot": 253,
+      "file": "src/vertical/01-database-index/Field.tsx",
+      "atKB": 3832,
+      "lost": true
+    },
+    {
+      "slot": 254,
+      "file": "src/vertical/01-database-index/Reel.tsx",
+      "atKB": 3840,
+      "lost": true
+    },
+    {
+      "slot": 255,
+      "file": "src/vertical/01-database-index/Tree.tsx",
+      "atKB": 3852,
+      "lost": true
+    },
+    {
+      "slot": 256,
+      "file": "src/vertical/01-database-index/beats.ts",
+      "atKB": 3864,
+      "lost": true
+    },
+    {
+      "slot": 257,
+      "file": "src/vertical/01-database-index/measurements.ts",
+      "atKB": 3872,
+      "lost": true
+    },
+    {
+      "slot": 258,
+      "file": "src/vertical/01-database-index/narration.tsx",
+      "atKB": 3880,
+      "lost": true
+    },
+    {
+      "slot": 259,
+      "file": "src/vertical/01-database-index/shots.tsx",
+      "atKB": 3888,
+      "lost": true
+    },
+    {
+      "slot": 260,
+      "file": "src/vertical/02-tower-of-hanoi/Cover.tsx",
+      "atKB": 3912,
+      "lost": true
+    },
+    {
+      "slot": 261,
+      "file": "src/vertical/02-tower-of-hanoi/Reel.tsx",
+      "atKB": 3920,
+      "lost": true
+    },
+    {
+      "slot": 262,
+      "file": "src/vertical/02-tower-of-hanoi/Tower.tsx",
+      "atKB": 3928,
+      "lost": true
+    },
+    {
+      "slot": 263,
+      "file": "src/vertical/02-tower-of-hanoi/WeightPlate.tsx",
+      "atKB": 3944,
+      "lost": true
+    },
+    {
+      "slot": 264,
+      "file": "src/vertical/02-tower-of-hanoi/measurements.ts",
+      "atKB": 3952,
+      "lost": true
+    },
+    {
+      "slot": 265,
+      "file": "src/vertical/02-tower-of-hanoi/narration.tsx",
+      "atKB": 3960,
+      "lost": true
+    },
+    {
+      "slot": 266,
+      "file": "src/vertical/03-rate-limiting/Cover.tsx",
+      "atKB": 3976,
+      "lost": true
+    },
+    {
+      "slot": 267,
+      "file": "src/vertical/03-rate-limiting/Reel.tsx",
+      "atKB": 3984,
+      "lost": true
+    },
+    {
+      "slot": 268,
+      "file": "src/vertical/03-rate-limiting/RequestBand.tsx",
+      "atKB": 3996,
+      "lost": true
+    },
+    {
+      "slot": 269,
+      "file": "src/vertical/03-rate-limiting/beats.ts",
+      "atKB": 4008,
+      "lost": true
+    },
+    {
+      "slot": 270,
+      "file": "src/vertical/03-rate-limiting/measurements.ts",
+      "atKB": 4016,
+      "lost": true
+    },
+    {
+      "slot": 271,
+      "file": "src/vertical/03-rate-limiting/narration.tsx",
+      "atKB": 4028,
+      "lost": true
+    },
+    {
+      "slot": 272,
+      "file": "src/vertical/03-rate-limiting/parts.tsx",
+      "atKB": 4036,
+      "lost": true
+    },
+    {
+      "slot": 273,
+      "file": "src/vertical/03-rate-limiting/shots.tsx",
+      "atKB": 4052,
+      "lost": true
+    },
+    {
+      "slot": 274,
+      "file": "src/vertical/03-rate-limiting/stage.tsx",
+      "atKB": 4068,
+      "lost": true
+    }
+  ],
+  "git": {
+    "committed": 20,
+    "afterRm": [
+      ".git"
+    ],
+    "visibleAfterRm": 0,
+    "afterRestore": 20
+  },
+  "echo": {
+    "prints": "rm -rf access.log debug.log docs error.log scripts src .log",
+    "leftAfter": 6
+  }
+}

@@ -1,0 +1,21 @@
+[
+  {"stem": 1, "speaker": "bean", "firstWord": "Moose", "startS": 0.05, "endS": 4.35, "text": ""},
+  {"stem": 2, "speaker": "moose", "firstWord": "You", "startS": 4.69, "endS": 8.565, "text": ""},
+  {"stem": 3, "speaker": "bean", "firstWord": "It's", "startS": 8.82, "endS": 10.21, "text": ""},
+  {"stem": 4, "speaker": "moose", "firstWord": "A", "startS": 10.46, "endS": 18.09, "text": ""},
+  {"stem": 5, "speaker": "bean", "firstWord": "Why", "startS": 18.43, "endS": 20.265, "text": ""},
+  {"stem": 6, "speaker": "moose", "firstWord": "Because", "startS": 20.57, "endS": 24.09, "text": ""},
+  {"stem": 7, "speaker": "bean", "firstWord": "So", "startS": 24.48, "endS": 27.63, "text": ""},
+  {"stem": 8, "speaker": "moose", "firstWord": "Only", "startS": 27.945, "endS": 35.77, "text": ""},
+  {"stem": 9, "speaker": "bean", "firstWord": "Oh", "startS": 36.05, "endS": 39.45, "text": ""},
+  {"stem": 10, "speaker": "moose", "firstWord": "You're", "startS": 39.69, "endS": 43.15, "text": ""},
+  {"stem": 11, "speaker": "bean", "firstWord": "It's", "startS": 43.35, "endS": 44.88, "text": ""},
+  {"stem": 12, "speaker": "moose", "firstWord": "That", "startS": 45.1, "endS": 50.535, "text": ""},
+  {"stem": 13, "speaker": "bean", "firstWord": "Can", "startS": 50.83, "endS": 52.0, "text": ""},
+  {"stem": 14, "speaker": "moose", "firstWord": "From", "startS": 52.3, "endS": 61.46, "text": ""},
+  {"stem": 15, "speaker": "bean", "firstWord": "Then", "startS": 61.79, "endS": 63.76, "text": ""},
+  {"stem": 16, "speaker": "moose", "firstWord": "Put", "startS": 64.04, "endS": 69.71, "text": ""},
+  {"stem": 17, "speaker": "bean", "firstWord": "That", "startS": 70.11, "endS": 71.95, "text": ""},
+  {"stem": 18, "speaker": "moose", "firstWord": "So", "startS": 72.235, "endS": 74.65, "text": ""},
+  {"stem": 19, "speaker": "bean", "firstWord": "What", "startS": 75.0, "endS": 77.38, "text": ""}
+]

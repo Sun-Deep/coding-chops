@@ -1,3 +1,6 @@
+import { OneSpaceReel, REEL_FRAMES as ONE_SPACE_FRAMES } from "./89-one-space/Reel";
+import { OneSpaceCover } from "./89-one-space/Cover";
+import { OneSpaceBilibiliCover } from "./89-one-space/BilibiliCover";
 import { PhoneBookReel, REEL_FRAMES as PHONE_BOOK_FRAMES } from "./88-phone-book/Reel";
 import { PhoneBookCover } from "./88-phone-book/Cover";
 import { PhoneBookBilibiliCover } from "./88-phone-book/BilibiliCover";
@@ -265,6 +268,14 @@ export const VerticalCompositions: React.FC = () => (
       id="VR88-PhoneBook"
       component={PhoneBookReel}
       durationInFrames={PHONE_BOOK_FRAMES}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR89-OneSpace"
+      component={OneSpaceReel}
+      durationInFrames={ONE_SPACE_FRAMES}
       fps={FPS}
       width={WIDTH}
       height={HEIGHT}
@@ -874,6 +885,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR88-Bilibili-Cover"
         component={PhoneBookBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR89-Cover"
+        component={OneSpaceCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR89-Bilibili-Cover"
+        component={OneSpaceBilibiliCover}
         width={1920}
         height={1080}
       />

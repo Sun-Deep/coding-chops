@@ -1,0 +1,321 @@
+{
+  "run": "01",
+  "measured": "2026-12-11",
+  "machine": {
+    "cpu": "Apple M5 Pro",
+    "node": "v22.14.0",
+    "os": "26.5.1"
+  },
+  "book": {
+    "names": 1000000,
+    "source": "/usr/share/dict/propernames, 1,000 surnames x 1,000 first names at even steps",
+    "firstName": "Aaron, Aaron",
+    "lastName": "Woody, Woody",
+    "middleName": "Lin, Woody"
+  },
+  "target": {
+    "name": "Walter, Mary",
+    "index": 985567,
+    "linear": {
+      "looks": 985568
+    },
+    "binary": {
+      "looks": 20,
+      "steps": [
+        {
+          "look": 1,
+          "mid": 499999,
+          "name": "Lin, Woody",
+          "left": 1000000,
+          "kept": "after"
+        },
+        {
+          "look": 2,
+          "mid": 749999,
+          "name": "Reiner, Woody",
+          "left": 500000,
+          "kept": "after"
+        },
+        {
+          "look": 3,
+          "mid": 874999,
+          "name": "Starbuck, Woody",
+          "left": 250000,
+          "kept": "after"
+        },
+        {
+          "look": 4,
+          "mid": 937499,
+          "name": "Toft, Lin",
+          "left": 125000,
+          "kept": "after"
+        },
+        {
+          "look": 5,
+          "mid": 968749,
+          "name": "Vic, Reiner",
+          "left": 62500,
+          "kept": "after"
+        },
+        {
+          "look": 6,
+          "mid": 984374,
+          "name": "Walt, Jesus",
+          "left": 31250,
+          "kept": "after"
+        },
+        {
+          "look": 7,
+          "mid": 992187,
+          "name": "William, Don",
+          "left": 15625,
+          "kept": "before"
+        },
+        {
+          "look": 8,
+          "mid": 988280,
+          "name": "Wendi, Gunnar",
+          "left": 7812,
+          "kept": "before"
+        },
+        {
+          "look": 9,
+          "mid": 986327,
+          "name": "Warren, Indra",
+          "left": 3905,
+          "kept": "before"
+        },
+        {
+          "look": 10,
+          "mid": 985350,
+          "name": "Walter, Jarmo",
+          "left": 1952,
+          "kept": "after"
+        },
+        {
+          "look": 11,
+          "mid": 985838,
+          "name": "Walter, Shuvra",
+          "left": 976,
+          "kept": "before"
+        },
+        {
+          "look": 12,
+          "mid": 985594,
+          "name": "Walter, Mike",
+          "left": 487,
+          "kept": "before"
+        },
+        {
+          "look": 13,
+          "mid": 985472,
+          "name": "Walter, Lance",
+          "left": 243,
+          "kept": "after"
+        },
+        {
+          "look": 14,
+          "mid": 985533,
+          "name": "Walter, Mahmoud",
+          "left": 121,
+          "kept": "after"
+        },
+        {
+          "look": 15,
+          "mid": 985563,
+          "name": "Walter, Martha",
+          "left": 60,
+          "kept": "after"
+        },
+        {
+          "look": 16,
+          "mid": 985578,
+          "name": "Walter, Mechael",
+          "left": 30,
+          "kept": "before"
+        },
+        {
+          "look": 17,
+          "mid": 985570,
+          "name": "Walter, Mat",
+          "left": 14,
+          "kept": "before"
+        },
+        {
+          "look": 18,
+          "mid": 985566,
+          "name": "Walter, Marvin",
+          "left": 6,
+          "kept": "after"
+        },
+        {
+          "look": 19,
+          "mid": 985568,
+          "name": "Walter, Masanao",
+          "left": 3,
+          "kept": "before"
+        },
+        {
+          "look": 20,
+          "mid": 985567,
+          "name": "Walter, Mary",
+          "left": 1,
+          "kept": "found"
+        }
+      ]
+    }
+  },
+  "first": {
+    "name": "Aaron, Aaron",
+    "index": 0,
+    "linear": {
+      "looks": 1
+    },
+    "binary": {
+      "looks": 19,
+      "steps": [
+        {
+          "look": 1,
+          "mid": 499999,
+          "name": "Lin, Woody",
+          "left": 1000000,
+          "kept": "before"
+        },
+        {
+          "look": 2,
+          "mid": 249999,
+          "name": "Fred, Woody",
+          "left": 499999,
+          "kept": "before"
+        },
+        {
+          "look": 3,
+          "mid": 124999,
+          "name": "Chuck, Woody",
+          "left": 249999,
+          "kept": "before"
+        },
+        {
+          "look": 4,
+          "mid": 62499,
+          "name": "Bert, Lin",
+          "left": 124999,
+          "kept": "before"
+        },
+        {
+          "look": 5,
+          "mid": 31249,
+          "name": "Andy, Fred",
+          "left": 62499,
+          "kept": "before"
+        },
+        {
+          "look": 6,
+          "mid": 15624,
+          "name": "Alfred, Narendra",
+          "left": 31249,
+          "kept": "before"
+        },
+        {
+          "look": 7,
+          "mid": 7811,
+          "name": "Alain, Sean",
+          "left": 15624,
+          "kept": "before"
+        },
+        {
+          "look": 8,
+          "mid": 3905,
+          "name": "Adrian, Tait",
+          "left": 7811,
+          "kept": "before"
+        },
+        {
+          "look": 9,
+          "mid": 1952,
+          "name": "Adam, Troy",
+          "left": 3905,
+          "kept": "before"
+        },
+        {
+          "look": 10,
+          "mid": 975,
+          "name": "Aaron, Vijay",
+          "left": 1952,
+          "kept": "before"
+        },
+        {
+          "look": 11,
+          "mid": 487,
+          "name": "Aaron, Len",
+          "left": 975,
+          "kept": "before"
+        },
+        {
+          "look": 12,
+          "mid": 243,
+          "name": "Aaron, Florian",
+          "left": 487,
+          "kept": "before"
+        },
+        {
+          "look": 13,
+          "mid": 121,
+          "name": "Aaron, Christina",
+          "left": 243,
+          "kept": "before"
+        },
+        {
+          "look": 14,
+          "mid": 60,
+          "name": "Aaron, Benson",
+          "left": 121,
+          "kept": "before"
+        },
+        {
+          "look": 15,
+          "mid": 29,
+          "name": "Aaron, Andreas",
+          "left": 60,
+          "kept": "before"
+        },
+        {
+          "look": 16,
+          "mid": 14,
+          "name": "Aaron, Alf",
+          "left": 29,
+          "kept": "before"
+        },
+        {
+          "look": 17,
+          "mid": 6,
+          "name": "Aaron, Aimee",
+          "left": 14,
+          "kept": "before"
+        },
+        {
+          "look": 18,
+          "mid": 2,
+          "name": "Aaron, Adlai",
+          "left": 6,
+          "kept": "before"
+        },
+        {
+          "look": 19,
+          "mid": 0,
+          "name": "Aaron, Aaron",
+          "left": 2,
+          "kept": "found"
+        }
+      ]
+    }
+  },
+  "timing": {
+    "runs": 25,
+    "unit": "ms",
+    "linearTarget": 1.081416,
+    "binaryTarget": 0.000667,
+    "linearFirst": 0.000083,
+    "binaryFirst": 0.000625
+  }
+}

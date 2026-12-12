@@ -1,3 +1,6 @@
+import { PhoneBookReel, REEL_FRAMES as PHONE_BOOK_FRAMES } from "./88-phone-book/Reel";
+import { PhoneBookCover } from "./88-phone-book/Cover";
+import { PhoneBookBilibiliCover } from "./88-phone-book/BilibiliCover";
 import { LayoutMock } from "./85-join-or/LayoutMock";
 import { JoinOrReel, REEL_FRAMES as JOIN_OR_FRAMES } from "./85-join-or/Reel";
 import { JoinOrCover } from "./85-join-or/Cover";
@@ -258,6 +261,14 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
  */
 export const VerticalCompositions: React.FC = () => (
   <>
+    <Composition
+      id="VR88-PhoneBook"
+      component={PhoneBookReel}
+      durationInFrames={PHONE_BOOK_FRAMES}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
     <Composition
       id="VR85-JoinOr"
       component={JoinOrReel}
@@ -851,6 +862,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR88-Cover"
+        component={PhoneBookCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR88-Bilibili-Cover"
+        component={PhoneBookBilibiliCover}
         width={1920}
         height={1080}
       />

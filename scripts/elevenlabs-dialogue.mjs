@@ -26,6 +26,11 @@ const VOICES = {
   // (Laid-Back, Casual, Resonant), both premade voices.
   egg: "FGY2WhTYpPnrIDTdsKH5",
   potato: "CwhRBWXzGAHq8TQ4Fs17",
+  // The cat and dog cast, from 11 Dec 2026. Moose, the big unimpressed Maine
+  // Coon, is Callum (Husky Trickster): gravelly, slow, a little sly. Bean, the
+  // small eager French Bulldog, is Liam (Energetic): young, quick, bright.
+  moose: "N2lVS1w4EtoT3dr4eOWO",
+  bean: "TX3LPaxmHKxFdv7VOQHJ",
 };
 const MODEL = process.env.ELEVENLABS_DIALOGUE_MODEL ?? "eleven_v4";
 const FORMAT = process.env.ELEVENLABS_FORMAT ?? "mp3_44100_128";

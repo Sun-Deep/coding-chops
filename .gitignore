@@ -85,6 +85,7 @@ public/vr80/
 public/vr81/
 public/vr85/
 public/vr86/
+public/vr88/
 
 # Local embedding model for scripts/measure-rag-leak.mjs, downloaded on demand.
 .models

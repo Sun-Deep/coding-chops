@@ -1,0 +1,18 @@
+[
+  {"stem":1,"speaker":"bean","firstWord":"Moose","startS":0.35,"endS":5.5,"text":""},
+  {"stem":2,"speaker":"moose","firstWord":"Bean","startS":5.8,"endS":8.64,"text":""},
+  {"stem":3,"speaker":"bean","firstWord":"Then","startS":8.86,"endS":12.84,"text":""},
+  {"stem":4,"speaker":"moose","firstWord":"It's","startS":13.03,"endS":20.97,"text":""},
+  {"stem":5,"speaker":"bean","firstWord":"You","startS":21.27,"endS":23.81,"text":""},
+  {"stem":6,"speaker":"moose","firstWord":"Half","startS":24.04,"endS":31.67,"text":""},
+  {"stem":7,"speaker":"bean","firstWord":"Stop","startS":31.87,"endS":34.51,"text":""},
+  {"stem":8,"speaker":"moose","firstWord":"Every","startS":34.72,"endS":41.69,"text":""},
+  {"stem":9,"speaker":"moose","firstWord":"Walter","startS":42.24,"endS":44.68,"text":""},
+  {"stem":10,"speaker":"bean","firstWord":"I","startS":45.08,"endS":49,"text":""},
+  {"stem":11,"speaker":"moose","firstWord":"That's","startS":49.33,"endS":55.23,"text":""},
+  {"stem":12,"speaker":"bean","firstWord":"So","startS":55.48,"endS":57.02,"text":""},
+  {"stem":13,"speaker":"moose","firstWord":"Only","startS":57.26,"endS":65.18,"text":""},
+  {"stem":14,"speaker":"bean","firstWord":"Next","startS":65.56,"endS":67.4,"text":""},
+  {"stem":15,"speaker":"moose","firstWord":"That's","startS":68.11,"endS":70.28,"text":""},
+  {"stem":16,"speaker":"bean","firstWord":"One","startS":70.49,"endS":72.92,"text":""}
+]

@@ -1,0 +1,8 @@
+{
+ "take": [
+  {"from": "adlay", "text": " Adlai..."},
+  {"from": "lynn", "before": "and", "text": " Lin,"},
+  {"from": "lynn", "text": " Lin."},
+  {"from": "have", "before": "what's", "text": " Halve"}
+ ]
+}

@@ -31,6 +31,10 @@ const VOICES = {
   // small eager French Bulldog, is Liam (Energetic): young, quick, bright.
   moose: "N2lVS1w4EtoT3dr4eOWO",
   bean: "TX3LPaxmHKxFdv7VOQHJ",
+  // Pip and Mochi, from 14 Dec 2026, keep the same two voices: Pip, the eager
+  // bear cub, is Liam; Mochi, the dry bunny, is Callum.
+  pip: "TX3LPaxmHKxFdv7VOQHJ",
+  mochi: "N2lVS1w4EtoT3dr4eOWO",
 };
 const MODEL = process.env.ELEVENLABS_DIALOGUE_MODEL ?? "eleven_v4";
 const FORMAT = process.env.ELEVENLABS_FORMAT ?? "mp3_44100_128";

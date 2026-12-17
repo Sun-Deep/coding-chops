@@ -1,0 +1,14 @@
+[
+  {"stem":1,"speaker":"bean","firstWord":"I","startS":0.12,"endS":6.11,"text":""},
+  {"stem":2,"speaker":"moose","firstWord":"Then","startS":6.45,"endS":10.12,"text":""},
+  {"stem":3,"speaker":"bean","firstWord":"It","startS":10.53,"endS":14.87,"text":""},
+  {"stem":4,"speaker":"moose","firstWord":"So","startS":15.27,"endS":20.76,"text":""},
+  {"stem":5,"speaker":"bean","firstWord":"Which","startS":21.03,"endS":22.74,"text":""},
+  {"stem":6,"speaker":"moose","firstWord":"With","startS":23.04,"endS":31.25,"text":""},
+  {"stem":7,"speaker":"bean","firstWord":"So","startS":31.64,"endS":34.86,"text":""},
+  {"stem":8,"speaker":"moose","firstWord":"Every","startS":35.26,"endS":43.43,"text":""},
+  {"stem":9,"speaker":"bean","firstWord":"Then","startS":43.73,"endS":46.33,"text":""},
+  {"stem":10,"speaker":"moose","firstWord":"Safer","startS":46.61,"endS":51.13,"text":""},
+  {"stem":11,"speaker":"bean","firstWord":"Can","startS":51.5,"endS":53.54,"text":""},
+  {"stem":12,"speaker":"moose","firstWord":"You","startS":53.86,"endS":55.15,"text":""}
+]

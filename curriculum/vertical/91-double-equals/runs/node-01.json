@@ -1,0 +1,56 @@
+{
+  "node": "v22.14.0",
+  "measuredOn": "2026-12-14",
+  "rows": [
+    {
+      "price": "\"\"",
+      "looseEqualsZero": true,
+      "strictEqualsZero": false,
+      "numberOf": "0"
+    },
+    {
+      "price": "\" \"",
+      "looseEqualsZero": true,
+      "strictEqualsZero": false,
+      "numberOf": "0"
+    },
+    {
+      "price": "\"0\"",
+      "looseEqualsZero": true,
+      "strictEqualsZero": false,
+      "numberOf": "0"
+    },
+    {
+      "price": "\"0.00\"",
+      "looseEqualsZero": true,
+      "strictEqualsZero": false,
+      "numberOf": "0"
+    },
+    {
+      "price": "null",
+      "looseEqualsZero": false,
+      "strictEqualsZero": false,
+      "numberOf": "0"
+    },
+    {
+      "price": "undefined",
+      "looseEqualsZero": false,
+      "strictEqualsZero": false,
+      "numberOf": "NaN"
+    },
+    {
+      "price": "\"abc\"",
+      "looseEqualsZero": false,
+      "strictEqualsZero": false,
+      "numberOf": "NaN"
+    }
+  ],
+  "checkout": {
+    "order": {
+      "item": "mechanical keyboard",
+      "price": ""
+    },
+    "withDoubleEquals": "skipped payment",
+    "withTripleEquals": "sent to payment"
+  }
+}

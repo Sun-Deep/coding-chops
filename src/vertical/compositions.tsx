@@ -66,6 +66,12 @@ import {
   REEL_FRAMES as ONE_SPACE_FRAMES,
 } from "./89-one-space/Reel";
 import { OneSpaceCover } from "./89-one-space/Cover";
+import { DoubleEqualsBilibiliCover } from "./91-double-equals/BilibiliCover";
+import { DoubleEqualsCover } from "./91-double-equals/Cover";
+import {
+  DOUBLE_EQUALS_FRAMES,
+  DoubleEqualsReel,
+} from "./91-double-equals/Reel";
 import { TenPortsBilibiliCover } from "./90-ten-ports/BilibiliCover";
 import { TenPortsCover } from "./90-ten-ports/Cover";
 import { TEN_PORTS_FRAMES, TenPortsReel } from "./90-ten-ports/Reel";
@@ -314,6 +320,14 @@ export const VerticalCompositions: React.FC = () => (
       id="VR85-JoinOr"
       component={JoinOrReel}
       durationInFrames={JOIN_OR_FRAMES}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR91-DoubleEquals"
+      component={DoubleEqualsReel}
+      durationInFrames={DOUBLE_EQUALS_FRAMES}
       fps={FPS}
       width={WIDTH}
       height={HEIGHT}
@@ -1235,6 +1249,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR91-Cover"
+        component={DoubleEqualsCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR91-Bilibili-Cover"
+        component={DoubleEqualsBilibiliCover}
         width={1920}
         height={1080}
       />

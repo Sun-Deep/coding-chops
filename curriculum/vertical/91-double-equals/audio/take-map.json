@@ -1,0 +1,14 @@
+[
+  {"stem": 1, "speaker": "bean", "firstWord": "I", "startS": 0.02, "endS": 6.01, "text": ""},
+  {"stem": 2, "speaker": "moose", "firstWord": "Then", "startS": 6.35, "endS": 10.02, "text": ""},
+  {"stem": 3, "speaker": "bean", "firstWord": "It", "startS": 10.43, "endS": 14.77, "text": ""},
+  {"stem": 4, "speaker": "moose", "firstWord": "So", "startS": 15.17, "endS": 20.66, "text": ""},
+  {"stem": 5, "speaker": "bean", "firstWord": "Which", "startS": 20.93, "endS": 22.64, "text": ""},
+  {"stem": 6, "speaker": "moose", "firstWord": "With", "startS": 22.94, "endS": 31.15, "text": ""},
+  {"stem": 7, "speaker": "bean", "firstWord": "So", "startS": 31.54, "endS": 34.76, "text": ""},
+  {"stem": 8, "speaker": "moose", "firstWord": "Every", "startS": 35.16, "endS": 43.33, "text": ""},
+  {"stem": 9, "speaker": "bean", "firstWord": "Then", "startS": 43.63, "endS": 46.23, "text": ""},
+  {"stem": 10, "speaker": "moose", "firstWord": "Safer", "startS": 46.51, "endS": 51.03, "text": ""},
+  {"stem": 11, "speaker": "bean", "firstWord": "Can", "startS": 51.4, "endS": 53.44, "text": ""},
+  {"stem": 12, "speaker": "moose", "firstWord": "You", "startS": 53.76, "endS": 55.05, "text": ""}
+]

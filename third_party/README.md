@@ -30,3 +30,29 @@ the Overpass API. Licence: ODbL; every reel that shows it credits
   building in the box 40.690,-74.022 to 40.882,-73.905, tags and geometry.
   162,242 footprints, 122,227 with a height or level count. Drawn only;
   no number comes from it.
+
+## quaternius-monsters
+
+Quaternius, Ultimate Monsters (October 2022), Blob set, glTF files, downloaded
+14 December 2026 from the Google Drive folder linked on
+quaternius.com/packs/ultimatemonsters.html. Licence: CC0 1.0 Universal.
+Tried for VR91 and dropped (the creator did not like the look); nothing in a
+render uses them.
+
+## mixamo
+
+Adobe Mixamo, used 14 December 2026 under the creator's Adobe account.
+Licence: Mixamo's terms allow the rigged characters and animations in
+commercial videos; files are kept out of Git like everything here.
+
+- `pip_rigged.fbx`, `mochi_rigged.fbx`: our own characters (built by
+  `scripts/blender/cast/toys.py`, exported by `export_tpose.py`), rigged by
+  Mixamo's auto-rigger with the No Fingers skeleton, downloaded with skin in
+  their original pose.
+- `anim_idle.fbx` (Happy Idle), `anim_talk.fbx` (Talking, asking a question
+  with two hands), `anim_walk.fbx` (Walking, happy, in place),
+  `anim_run.fbx` (Running with intention, in place), `anim_jump.fbx`
+  (Joyful Jump), `anim_celebrate.fbx` (Victory Idle), `anim_defeated.fbx`
+  (Defeated), `anim_point.fbx` (Pointing Gesture): applied to Pip, downloaded
+  without skin at 30 fps. Both characters share the Mixamo skeleton, so the
+  same files drive Mochi.

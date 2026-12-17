@@ -75,6 +75,9 @@ import {
 import { UnionAllBilibiliCover } from "./92-union-all/BilibiliCover";
 import { UnionAllCover } from "./92-union-all/Cover";
 import { UNION_ALL_FRAMES, UnionAllReel } from "./92-union-all/Reel";
+import { KnightCapitalBilibiliCover } from "./93-knight-capital/BilibiliCover";
+import { KnightCapitalCover } from "./93-knight-capital/Cover";
+import { KNIGHT_FRAMES, KnightCapitalReel } from "./93-knight-capital/Reel";
 import { TenPortsBilibiliCover } from "./90-ten-ports/BilibiliCover";
 import { TenPortsCover } from "./90-ten-ports/Cover";
 import { TEN_PORTS_FRAMES, TenPortsReel } from "./90-ten-ports/Reel";
@@ -323,6 +326,14 @@ export const VerticalCompositions: React.FC = () => (
       id="VR85-JoinOr"
       component={JoinOrReel}
       durationInFrames={JOIN_OR_FRAMES}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR93-KnightCapital"
+      component={KnightCapitalReel}
+      durationInFrames={KNIGHT_FRAMES}
       fps={FPS}
       width={WIDTH}
       height={HEIGHT}
@@ -1260,6 +1271,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR93-Cover"
+        component={KnightCapitalCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR93-Bilibili-Cover"
+        component={KnightCapitalBilibiliCover}
         width={1920}
         height={1080}
       />

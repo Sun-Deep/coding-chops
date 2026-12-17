@@ -1,0 +1,23 @@
+[
+  {"stem":1,"speaker":"narrator","label":"hook","src":"main","startS":0.35,"endS":6.751},
+  {"stem":2,"speaker":"mochi","label":"panic","src":"main","startS":6.871,"endS":12.371},
+  {"stem":3,"speaker":"pip","label":"denial","src":"main","startS":12.491,"endS":16.061},
+  {"stem":4,"speaker":"narrator","label":"knight","src":"main","startS":16.511,"endS":30.893},
+  {"stem":5,"speaker":"narrator","label":"2003","src":"main","startS":31.493,"endS":41.782},
+  {"stem":6,"speaker":"mochi","label":"cutback A: how many servers","src":"pickups","startS":42.332,"endS":45.497},
+  {"stem":7,"speaker":"pip","label":"cutback A: all eight, I think","src":"pickups","startS":45.697,"endS":48.007},
+  {"stem":8,"speaker":"narrator","label":"2005","src":"main","startS":48.607,"endS":56.439},
+  {"stem":9,"speaker":"narrator","label":"cutback C, then july 2012","src":"main","startS":57.939,"endS":65.913},
+  {"stem":10,"speaker":"pip","label":"deploy","src":"main","startS":66.213,"endS":70.103},
+  {"stem":11,"speaker":"narrator","label":"eight servers","src":"main","startS":70.453,"endS":76.909},
+  {"stem":12,"speaker":"narrator","label":"cutback B, then 8:01","src":"main","startS":78.809,"endS":90.127},
+  {"stem":13,"speaker":"narrator","label":"9:30","src":"main","startS":91.127,"endS":104.2},
+  {"stem":14,"speaker":"mochi","label":"where is the switch","src":"main","startS":104.4,"endS":108.97},
+  {"stem":15,"speaker":"pip","label":"roll back","src":"main","startS":109.12,"endS":113.05},
+  {"stem":16,"speaker":"narrator","label":"rollback","src":"main","startS":113.4,"endS":123.027},
+  {"stem":17,"speaker":"mochi","label":"getting faster","src":"main","startS":123.227,"endS":126.517},
+  {"stem":18,"speaker":"narrator","label":"cost","src":"main","startS":127.117,"endS":139.013},
+  {"stem":19,"speaker":"pip","label":"one server","src":"main","startS":139.913,"endS":142.833},
+  {"stem":20,"speaker":"mochi","label":"old flag","src":"main","startS":143.133,"endS":147.838},
+  {"stem":21,"speaker":"narrator","label":"closing","src":"pickups","startS":149.238,"endS":158.543}
+]

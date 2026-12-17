@@ -1,0 +1,111 @@
+{
+ "positive_global_styles": [
+  "cinematic thriller score",
+  "dark ambient tension",
+  "low synth drones",
+  "sparse orchestral strings",
+  "financial disaster film",
+  "instrumental"
+ ],
+ "negative_global_styles": [
+  "vocals",
+  "lyrics",
+  "upbeat",
+  "pop",
+  "EDM drop",
+  "happy",
+  "comedy"
+ ],
+ "sections": [
+  {
+   "section_name": "Hook",
+   "positive_local_styles": [
+    "low pulsing synth bass",
+    "ticking clock percussion",
+    "tense",
+    "ominous"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 16500,
+   "lines": []
+  },
+  {
+   "section_name": "City at dawn",
+   "positive_local_styles": [
+    "wide cold strings",
+    "slow",
+    "ominous",
+    "spacious"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 15000,
+   "lines": []
+  },
+  {
+   "section_name": "Flashback",
+   "positive_local_styles": [
+    "sparse",
+    "slow heartbeat pulse",
+    "quiet piano notes",
+    "suspense",
+    "restrained"
+   ],
+   "negative_local_styles": [
+    "drums"
+   ],
+   "duration_ms": 58500,
+   "lines": []
+  },
+  {
+   "section_name": "The bell and the crash",
+   "positive_local_styles": [
+    "driving percussion",
+    "rising strings",
+    "urgent",
+    "building",
+    "intense"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 36000,
+   "lines": []
+  },
+  {
+   "section_name": "The cost",
+   "positive_local_styles": [
+    "heavy low drones",
+    "big slow hits",
+    "dark"
+   ],
+   "negative_local_styles": [],
+   "duration_ms": 12000,
+   "lines": []
+  },
+  {
+   "section_name": "Aftermath",
+   "positive_local_styles": [
+    "near silence",
+    "soft sustained pad",
+    "sad",
+    "still"
+   ],
+   "negative_local_styles": [
+    "drums",
+    "percussion"
+   ],
+   "duration_ms": 20500,
+   "lines": []
+  },
+  {
+   "section_name": "End",
+   "positive_local_styles": [
+    "fading pad",
+    "quiet"
+   ],
+   "negative_local_styles": [
+    "drums"
+   ],
+   "duration_ms": 5000,
+   "lines": []
+  }
+ ]
+}

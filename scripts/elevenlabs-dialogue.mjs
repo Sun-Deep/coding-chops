@@ -35,6 +35,9 @@ const VOICES = {
   // bear cub, is Liam; Mochi, the dry bunny, is Callum.
   pip: "TX3LPaxmHKxFdv7VOQHJ",
   mochi: "N2lVS1w4EtoT3dr4eOWO",
+  // The narrator for films told as docu-drama, from VR93: Brian (Deep,
+  // Resonant and Comforting), a premade American voice.
+  narrator: "nPczCjzI2devNBz1zQrb",
 };
 const MODEL = process.env.ELEVENLABS_DIALOGUE_MODEL ?? "eleven_v4";
 const FORMAT = process.env.ELEVENLABS_FORMAT ?? "mp3_44100_128";

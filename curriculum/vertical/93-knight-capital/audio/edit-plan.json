@@ -1,0 +1,230 @@
+{
+ "lead": 0.35,
+ "tail": 5.0,
+ "maxPause": 0.3,
+ "sources": {
+  "main": "audio",
+  "pickups": "pickups/audio"
+ },
+ "segments": [
+  {
+   "src": "main",
+   "from": 0.05,
+   "to": 6.54,
+   "speaker": "narrator",
+   "label": "hook",
+   "first": "This"
+  },
+  {
+   "src": "main",
+   "from": 6.78,
+   "to": 12.28,
+   "speaker": "mochi",
+   "gap": 0.12,
+   "label": "panic",
+   "first": "Pip"
+  },
+  {
+   "src": "main",
+   "from": 12.51,
+   "to": 16.08,
+   "speaker": "pip",
+   "gap": 0.12,
+   "label": "denial",
+   "first": "That"
+  },
+  {
+   "src": "main",
+   "from": 16.3,
+   "to": 30.83,
+   "speaker": "narrator",
+   "gap": 0.45,
+   "label": "knight",
+   "first": "It's"
+  },
+  {
+   "src": "main",
+   "from": 31.35,
+   "to": 42.01,
+   "speaker": "narrator",
+   "gap": 0.6,
+   "label": "2003",
+   "first": "In"
+  },
+  {
+   "src": "pickups",
+   "from": 0.0,
+   "to": 3.19,
+   "speaker": "mochi",
+   "gap": 0.55,
+   "label": "cutback A: how many servers",
+   "first": "Pip"
+  },
+  {
+   "src": "pickups",
+   "from": 3.62,
+   "to": 5.93,
+   "speaker": "pip",
+   "gap": 0.2,
+   "label": "cutback A: all eight, I think",
+   "keepPauses": true,
+   "first": "All"
+  },
+  {
+   "src": "main",
+   "from": 42.62,
+   "to": 50.47,
+   "speaker": "narrator",
+   "gap": 0.6,
+   "label": "2005",
+   "first": "Two"
+  },
+  {
+   "src": "main",
+   "from": 50.85,
+   "to": 58.85,
+   "speaker": "narrator",
+   "gap": 1.5,
+   "label": "cutback C, then july 2012",
+   "first": "In"
+  },
+  {
+   "src": "main",
+   "from": 59.1,
+   "to": 62.99,
+   "speaker": "pip",
+   "gap": 0.3,
+   "label": "deploy",
+   "first": "That's"
+  },
+  {
+   "src": "main",
+   "from": 63.3,
+   "to": 69.96,
+   "speaker": "narrator",
+   "gap": 0.35,
+   "label": "eight servers",
+   "first": "There"
+  },
+  {
+   "src": "main",
+   "from": 70.3,
+   "to": 81.93,
+   "speaker": "narrator",
+   "gap": 1.9,
+   "label": "cutback B, then 8:01",
+   "keepPauses": false,
+   "first": "At"
+  },
+  {
+   "src": "main",
+   "from": 82.28,
+   "to": 95.83,
+   "speaker": "narrator",
+   "gap": 1.0,
+   "label": "9:30",
+   "first": "At"
+  },
+  {
+   "src": "main",
+   "from": 96.22,
+   "to": 100.79,
+   "speaker": "mochi",
+   "gap": 0.2,
+   "label": "where is the switch",
+   "first": "We've"
+  },
+  {
+   "src": "main",
+   "from": 100.98,
+   "to": 104.91,
+   "speaker": "pip",
+   "gap": 0.15,
+   "label": "roll back",
+   "first": "There"
+  },
+  {
+   "src": "main",
+   "from": 105.15,
+   "to": 114.94,
+   "speaker": "narrator",
+   "gap": 0.35,
+   "label": "rollback",
+   "first": "They"
+  },
+  {
+   "src": "main",
+   "from": 115.33,
+   "to": 118.62,
+   "speaker": "mochi",
+   "gap": 0.2,
+   "label": "getting faster",
+   "keepPauses": true,
+   "first": "Pip"
+  },
+  {
+   "src": "main",
+   "from": 119.08,
+   "to": 131.18,
+   "speaker": "narrator",
+   "gap": 0.6,
+   "label": "cost",
+   "first": "When"
+  },
+  {
+   "src": "main",
+   "from": 131.72,
+   "to": 134.64,
+   "speaker": "pip",
+   "gap": 0.9,
+   "label": "one server",
+   "first": "All"
+  },
+  {
+   "src": "main",
+   "from": 135.05,
+   "to": 139.86,
+   "speaker": "mochi",
+   "gap": 0.3,
+   "label": "old flag",
+   "first": "And"
+  },
+  {
+   "src": "pickups",
+   "from": 6.38,
+   "to": 15.9,
+   "speaker": "narrator",
+   "gap": 1.4,
+   "label": "closing",
+   "first": "Less",
+   "earliest": 5.5
+  }
+ ],
+ "corrections": [
+  [
+   "Night",
+   "Knight"
+  ],
+  [
+   "Systems",
+   "systems"
+  ],
+  [
+   "8.01",
+   "8:01"
+  ],
+  [
+   "9.30,",
+   "9:30,"
+  ],
+  [
+   "eight?",
+   "eight..."
+  ],
+  [
+   "Knight",
+   "Knight's",
+   "systems"
+  ]
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "source": "SEC Release No. 34-70694, 16 Oct 2013, In the Matter of Knight Capital Americas LLC (sources/sec-34-70694.txt, extracted with pdftotext from https://www.sec.gov/files/litigation/admin/2013/34-70694.pdf)",
+  "share_of_us_equity_trading": {"value": "about ten percent", "para": 11},
+  "offices": {"value": "Jersey City, New Jersey", "para": 11},
+  "merged": {"value": "Knight Capital Group combined with GETCO to form KCG Holdings on 1 July 2013", "para": 11},
+  "power_peg_stopped": {"value": 2003, "para": 14},
+  "stop_check_moved": {"value": 2005, "para": 14},
+  "deploy_started": {"value": "27 July 2012", "para": 15},
+  "servers": {"value": 8, "missed": 1, "para": 15},
+  "emails": {"value": 97, "from": "8:01 a.m. ET", "text": "Power Peg disabled", "para": 19},
+  "parent_orders": {"value": 212, "para": 17},
+  "executions": {"value": 4000000, "para": 17},
+  "stocks": {"value": 154, "para": 17},
+  "shares": {"value": 397000000, "qualifier": "more than", "para": 17},
+  "minutes": {"value": 45, "qualifier": "approximately", "para": 17},
+  "loss_usd": {"value": 460000000, "para": 17},
+  "rollback_worsened": {"value": true, "para": 27},
+  "no_halt_procedure": {"value": true, "para": 21},
+  "average_rate_usd_per_minute": {"value": 10222222, "derived": "460,000,000 / 45, the band's headline rounds it to $10,000,000 / MIN and the counter runs at this rate"}
+}

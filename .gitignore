@@ -32,6 +32,8 @@ curriculum/**/audio/*.opus
 curriculum/**/audio/*.wav
 curriculum/**/audio/clean/
 curriculum/**/audio/master/
+# Generated music scores sit one folder down, under audio/score/.
+curriculum/**/audio/score/*.mp3
 # Links to the masters locally: one per episode, since two tracks both have a
 # scene-01 and a single flat folder cannot hold both. Not shipped: the targets
 # are ignored, so a clone would get dangling links.
@@ -65,17 +67,35 @@ public/vr48/
 public/vr50/
 public/vr51/
 public/vr52/
+public/vr53/
 public/vr54/
+public/vr55/
+public/vr55h/
+public/vr57/
+public/vr58/
 public/vr59/
 public/vr60/
+public/vr61/
+public/vr62/
+public/vr63/
+public/vr64/
 public/vr65/
+public/posts/
 
 # Python bytecode from the Blender scripts importing each other.
 __pycache__/
+
+# Sponsor rates, outreach and earnings. The repository is public; these are not.
+business/
+public/vr66/
+public/vr67/
+public/vr68/
+public/vr69/
 public/vr70/
 public/vr71/
 public/vr72/
 public/vr73/
+public/vr74/
 public/vr75/
 public/vr76/
 public/vr77/
@@ -83,10 +103,18 @@ public/vr78/
 public/vr79/
 public/vr80/
 public/vr81/
-public/vr85/
-public/vr86/
-public/vr88/
-public/vr89/
+public/vr82/
+public/vr83/
 
 # Local embedding model for scripts/measure-rag-leak.mjs, downloaded on demand.
 .models
+public/vr84/
+public/vr85/
+public/vr86/
+public/vr87/
+public/vr88/
+public/vr89/
+public/vr90/
+public/vr91/
+public/vr92/
+public/vr93/

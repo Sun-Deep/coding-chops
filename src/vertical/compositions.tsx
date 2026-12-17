@@ -1,32 +1,95 @@
-import { OneSpaceReel, REEL_FRAMES as ONE_SPACE_FRAMES } from "./89-one-space/Reel";
-import { OneSpaceCover } from "./89-one-space/Cover";
-import { OneSpaceBilibiliCover } from "./89-one-space/BilibiliCover";
-import { PhoneBookReel, REEL_FRAMES as PHONE_BOOK_FRAMES } from "./88-phone-book/Reel";
-import { PhoneBookCover } from "./88-phone-book/Cover";
-import { PhoneBookBilibiliCover } from "./88-phone-book/BilibiliCover";
+import {
+  ForcePushReel,
+  REEL_DURATION as FORCE_PUSH_DURATION,
+} from "./65-force-push/Reel";
+import {
+  LeakedPasswordReel,
+  REEL_DURATION as LEAKED_PASSWORD_DURATION,
+} from "./70-leaked-password/Reel";
+import { LeakedPasswordCover } from "./70-leaked-password/Cover";
+import {
+  PoisonedPackageReel,
+  REEL_DURATION as POISONED_PACKAGE_DURATION,
+} from "./71-poisoned-package/Reel";
+import { PoisonedPackageCover } from "./71-poisoned-package/Cover";
+import { HrBotReel, REEL_DURATION as HR_BOT_DURATION } from "./72-hr-bot/Reel";
+import { HrBotCover } from "./72-hr-bot/Cover";
+import { HrBotBilibiliCover } from "./72-hr-bot/BilibiliCover";
+import {
+  HrBotScreen,
+  SCREEN_FRAMES as HR_BOT_SCREEN_FRAMES,
+  SCREEN_H as HR_BOT_SCREEN_H,
+  SCREEN_W as HR_BOT_SCREEN_W,
+} from "./72-hr-bot/Screen";
+import {
+  BannedOrdersScreen,
+  SCREEN_FRAMES as BANNED_ORDERS_SCREEN_FRAMES,
+  SCREEN_H as BANNED_ORDERS_SCREEN_H,
+  SCREEN_W as BANNED_ORDERS_SCREEN_W,
+} from "./73-banned-orders/Screen";
+import {
+  BannedOrdersReel,
+  REEL_DURATION as BANNED_ORDERS_DURATION,
+} from "./73-banned-orders/Reel";
+import {
+  UrlShortenerReel,
+  REEL_DURATION as URL_SHORTENER_DURATION,
+} from "./78-url-shortener/Reel";
+import {
+  LruCacheReel,
+  REEL_DURATION as LRU_CACHE_DURATION,
+} from "./79-lru-cache/Reel";
+import {
+  EventLoopReel,
+  REEL_DURATION as EVENT_LOOP_DURATION,
+} from "./80-event-loop/Reel";
+import {
+  SemanticSearchReel,
+  REEL_DURATION as SEMANTIC_SEARCH_DURATION,
+} from "./81-semantic-search/Reel";
 import { LayoutMock } from "./85-join-or/LayoutMock";
 import { JoinOrReel, REEL_FRAMES as JOIN_OR_FRAMES } from "./85-join-or/Reel";
 import { JoinOrCover } from "./85-join-or/Cover";
 import { JoinOrBilibiliCover } from "./85-join-or/BilibiliCover";
-import { AgentWipeReel, REEL_FRAMES as AGENT_WIPE_FRAMES } from "./86-agent-wipe/Reel";
+import {
+  AgentWipeReel,
+  REEL_FRAMES as AGENT_WIPE_FRAMES,
+} from "./86-agent-wipe/Reel";
 import { AgentWipeCover } from "./86-agent-wipe/Cover";
 import { AgentWipeBilibiliCover } from "./86-agent-wipe/BilibiliCover";
-import { SemanticSearchReel, REEL_DURATION as SEMANTIC_SEARCH_DURATION } from "./81-semantic-search/Reel";
+import {
+  PhoneBookReel,
+  REEL_FRAMES as PHONE_BOOK_FRAMES,
+} from "./88-phone-book/Reel";
+import {
+  OneSpaceReel,
+  REEL_FRAMES as ONE_SPACE_FRAMES,
+} from "./89-one-space/Reel";
+import { OneSpaceCover } from "./89-one-space/Cover";
+import { TenPortsBilibiliCover } from "./90-ten-ports/BilibiliCover";
+import { TenPortsCover } from "./90-ten-ports/Cover";
+import { TEN_PORTS_FRAMES, TenPortsReel } from "./90-ten-ports/Reel";
+import { OneSpaceBilibiliCover } from "./89-one-space/BilibiliCover";
+import { PhoneBookCover } from "./88-phone-book/Cover";
+import { PhoneBookBilibiliCover } from "./88-phone-book/BilibiliCover";
 import { SemanticSearchCover } from "./81-semantic-search/Cover";
 import { SemanticSearchBilibiliCover } from "./81-semantic-search/BilibiliCover";
-import { EventLoopReel, REEL_DURATION as EVENT_LOOP_DURATION } from "./80-event-loop/Reel";
 import { EventLoopCover } from "./80-event-loop/Cover";
 import { EventLoopBilibiliCover } from "./80-event-loop/BilibiliCover";
-import { LruCacheReel, REEL_DURATION as LRU_CACHE_DURATION } from "./79-lru-cache/Reel";
 import { LruCacheCover } from "./79-lru-cache/Cover";
 import { LruCacheBilibiliCover } from "./79-lru-cache/BilibiliCover";
-import { UrlShortenerReel, REEL_DURATION as URL_SHORTENER_DURATION } from "./78-url-shortener/Reel";
 import { UrlShortenerCover } from "./78-url-shortener/Cover";
 import { UrlShortenerBilibiliCover } from "./78-url-shortener/BilibiliCover";
-import { DnsTtlReel, REEL_DURATION as DNS_TTL_DURATION } from "./77-dns-ttl/Reel";
+import {
+  DnsTtlReel,
+  REEL_DURATION as DNS_TTL_DURATION,
+} from "./77-dns-ttl/Reel";
 import { DnsTtlCover } from "./77-dns-ttl/Cover";
 import { DnsTtlBilibiliCover } from "./77-dns-ttl/BilibiliCover";
-import { BetweenDatesReel, REEL_DURATION as BETWEEN_DATES_DURATION } from "./76-between-dates/Reel";
+import {
+  BetweenDatesReel,
+  REEL_DURATION as BETWEEN_DATES_DURATION,
+} from "./76-between-dates/Reel";
 import { BetweenDatesCover } from "./76-between-dates/Cover";
 import { BetweenDatesBilibiliCover } from "./76-between-dates/BilibiliCover";
 import {
@@ -41,45 +104,20 @@ import {
 } from "./75-half-price/Reel";
 import { HalfPriceCover } from "./75-half-price/Cover";
 import { HalfPriceBilibiliCover } from "./75-half-price/BilibiliCover";
-import {
-  BannedOrdersScreen,
-  SCREEN_FRAMES as BANNED_ORDERS_SCREEN_FRAMES,
-  SCREEN_H as BANNED_ORDERS_SCREEN_H,
-  SCREEN_W as BANNED_ORDERS_SCREEN_W,
-} from "./73-banned-orders/Screen";
-import {
-  BannedOrdersReel,
-  REEL_DURATION as BANNED_ORDERS_DURATION,
-} from "./73-banned-orders/Reel";
 import { BannedOrdersCover } from "./73-banned-orders/Cover";
 import { BannedOrdersBilibiliCover } from "./73-banned-orders/BilibiliCover";
-import { HrBotReel, REEL_DURATION as HR_BOT_DURATION } from "./72-hr-bot/Reel";
-import { HrBotCover } from "./72-hr-bot/Cover";
-import { HrBotBilibiliCover } from "./72-hr-bot/BilibiliCover";
-import {
-  HrBotScreen,
-  SCREEN_FRAMES as HR_BOT_SCREEN_FRAMES,
-  SCREEN_H as HR_BOT_SCREEN_H,
-  SCREEN_W as HR_BOT_SCREEN_W,
-} from "./72-hr-bot/Screen";
-import {
-  PoisonedPackageReel,
-  REEL_DURATION as POISONED_PACKAGE_DURATION,
-} from "./71-poisoned-package/Reel";
-import { PoisonedPackageCover } from "./71-poisoned-package/Cover";
 import { PoisonedPackageBilibiliCover } from "./71-poisoned-package/BilibiliCover";
-import {
-  LeakedPasswordReel,
-  REEL_DURATION as LEAKED_PASSWORD_DURATION,
-} from "./70-leaked-password/Reel";
-import { LeakedPasswordCover } from "./70-leaked-password/Cover";
 import { LeakedPasswordBilibiliCover } from "./70-leaked-password/BilibiliCover";
-import {
-  ForcePushReel,
-  REEL_DURATION as FORCE_PUSH_DURATION,
-} from "./65-force-push/Reel";
 import { ForcePushCover } from "./65-force-push/Cover";
 import { ForcePushBilibiliCover } from "./65-force-push/BilibiliCover";
+import { ManhattanRouteReel } from "./59-manhattan-route/Reel";
+import { ManhattanRouteCover } from "./59-manhattan-route/Cover";
+import { DURATION as VR59 } from "./59-manhattan-route/beats";
+import { BirthdaysReel } from "./60-birthdays/Reel";
+import { BirthdaysCover } from "./60-birthdays/Cover";
+import { DURATION as VR60 } from "./60-birthdays/beats";
+import { BirthdaysBilibiliCover } from "./60-birthdays/BilibiliCover";
+import { ManhattanRouteBilibiliCover } from "./59-manhattan-route/BilibiliCover";
 import { Composition, Folder, Still } from "remotion";
 import { FPS } from "../shared/video/timing";
 import { HEIGHT, WIDTH } from "../shared/vertical/geometry";
@@ -237,14 +275,6 @@ import { SqlOffsetReel } from "./52-sql-offset/Reel";
 import { DURATION as VR54 } from "./54-wordle/beats";
 import { WordleCover } from "./54-wordle/Cover";
 import { WordleReel } from "./54-wordle/Reel";
-import { ManhattanRouteReel } from "./59-manhattan-route/Reel";
-import { ManhattanRouteCover } from "./59-manhattan-route/Cover";
-import { DURATION as VR59 } from "./59-manhattan-route/beats";
-import { BirthdaysReel } from "./60-birthdays/Reel";
-import { BirthdaysCover } from "./60-birthdays/Cover";
-import { DURATION as VR60 } from "./60-birthdays/beats";
-import { BirthdaysBilibiliCover } from "./60-birthdays/BilibiliCover";
-import { ManhattanRouteBilibiliCover } from "./59-manhattan-route/BilibiliCover";
 import { CoinPuzzleLook, CoinPuzzlePreview } from "./41-coin-puzzle/Preview";
 import { PREVIEW_DURATION as COIN_PREVIEW } from "./41-coin-puzzle/beats";
 import { DURATION as VR41 } from "./41-coin-puzzle/beats";
@@ -265,9 +295,33 @@ import { CoinPuzzleCover } from "./41-coin-puzzle/Cover";
 export const VerticalCompositions: React.FC = () => (
   <>
     <Composition
-      id="VR88-PhoneBook"
-      component={PhoneBookReel}
-      durationInFrames={PHONE_BOOK_FRAMES}
+      id="VR72-HrBot"
+      component={HrBotReel}
+      durationInFrames={HR_BOT_DURATION}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR72-Screen"
+      component={HrBotScreen}
+      durationInFrames={HR_BOT_SCREEN_FRAMES}
+      fps={FPS}
+      width={HR_BOT_SCREEN_W}
+      height={HR_BOT_SCREEN_H}
+    />
+    <Composition
+      id="VR85-JoinOr"
+      component={JoinOrReel}
+      durationInFrames={JOIN_OR_FRAMES}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR90-TenPorts"
+      component={TenPortsReel}
+      durationInFrames={TEN_PORTS_FRAMES}
       fps={FPS}
       width={WIDTH}
       height={HEIGHT}
@@ -281,9 +335,9 @@ export const VerticalCompositions: React.FC = () => (
       height={HEIGHT}
     />
     <Composition
-      id="VR85-JoinOr"
-      component={JoinOrReel}
-      durationInFrames={JOIN_OR_FRAMES}
+      id="VR88-PhoneBook"
+      component={PhoneBookReel}
+      durationInFrames={PHONE_BOOK_FRAMES}
       fps={FPS}
       width={WIDTH}
       height={HEIGHT}
@@ -375,22 +429,6 @@ export const VerticalCompositions: React.FC = () => (
       fps={FPS}
       width={BANNED_ORDERS_SCREEN_W}
       height={BANNED_ORDERS_SCREEN_H}
-    />
-    <Composition
-      id="VR72-HrBot"
-      component={HrBotReel}
-      durationInFrames={HR_BOT_DURATION}
-      fps={FPS}
-      width={WIDTH}
-      height={HEIGHT}
-    />
-    <Composition
-      id="VR72-Screen"
-      component={HrBotScreen}
-      durationInFrames={HR_BOT_SCREEN_FRAMES}
-      fps={FPS}
-      width={HR_BOT_SCREEN_W}
-      height={HR_BOT_SCREEN_H}
     />
     <Composition
       id="VR71-PoisonedPackage"
@@ -853,193 +891,6 @@ export const VerticalCompositions: React.FC = () => (
 
     <Folder name="Covers">
       <Still
-        id="VR71-Cover"
-        component={PoisonedPackageCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR71-Bilibili-Cover"
-        component={PoisonedPackageBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR72-Cover"
-        component={HrBotCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR72-Bilibili-Cover"
-        component={HrBotBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR88-Cover"
-        component={PhoneBookCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR88-Bilibili-Cover"
-        component={PhoneBookBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR89-Cover"
-        component={OneSpaceCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR89-Bilibili-Cover"
-        component={OneSpaceBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR86-Cover"
-        component={AgentWipeCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR86-Bilibili-Cover"
-        component={AgentWipeBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR85-Cover"
-        component={JoinOrCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR85-Bilibili-Cover"
-        component={JoinOrBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR85-LayoutMock"
-        component={LayoutMock}
-        width={WIDTH}
-        height={HEIGHT}
-        defaultProps={{ layout: "film" as const, shot: 1 }}
-      />
-      <Still
-        id="VR81-Cover"
-        component={SemanticSearchCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR81-Bilibili-Cover"
-        component={SemanticSearchBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR80-Cover"
-        component={EventLoopCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR80-Bilibili-Cover"
-        component={EventLoopBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR79-Cover"
-        component={LruCacheCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR79-Bilibili-Cover"
-        component={LruCacheBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR78-Cover"
-        component={UrlShortenerCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR78-Bilibili-Cover"
-        component={UrlShortenerBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR77-Cover"
-        component={DnsTtlCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR77-Bilibili-Cover"
-        component={DnsTtlBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR76-Cover"
-        component={BetweenDatesCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR76-Bilibili-Cover"
-        component={BetweenDatesBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR75-Cover"
-        component={HalfPriceCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR75-Bilibili-Cover"
-        component={HalfPriceBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR73-Cover"
-        component={BannedOrdersCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR73-Bilibili-Cover"
-        component={BannedOrdersBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
-        id="VR70-Cover"
-        component={LeakedPasswordCover}
-        width={WIDTH}
-        height={HEIGHT}
-      />
-      <Still
-        id="VR70-Bilibili-Cover"
-        component={LeakedPasswordBilibiliCover}
-        width={1920}
-        height={1080}
-      />
-      <Still
         id="VR41-Cover"
         component={CoinPuzzleCover}
         width={WIDTH}
@@ -1372,6 +1223,205 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR60-Bilibili-Cover"
         component={BirthdaysBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR72-Cover"
+        component={HrBotCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR72-Bilibili-Cover"
+        component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR90-Cover"
+        component={TenPortsCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR90-Bilibili-Cover"
+        component={TenPortsBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR89-Cover"
+        component={OneSpaceCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR89-Bilibili-Cover"
+        component={OneSpaceBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR88-Cover"
+        component={PhoneBookCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR88-Bilibili-Cover"
+        component={PhoneBookBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR86-Cover"
+        component={AgentWipeCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR86-Bilibili-Cover"
+        component={AgentWipeBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR85-Cover"
+        component={JoinOrCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR85-Bilibili-Cover"
+        component={JoinOrBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR85-LayoutMock"
+        component={LayoutMock}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={{ layout: "film" as const, shot: 1 }}
+      />
+      <Still
+        id="VR81-Cover"
+        component={SemanticSearchCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR81-Bilibili-Cover"
+        component={SemanticSearchBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR80-Cover"
+        component={EventLoopCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR80-Bilibili-Cover"
+        component={EventLoopBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR79-Cover"
+        component={LruCacheCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR79-Bilibili-Cover"
+        component={LruCacheBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR78-Cover"
+        component={UrlShortenerCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR78-Bilibili-Cover"
+        component={UrlShortenerBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR77-Cover"
+        component={DnsTtlCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR77-Bilibili-Cover"
+        component={DnsTtlBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR76-Cover"
+        component={BetweenDatesCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR76-Bilibili-Cover"
+        component={BetweenDatesBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR75-Cover"
+        component={HalfPriceCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR75-Bilibili-Cover"
+        component={HalfPriceBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR73-Cover"
+        component={BannedOrdersCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR73-Bilibili-Cover"
+        component={BannedOrdersBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR71-Cover"
+        component={PoisonedPackageCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR71-Bilibili-Cover"
+        component={PoisonedPackageBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR70-Cover"
+        component={LeakedPasswordCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR70-Bilibili-Cover"
+        component={LeakedPasswordBilibiliCover}
         width={1920}
         height={1080}
       />

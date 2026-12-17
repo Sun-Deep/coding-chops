@@ -1,0 +1,16 @@
+{
+  "measuredOn": "2026-12-13",
+  "machine": "macOS 26 (Darwin 25.5.0), the creator's MacBook",
+  "ports": [
+    { "port": 22,    "name": "SSH",        "source": "/etc/services: ssh 22/tcp, SSH Remote Login Protocol" },
+    { "port": 25,    "name": "SMTP",       "source": "/etc/services: smtp 25/tcp, Simple Mail Transfer" },
+    { "port": 53,    "name": "DNS",        "source": "/etc/services: domain 53/tcp, Domain Name Server" },
+    { "port": 80,    "name": "HTTP",       "source": "/etc/services: http 80/tcp, World Wide Web HTTP" },
+    { "port": 443,   "name": "HTTPS",      "source": "/etc/services: https 443/tcp, http protocol over TLS/SSL" },
+    { "port": 3000,  "name": "Dev server", "source": "Next.js 16.3.3 CLI: next dev option port .default(3000).env('PORT'). Not an IANA assignment (IANA lists 3000 as hbci); a framework default" },
+    { "port": 3306,  "name": "MySQL",      "source": "/etc/services: mysql 3306/tcp" },
+    { "port": 5432,  "name": "PostgreSQL", "source": "postgres -C port on a fresh initdb cluster, PostgreSQL 15 (Homebrew): 5432" },
+    { "port": 6379,  "name": "Redis",      "source": "ioredis 5.6.1 RedisOptions default: port: 6379. Not in /etc/services" },
+    { "port": 27017, "name": "MongoDB",    "source": "TypeORM 0.3.24 MongoDriver connection string default: options.port || \"27017\". Not in /etc/services" }
+  ]
+}

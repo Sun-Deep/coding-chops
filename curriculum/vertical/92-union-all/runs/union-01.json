@@ -1,0 +1,190 @@
+{
+  "postgres": "15.13 (Homebrew)",
+  "ranAt": "2026-12-15T04:16:02.418Z",
+  "pip": [
+    [
+      "vanilla",
+      3
+    ],
+    [
+      "chocolate",
+      3
+    ],
+    [
+      "mango",
+      4
+    ],
+    [
+      "strawberry",
+      3
+    ],
+    [
+      "lemon",
+      3
+    ]
+  ],
+  "mochi": [
+    [
+      "vanilla",
+      3
+    ],
+    [
+      "pistachio",
+      4
+    ],
+    [
+      "chocolate",
+      3
+    ],
+    [
+      "coffee",
+      4
+    ],
+    [
+      "cherry",
+      3
+    ]
+  ],
+  "union": {
+    "sql": "SELECT flavor, price FROM pip_cart\nUNION\nSELECT flavor, price FROM mochi_cart;",
+    "rows": 8,
+    "dollars": 27,
+    "result": [
+      [
+        "vanilla",
+        3
+      ],
+      [
+        "lemon",
+        3
+      ],
+      [
+        "coffee",
+        4
+      ],
+      [
+        "mango",
+        4
+      ],
+      [
+        "strawberry",
+        3
+      ],
+      [
+        "pistachio",
+        4
+      ],
+      [
+        "chocolate",
+        3
+      ],
+      [
+        "cherry",
+        3
+      ]
+    ]
+  },
+  "union_all": {
+    "sql": "SELECT flavor, price FROM pip_cart\nUNION ALL\nSELECT flavor, price FROM mochi_cart;",
+    "rows": 10,
+    "dollars": 33,
+    "result": [
+      [
+        "vanilla",
+        3
+      ],
+      [
+        "chocolate",
+        3
+      ],
+      [
+        "mango",
+        4
+      ],
+      [
+        "strawberry",
+        3
+      ],
+      [
+        "lemon",
+        3
+      ],
+      [
+        "vanilla",
+        3
+      ],
+      [
+        "pistachio",
+        4
+      ],
+      [
+        "chocolate",
+        3
+      ],
+      [
+        "coffee",
+        4
+      ],
+      [
+        "cherry",
+        3
+      ]
+    ]
+  },
+  "with_id": {
+    "sql": "SELECT id, 'pip' AS cart, flavor, price FROM pip_cart\nUNION\nSELECT id, 'mochi', flavor, price FROM mochi_cart;",
+    "rows": 10
+  },
+  "within_one": {
+    "note": "a sixth sale added to Pip's cart only, a second vanilla at $3; UNION against an empty list still drops it",
+    "sql": "SELECT flavor, price FROM pip_cart UNION SELECT flavor, price FROM pip_cart WHERE false;",
+    "pip_rows": 6,
+    "rows": 5
+  },
+  "coupons": {
+    "note": "two regulars, ana and ben, are on both carts' lists",
+    "union": 4,
+    "union_all": 6
+  },
+  "speed": {
+    "note": "a million rows a side, every row distinct (id selected), five EXPLAIN ANALYZE runs each, default work_mem",
+    "union": {
+      "runs_ms": [
+        358.894,
+        362.421,
+        362.11,
+        385.18,
+        357.112
+      ],
+      "best_ms": 357.112,
+      "plan": [
+        "Unique (actual time=207.868..340.639 rows=1000000 loops=1)",
+        "  ->  Sort (actual time=207.868..264.769 rows=2000000 loops=1)",
+        "        Sort Key: big_a.id, big_a.flavor, big_a.price",
+        "        Sort Method: external merge  Disk: 43120kB",
+        "        ->  Append (actual time=0.007..96.646 rows=2000000 loops=1)",
+        "              ->  Seq Scan on big_a (actual time=0.007..24.179 rows=1000000 loops=1)",
+        "              ->  Seq Scan on big_b (actual time=0.010..24.257 rows=1000000 loops=1)",
+        "Planning Time: 0.122 ms",
+        "Execution Time: 357.112 ms"
+      ]
+    },
+    "union_all": {
+      "runs_ms": [
+        121.257,
+        121.007,
+        120.671,
+        120.239,
+        120.629
+      ],
+      "best_ms": 120.239,
+      "plan": [
+        "Append (actual time=0.010..94.886 rows=2000000 loops=1)",
+        "  ->  Seq Scan on big_a (actual time=0.010..23.293 rows=1000000 loops=1)",
+        "  ->  Seq Scan on big_b (actual time=0.015..23.376 rows=1000000 loops=1)",
+        "Planning Time: 0.103 ms",
+        "Execution Time: 120.629 ms"
+      ]
+    }
+  }
+}

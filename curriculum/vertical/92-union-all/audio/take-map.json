@@ -1,0 +1,13 @@
+[
+  {"stem": 1, "speaker": "mochi", "firstWord": "$33", "startS": 0.05, "endS": 7.55, "text": ""},
+  {"stem": 2, "speaker": "pip", "firstWord": "It", "startS": 7.80, "endS": 12.50, "text": ""},
+  {"stem": 3, "speaker": "mochi", "firstWord": "Then", "startS": 12.77, "endS": 20.33, "text": ""},
+  {"stem": 4, "speaker": "pip", "firstWord": "It", "startS": 20.68, "endS": 25.81, "text": ""},
+  {"stem": 5, "speaker": "mochi", "firstWord": "Union", "startS": 26.10, "endS": 34.23, "text": ""},
+  {"stem": 6, "speaker": "pip", "firstWord": "But", "startS": 34.57, "endS": 41.40, "text": ""},
+  {"stem": 7, "speaker": "mochi", "firstWord": "And", "startS": 41.71, "endS": 51.20, "text": ""},
+  {"stem": 8, "speaker": "pip", "firstWord": "Those", "startS": 51.49, "endS": 53.82, "text": ""},
+  {"stem": 9, "speaker": "mochi", "firstWord": "The", "startS": 54.04, "endS": 64.35, "text": ""},
+  {"stem": 10, "speaker": "pip", "firstWord": "10", "startS": 64.61, "endS": 69.55, "text": ""},
+  {"stem": 11, "speaker": "mochi", "firstWord": "You'll", "startS": 69.81, "endS": 75.42, "text": ""}
+]

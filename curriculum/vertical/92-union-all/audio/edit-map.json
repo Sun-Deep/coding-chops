@@ -1,0 +1,13 @@
+[
+  {"stem":1,"speaker":"mochi","firstWord":"$33","startS":0.15,"endS":7.65,"text":""},
+  {"stem":2,"speaker":"pip","firstWord":"It","startS":7.9,"endS":12.6,"text":""},
+  {"stem":3,"speaker":"mochi","firstWord":"Then","startS":12.87,"endS":20.43,"text":""},
+  {"stem":4,"speaker":"pip","firstWord":"It","startS":20.78,"endS":25.91,"text":""},
+  {"stem":5,"speaker":"mochi","firstWord":"Union","startS":26.2,"endS":34.33,"text":""},
+  {"stem":6,"speaker":"pip","firstWord":"But","startS":34.67,"endS":41.5,"text":""},
+  {"stem":7,"speaker":"mochi","firstWord":"And","startS":41.81,"endS":51.3,"text":""},
+  {"stem":8,"speaker":"pip","firstWord":"Those","startS":51.59,"endS":53.92,"text":""},
+  {"stem":9,"speaker":"mochi","firstWord":"The","startS":54.14,"endS":64.45,"text":""},
+  {"stem":10,"speaker":"pip","firstWord":"10","startS":64.71,"endS":69.65,"text":""},
+  {"stem":11,"speaker":"mochi","firstWord":"You'll","startS":69.91,"endS":75.52,"text":""}
+]

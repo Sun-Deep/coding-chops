@@ -72,6 +72,9 @@ import {
   DOUBLE_EQUALS_FRAMES,
   DoubleEqualsReel,
 } from "./91-double-equals/Reel";
+import { UnionAllBilibiliCover } from "./92-union-all/BilibiliCover";
+import { UnionAllCover } from "./92-union-all/Cover";
+import { UNION_ALL_FRAMES, UnionAllReel } from "./92-union-all/Reel";
 import { TenPortsBilibiliCover } from "./90-ten-ports/BilibiliCover";
 import { TenPortsCover } from "./90-ten-ports/Cover";
 import { TEN_PORTS_FRAMES, TenPortsReel } from "./90-ten-ports/Reel";
@@ -320,6 +323,14 @@ export const VerticalCompositions: React.FC = () => (
       id="VR85-JoinOr"
       component={JoinOrReel}
       durationInFrames={JOIN_OR_FRAMES}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR92-UnionAll"
+      component={UnionAllReel}
+      durationInFrames={UNION_ALL_FRAMES}
       fps={FPS}
       width={WIDTH}
       height={HEIGHT}
@@ -1249,6 +1260,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR92-Cover"
+        component={UnionAllCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR92-Bilibili-Cover"
+        component={UnionAllBilibiliCover}
         width={1920}
         height={1080}
       />

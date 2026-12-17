@@ -25,13 +25,17 @@ const bare = (s) => s.trim().toLowerCase().replace(/[^a-z0-9']/g, "");
 // Each line's words, found by its first word, in order. A word more than
 // 1.2 s before the line starts belongs to the line before: VR68's "ten
 // megabyte list" would otherwise take the start of Tara's "Ten megabytes".
+// A word that starts before the previous line ends is that line's last word,
+// even when it is the same word: VR92's line 4 ends on "UNION" and line 5
+// starts with it.
 const firsts = [];
 let k = 0;
-for (const line of map) {
-  const earliest = line.startS * 1000 - 1200;
+map.forEach((line, i) => {
+  const prevEnd = i ? map[i - 1].endS * 1000 - 100 : -Infinity;
+  const earliest = Math.max(line.startS * 1000 - 1200, prevEnd);
   while (bare(words[k].text) !== bare(line.firstWord) || words[k].startMs < earliest) k++;
   firsts.push(k++);
-}
+});
 let moved = 0;
 map.forEach((line, i) => {
   const own = words.slice(firsts[i], firsts[i + 1] ?? words.length);

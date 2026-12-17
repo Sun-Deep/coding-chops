@@ -1,0 +1,9 @@
+{
+ "take": [
+  {"from": "union", "before": "doesn't", "text": " UNION"},
+  {"from": "union", "before": "all", "text": " UNION"},
+  {"from": "all", "before": "keeps", "text": " ALL"},
+  {"from": "union", "before": "is", "text": " UNION"},
+  {"from": "union", "text": " UNION."}
+ ]
+}

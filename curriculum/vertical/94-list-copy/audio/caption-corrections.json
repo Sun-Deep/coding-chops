@@ -1,0 +1,8 @@
+{
+ "take": [
+  {"from": "writers", "text": " riders"},
+  {"from": "to", "before": "do", "text": " todo"},
+  {"from": "do", "before": "equals", "drop": true},
+  {"from": "orderscopy", "text": " orders.copy(),"}
+ ]
+}

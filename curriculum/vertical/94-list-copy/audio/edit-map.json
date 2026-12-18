@@ -1,0 +1,13 @@
+[
+  {"stem":1,"speaker":"mochi","firstWord":"Pip","startS":0.15,"endS":6.53,"text":""},
+  {"stem":2,"speaker":"pip","firstWord":"That's","startS":6.7,"endS":12.48,"text":""},
+  {"stem":3,"speaker":"mochi","firstWord":"Your","startS":12.77,"endS":16.96,"text":""},
+  {"stem":4,"speaker":"pip","firstWord":"Exactly","startS":17.16,"endS":18.84,"text":""},
+  {"stem":5,"speaker":"mochi","firstWord":"No","startS":19.07,"endS":27.02,"text":""},
+  {"stem":6,"speaker":"pip","firstWord":"Fine","startS":27.31,"endS":30.15,"text":""},
+  {"stem":7,"speaker":"mochi","firstWord":"Your","startS":30.45,"endS":33.64,"text":""},
+  {"stem":8,"speaker":"pip","firstWord":"But","startS":33.96,"endS":35.72,"text":""},
+  {"stem":9,"speaker":"mochi","firstWord":"They","startS":35.98,"endS":43.62,"text":""},
+  {"stem":10,"speaker":"pip","firstWord":"And","startS":44.07,"endS":45.54,"text":""},
+  {"stem":11,"speaker":"mochi","firstWord":"Start","startS":45.84,"endS":48.94,"text":""}
+]

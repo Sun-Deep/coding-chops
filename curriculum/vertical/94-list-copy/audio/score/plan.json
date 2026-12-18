@@ -1,0 +1,86 @@
+{
+  "positive_global_styles": [
+    "playful animated comedy short score",
+    "pizzicato strings",
+    "upright bass",
+    "mandolin",
+    "light Italian trattoria flavour",
+    "mischievous",
+    "small acoustic ensemble",
+    "instrumental"
+  ],
+  "negative_global_styles": [
+    "vocals",
+    "lyrics",
+    "synth",
+    "EDM",
+    "electric guitar",
+    "heavy drums",
+    "epic",
+    "sad",
+    "loud brass"
+  ],
+  "sections": [
+    {
+      "section_name": "One minute left",
+      "positive_local_styles": [
+        "quick tiptoe pizzicato",
+        "ticking woodblock",
+        "hurried",
+        "comic tension"
+      ],
+      "negative_local_styles": [],
+      "duration_ms": 6600,
+      "lines": []
+    },
+    {
+      "section_name": "Pip defends himself",
+      "positive_local_styles": [
+        "sneaky clarinet",
+        "walking upright bass",
+        "innocent",
+        "light"
+      ],
+      "negative_local_styles": [],
+      "duration_ms": 12350,
+      "lines": []
+    },
+    {
+      "section_name": "One list, two names",
+      "positive_local_styles": [
+        "sparse",
+        "curious pizzicato",
+        "soft bass",
+        "lots of space"
+      ],
+      "negative_local_styles": ["melody lead"],
+      "duration_ms": 14900,
+      "lines": []
+    },
+    {
+      "section_name": "The addresses",
+      "positive_local_styles": ["panicky tremolo strings", "comic alarm"],
+      "negative_local_styles": [],
+      "duration_ms": 3700,
+      "lines": []
+    },
+    {
+      "section_name": "A real second list",
+      "positive_local_styles": ["bright mandolin", "warm", "relieved"],
+      "negative_local_styles": [],
+      "duration_ms": 6400,
+      "lines": []
+    },
+    {
+      "section_name": "Knocking on doors",
+      "positive_local_styles": [
+        "sneaky pizzicato",
+        "slowing down",
+        "short comic button ending on the last beat"
+      ],
+      "negative_local_styles": [],
+      "duration_ms": 6550,
+      "lines": []
+    }
+  ]
+}

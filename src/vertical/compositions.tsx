@@ -75,6 +75,9 @@ import {
 import { UnionAllBilibiliCover } from "./92-union-all/BilibiliCover";
 import { UnionAllCover } from "./92-union-all/Cover";
 import { UNION_ALL_FRAMES, UnionAllReel } from "./92-union-all/Reel";
+import { ListCopyBilibiliCover } from "./94-list-copy/BilibiliCover";
+import { ListCopyCover } from "./94-list-copy/Cover";
+import { LIST_COPY_FRAMES, ListCopyReel } from "./94-list-copy/Reel";
 import { KnightCapitalBilibiliCover } from "./93-knight-capital/BilibiliCover";
 import { KnightCapitalCover } from "./93-knight-capital/Cover";
 import { KNIGHT_FRAMES, KnightCapitalReel } from "./93-knight-capital/Reel";
@@ -326,6 +329,14 @@ export const VerticalCompositions: React.FC = () => (
       id="VR85-JoinOr"
       component={JoinOrReel}
       durationInFrames={JOIN_OR_FRAMES}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR94-ListCopy"
+      component={ListCopyReel}
+      durationInFrames={LIST_COPY_FRAMES}
       fps={FPS}
       width={WIDTH}
       height={HEIGHT}
@@ -1271,6 +1282,18 @@ export const VerticalCompositions: React.FC = () => (
       <Still
         id="VR72-Bilibili-Cover"
         component={HrBotBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR94-Cover"
+        component={ListCopyCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR94-Bilibili-Cover"
+        component={ListCopyBilibiliCover}
         width={1920}
         height={1080}
       />

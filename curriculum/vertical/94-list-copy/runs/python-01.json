@@ -1,0 +1,56 @@
+{
+  "python": "3.15.0",
+  "implementation": "CPython",
+  "measuredOn": "2026-12-17",
+  "orders": [
+    "pepperoni, 14 Bleecker St",
+    "margherita, 3 Mott St",
+    "veggie, 210 Grand St",
+    "pepperoni, 88 Spring St",
+    "white, 41 Mulberry St",
+    "margherita, 9 Prince St",
+    "sausage, 120 Hester St",
+    "pepperoni, 7 Elizabeth St",
+    "veggie, 55 Broome St",
+    "margherita, 302 Lafayette St",
+    "white, 16 Kenmare St",
+    "pepperoni, 64 Crosby St"
+  ],
+  "orders_before": 12,
+  "todo_equals_orders": {
+    "todo_is_orders": true,
+    "orders_left": 0,
+    "todo_left": 0
+  },
+  "todo_equals_orders_copy": {
+    "todo_is_orders": false,
+    "orders_left": 12,
+    "todo_left": 0
+  },
+  "todo_equals_list_orders": {
+    "todo_is_orders": false,
+    "orders_left": 12,
+    "todo_left": 0
+  },
+  "todo_equals_orders_slice": {
+    "todo_is_orders": false,
+    "orders_left": 12,
+    "todo_left": 0
+  },
+  "three_item_check": {
+    "after_b_equals_a": [
+      "margherita",
+      "veggie"
+    ],
+    "after_d_equals_c_copy": [
+      "pepperoni",
+      "margherita",
+      "veggie"
+    ]
+  },
+  "repl": {
+    "orders_before": "['pepperoni', 'margherita', 'veggie']",
+    "orders_after": "['margherita', 'veggie']",
+    "todo_is_orders": "True"
+  }
+}

@@ -1,0 +1,233 @@
+[
+  {
+    "text": "For",
+    "startMs": 80,
+    "endMs": 310,
+    "timestampMs": 195,
+    "confidence": 0.892224
+  },
+  {
+    "text": " God's",
+    "startMs": 310,
+    "endMs": 610,
+    "timestampMs": 460,
+    "confidence": 0.477413
+  },
+  {
+    "text": " sake,",
+    "startMs": 610,
+    "endMs": 1120,
+    "timestampMs": 865,
+    "confidence": 0.988625
+  },
+  {
+    "text": " why",
+    "startMs": 1120,
+    "endMs": 1300,
+    "timestampMs": 1210,
+    "confidence": 0.986075
+  },
+  {
+    "text": " is",
+    "startMs": 1300,
+    "endMs": 1450,
+    "timestampMs": 1375,
+    "confidence": 0.990531
+  },
+  {
+    "text": " the",
+    "startMs": 1450,
+    "endMs": 1700,
+    "timestampMs": 1575,
+    "confidence": 0.992979
+  },
+  {
+    "text": " typo",
+    "startMs": 1700,
+    "endMs": 1990,
+    "timestampMs": 1845,
+    "confidence": 0.988228
+  },
+  {
+    "text": " always",
+    "startMs": 1990,
+    "endMs": 2460,
+    "timestampMs": 2225,
+    "confidence": 0.947098
+  },
+  {
+    "text": " at",
+    "startMs": 2460,
+    "endMs": 2660,
+    "timestampMs": 2560,
+    "confidence": 0.998007
+  },
+  {
+    "text": " the",
+    "startMs": 2660,
+    "endMs": 2840,
+    "timestampMs": 2750,
+    "confidence": 0.999119
+  },
+  {
+    "text": " start?",
+    "startMs": 2840,
+    "endMs": 3360,
+    "timestampMs": 3100,
+    "confidence": 0.998256
+  },
+  {
+    "text": " Control",
+    "startMs": 3500,
+    "endMs": 4290,
+    "timestampMs": 3895,
+    "confidence": 0.602409
+  },
+  {
+    "text": " A,",
+    "startMs": 4290,
+    "endMs": 4650,
+    "timestampMs": 4470,
+    "confidence": 0.40787
+  },
+  {
+    "text": " Pip.",
+    "startMs": 4650,
+    "endMs": 5000,
+    "timestampMs": 4825,
+    "confidence": 0.807729
+  },
+  {
+    "text": " That's",
+    "startMs": 5200,
+    "endMs": 5830,
+    "timestampMs": 5515,
+    "confidence": 0.984609
+  },
+  {
+    "text": " it?",
+    "startMs": 5830,
+    "endMs": 6110,
+    "timestampMs": 5970,
+    "confidence": 0.998692
+  },
+  {
+    "text": " I've",
+    "startMs": 6110,
+    "endMs": 6340,
+    "timestampMs": 6225,
+    "confidence": 0.536358
+  },
+  {
+    "text": " held",
+    "startMs": 6340,
+    "endMs": 6690,
+    "timestampMs": 6515,
+    "confidence": 0.998723
+  },
+  {
+    "text": " that",
+    "startMs": 6690,
+    "endMs": 6930,
+    "timestampMs": 6810,
+    "confidence": 0.99179
+  },
+  {
+    "text": " arrow",
+    "startMs": 6930,
+    "endMs": 7300,
+    "timestampMs": 7115,
+    "confidence": 0.973155
+  },
+  {
+    "text": " key",
+    "startMs": 7300,
+    "endMs": 7540,
+    "timestampMs": 7420,
+    "confidence": 0.995816
+  },
+  {
+    "text": " for",
+    "startMs": 7540,
+    "endMs": 7870,
+    "timestampMs": 7705,
+    "confidence": 0.996565
+  },
+  {
+    "text": " six",
+    "startMs": 7870,
+    "endMs": 7960,
+    "timestampMs": 7915,
+    "confidence": 0.852003
+  },
+  {
+    "text": " years!",
+    "startMs": 7960,
+    "endMs": 8440,
+    "timestampMs": 8200,
+    "confidence": 0.999237
+  },
+  {
+    "text": " There",
+    "startMs": 8580,
+    "endMs": 8930,
+    "timestampMs": 8755,
+    "confidence": 0.995285
+  },
+  {
+    "text": " are",
+    "startMs": 8930,
+    "endMs": 9170,
+    "timestampMs": 9050,
+    "confidence": 0.996763
+  },
+  {
+    "text": " nine",
+    "startMs": 9170,
+    "endMs": 9490,
+    "timestampMs": 9330,
+    "confidence": 0.982943
+  },
+  {
+    "text": " more.",
+    "startMs": 9490,
+    "endMs": 10073,
+    "timestampMs": 9782,
+    "confidence": 0.9996
+  },
+  {
+    "text": " Save",
+    "startMs": 10073,
+    "endMs": 10213,
+    "timestampMs": 10143,
+    "confidence": 0.818782
+  },
+  {
+    "text": " this",
+    "startMs": 10213,
+    "endMs": 10503,
+    "timestampMs": 10358,
+    "confidence": 0.998555
+  },
+  {
+    "text": " before",
+    "startMs": 10503,
+    "endMs": 10943,
+    "timestampMs": 10723,
+    "confidence": 0.997417
+  },
+  {
+    "text": " you",
+    "startMs": 10943,
+    "endMs": 11163,
+    "timestampMs": 11053,
+    "confidence": 0.999443
+  },
+  {
+    "text": " cry.",
+    "startMs": 11163,
+    "endMs": 11593,
+    "timestampMs": 11378,
+    "confidence": 0.999638
+  }
+]

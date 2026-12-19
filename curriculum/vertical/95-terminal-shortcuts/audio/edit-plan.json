@@ -1,0 +1,13 @@
+{
+  "lead": 0.05,
+  "tail": 2.5,
+  "maxPause": 0.25,
+  "sources": { "main": "audio" },
+  "segments": [
+    { "src": "main", "from": 0.05, "to": 3.36, "speaker": "pip", "label": "pain", "first": "For" },
+    { "src": "main", "from": 3.64, "to": 5.14, "speaker": "mochi", "gap": 0.14, "label": "answer", "first": "Control" },
+    { "src": "main", "from": 5.6, "to": 9.2, "speaker": "pip", "gap": 0.2, "label": "six years", "first": "That's" },
+    { "src": "main", "from": 9.4, "to": 12.55, "speaker": "mochi", "gap": 0.14, "label": "save", "first": "There" }
+  ],
+  "corrections": []
+}

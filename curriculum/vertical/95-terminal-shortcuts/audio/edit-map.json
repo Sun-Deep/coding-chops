@@ -1,0 +1,6 @@
+[
+  {"stem":1,"speaker":"pip","label":"pain","src":"main","startS":0.05,"endS":3.36},
+  {"stem":2,"speaker":"mochi","label":"answer","src":"main","startS":3.5,"endS":5},
+  {"stem":3,"speaker":"pip","label":"six years","src":"main","startS":5.2,"endS":8.44},
+  {"stem":4,"speaker":"mochi","label":"save","src":"main","startS":8.58,"endS":11.593}
+]

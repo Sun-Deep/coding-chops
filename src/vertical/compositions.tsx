@@ -75,6 +75,21 @@ import {
 import { UnionAllBilibiliCover } from "./92-union-all/BilibiliCover";
 import { UnionAllCover } from "./92-union-all/Cover";
 import { UNION_ALL_FRAMES, UnionAllReel } from "./92-union-all/Reel";
+import { TerminalShortcutsBilibiliCover } from "./95-terminal-shortcuts/BilibiliCover";
+import { TerminalShortcutsCover } from "./95-terminal-shortcuts/Cover";
+import {
+  SHORTCUTS_FRAMES,
+  TerminalShortcutsReel,
+} from "./95-terminal-shortcuts/Reel";
+import { SubtitleLook } from "./95-terminal-shortcuts/Subtitle";
+import { MonitorMark } from "./95-terminal-shortcuts/Mark";
+import {
+  SCREEN_H,
+  SCREEN_STATES,
+  SCREEN_W,
+  ScreenStates,
+  ShortcutScreen,
+} from "./95-terminal-shortcuts/Screen";
 import { ListCopyBilibiliCover } from "./94-list-copy/BilibiliCover";
 import { ListCopyCover } from "./94-list-copy/Cover";
 import { LIST_COPY_FRAMES, ListCopyReel } from "./94-list-copy/Reel";
@@ -332,6 +347,22 @@ export const VerticalCompositions: React.FC = () => (
       fps={FPS}
       width={WIDTH}
       height={HEIGHT}
+    />
+    <Composition
+      id="VR95-TerminalShortcuts"
+      component={TerminalShortcutsReel}
+      durationInFrames={SHORTCUTS_FRAMES}
+      fps={FPS}
+      width={WIDTH}
+      height={HEIGHT}
+    />
+    <Composition
+      id="VR95-Screens"
+      component={ScreenStates}
+      durationInFrames={SCREEN_STATES}
+      fps={FPS}
+      width={SCREEN_W}
+      height={SCREEN_H}
     />
     <Composition
       id="VR94-ListCopy"
@@ -1284,6 +1315,37 @@ export const VerticalCompositions: React.FC = () => (
         component={HrBotBilibiliCover}
         width={1920}
         height={1080}
+      />
+      <Still
+        id="VR95-Cover"
+        component={TerminalShortcutsCover}
+        width={WIDTH}
+        height={HEIGHT}
+      />
+      <Still
+        id="VR95-Bilibili-Cover"
+        component={TerminalShortcutsBilibiliCover}
+        width={1920}
+        height={1080}
+      />
+      <Still
+        id="VR95-Look"
+        component={SubtitleLook}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={{ text: "always at the start?" }}
+      />
+      <Still id="VR95-Mark" component={MonitorMark} width={1000} height={160} />
+      <Still
+        id="VR95-Screen"
+        component={ShortcutScreen}
+        width={SCREEN_W}
+        height={SCREEN_H}
+        defaultProps={{
+          line: "docker compose up",
+          cursor: 17,
+          active: "R" as string | null,
+        }}
       />
       <Still
         id="VR94-Cover"

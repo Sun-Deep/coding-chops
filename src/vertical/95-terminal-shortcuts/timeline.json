@@ -1,0 +1,199 @@
+{
+  "end": 14.0,
+  "stomps": [0.12, 0.54, 0.96, 1.38, 1.8, 2.22, 2.64, 3.06],
+  "leap": [4.33, 5.02],
+  "home": [13.57, 14.12],
+  "keys": ["A", "E", "W", "U", "Y", "R", "L", "C", "Z", "D"],
+  "press": [5.02, 9.15, 9.65, 10.15, 10.65, 11.15, 11.65, 12.15, 12.65, 13.15],
+  "states": [
+    {
+      "at": 0.0,
+      "line": "gti push origin main",
+      "cursor": 20,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 0.12,
+      "line": "gti push origin main",
+      "cursor": 19,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 0.54,
+      "line": "gti push origin main",
+      "cursor": 18,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 0.96,
+      "line": "gti push origin main",
+      "cursor": 17,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 1.38,
+      "line": "gti push origin main",
+      "cursor": 16,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 1.8,
+      "line": "gti push origin main",
+      "cursor": 15,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 2.22,
+      "line": "gti push origin main",
+      "cursor": 14,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 2.64,
+      "line": "gti push origin main",
+      "cursor": 13,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 3.06,
+      "line": "gti push origin main",
+      "cursor": 12,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 5.02,
+      "line": "gti push origin main",
+      "cursor": 0,
+      "active": "A",
+      "output": false
+    },
+    {
+      "at": 6.34,
+      "line": "gti push origin main",
+      "cursor": 1,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 6.93,
+      "line": "gi push origin main",
+      "cursor": 2,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 7.3,
+      "line": "git push origin main",
+      "cursor": 3,
+      "active": null,
+      "output": false
+    },
+    {
+      "at": 9.15,
+      "line": "git push origin main",
+      "cursor": 20,
+      "active": "E",
+      "output": false
+    },
+    {
+      "at": 9.65,
+      "line": "git push origin ",
+      "cursor": 16,
+      "active": "W",
+      "output": false
+    },
+    {
+      "at": 10.15,
+      "line": "",
+      "cursor": 0,
+      "active": "U",
+      "output": false
+    },
+    {
+      "at": 10.65,
+      "line": "git push origin main",
+      "cursor": 20,
+      "active": "Y",
+      "output": false
+    },
+    {
+      "at": 11.15,
+      "line": "docker compose up",
+      "cursor": 17,
+      "active": "R",
+      "output": false
+    },
+    {
+      "at": 11.42,
+      "line": "Container web-1  Started",
+      "cursor": -1,
+      "active": "R",
+      "output": true
+    },
+    {
+      "at": 11.65,
+      "line": "",
+      "cursor": 0,
+      "active": "L",
+      "output": false
+    },
+    {
+      "at": 11.92,
+      "line": "npm run dev",
+      "cursor": 11,
+      "active": "L",
+      "output": false
+    },
+    {
+      "at": 12.15,
+      "line": "npm run dev ^C",
+      "cursor": 14,
+      "active": "C",
+      "output": false
+    },
+    {
+      "at": 12.42,
+      "line": "vim notes.txt",
+      "cursor": 13,
+      "active": "C",
+      "output": false
+    },
+    {
+      "at": 12.65,
+      "line": "[1]+ Stopped  vim",
+      "cursor": -1,
+      "active": "Z",
+      "output": true
+    },
+    {
+      "at": 12.92,
+      "line": "",
+      "cursor": 0,
+      "active": "Z",
+      "output": false
+    },
+    {
+      "at": 13.15,
+      "line": "logout",
+      "cursor": -1,
+      "active": "D",
+      "output": true
+    },
+    {
+      "at": 13.69,
+      "line": "gti push origin main",
+      "cursor": 20,
+      "active": null,
+      "output": false
+    }
+  ]
+}

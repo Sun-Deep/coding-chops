@@ -1,0 +1,28 @@
+GNU bash, version 3.2.57(1)-release (arm64-apple-darwin25)
+zsh 5.9 (arm64-apple-darwin25.0)
+
+bash | A then type X | ['X', 'one two']
+bash | E after A | ['one two']
+bash | W | ['one two']
+bash | U at end | ['cleared']
+bash | W then Y | ['one two']
+bash | W,U,Y back to back | ['one two']
+bash | U then Y | ['one two']
+bash | R | ['history line']
+bash | Z | ['Stopped                 sleep 30']
+bash | C | ['code=130']
+bash | L clears the screen | True
+bash | D exits the shell | True
+zsh | A then type X | ['X', 'one two']
+zsh | E after A | ['one two']
+zsh | W | ['one two']
+zsh | U at end | ['cleared']
+zsh | W then Y | ['one two']
+zsh | W,U,Y back to back | ['one two']
+zsh | U then Y | ['one two']
+zsh | R | ['history line']
+zsh | Z | ['suspended  sleep 30']
+zsh | C | ['code=130']
+zsh | L clears the screen | True
+zsh | D exits the shell | True
+left arrows from the end of 'gti push origin main' to the start: 20
